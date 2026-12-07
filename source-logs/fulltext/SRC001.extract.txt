@@ -1,0 +1,1692 @@
+
+--- p1 ---
+Biogeosciences, 23, 3735–3754, 2026
+https://doi.org/10.5194/bg-23-3735-2026
+© Author(s) 2026. This work is distributed under
+the Creative Commons Attribution 4.0 License.
+Research article
+The impact of large-scale macroalgae cultivation and harvesting
+strategies on the marine carbon dioxide removal efﬁcacy and
+marine biogeochemistry
+Prima Anugerahanti1, Julien Palmiéri2, Chelsey A. Baker2, Ekaterina Popova2, and Andrew Yool2
+1National Oceanography Centre, Joseph Proudman Building, 6 Brownlow Street, Liverpool L3 5DA, UK
+2National Oceanography Centre, European Way, Southampton SO14 3ZH, UK
+Correspondence: Prima Anugerahanti (prianu@noc.ac.uk)
+Received: 29 October 2025 – Discussion started: 1 December 2025
+Revised: 24 April 2026 – Accepted: 4 May 2026 – Published: 5 June 2026
+Abstract. The large-scale cultivation of macroalgae has been
+proposed as a marine carbon dioxide removal (mCDR) strat-
+egy, yet its efﬁciency and consequences for ocean biogeo-
+chemistry remain uncertain. Using a new macroalgae aqua-
+culture module within an ocean biogeochemistry model,
+NEMO-MEDUSA, we investigate carbon removal potential
+and biogeochemical feedbacks under hypothetical global-
+scale macroalgae cultivation with varying harvest strategies,
+loss rates, and iron availability. Overall cultivation enhances
+air–sea CO2 uptake by 11.0 Pg C yr−1, but only ∼27 % of
+macroalgal production results in additional CO2 uptake. Fur-
+thermore, phytoplankton and zooplankton biomass is sup-
+pressed by almost 50 % and is geographically displaced by
+signiﬁcant surface nutrient changes. Sinking of harvested
+biomass increases oxygen demand during remineralisation,
+leading to widespread oxygen depletion and the emergence
+of suboxic conditions at the seaﬂoor in deposition regions.
+When macroalgal growth is not supplemented with iron mi-
+cronutrient, its production declines sharply (−74 %), reveal-
+ing a signiﬁcant limitation for large-scale feasibility. Collec-
+tively, our results reveal that large-scale macroalgal cultiva-
+tion offers low mCDR potential, that it is both spatially ex-
+tensive and locally intensive, and its unintended biogeochem-
+ical consequences can be substantial. Our ﬁndings highlight
+the urgent need to assess nutrient constraints and ecological
+trade-offs before considering this method as a viable large-
+scale mCDR strategy.
+1 Introduction
+Since the adoption of the Paris Agreement in 2015 and the
+publication of the IPCC Sixth Assessment Report, carbon
+dioxide removal (CDR) strategies have become increasingly
+recognised as essential to meet the global climate targets
+(IPCC, 2022). Among marine-based approaches, the culti-
+vation of macroalgae (seaweed) has been suggested as a
+promising CDR strategy, due to its efﬁcient uptake of dis-
+solved inorganic carbon (DIC), facilitated by its high carbon-
+to-nitrogen (C :N) ratio (Duarte et al., 2021; Froehlich et al.,
+2019; Sheppard et al., 2023). In addition to this potential
+carbon sequestration, macroalgae can confer multiple eco-
+logical co-beneﬁts depending on their deployment, including
+providing habitat for invertebrates and ﬁsh, mitigation of eu-
+trophication, and shoreline protection (Barrett et al., 2022;
+Corrigan et al., 2022; Duarte et al., 2017). Furthermore,
+macroalgae may act as a substitute for carbon-intensive in-
+dustrial products, such as food, animal feed, and biofuels,
+and contribute indirectly to emission reductions (DeAngelo
+et al., 2022). These attributes have garnered interest in scal-
+ing macroalgae aquaculture offshore, which may increase its
+potential contribution to marine CDR (N‘Yeurt et al., 2012;
+Froehlich et al., 2019).
+Relative to terrestrial agriculture, macroalgae aquaculture,
+which predominantly occurs in coastal zones, requires min-
+imal fertiliser aside from iron (Fe) supplementation (Ya-
+mamoto et al., 2017) and has lower associated emissions
+(Koesling et al., 2021). Current applications are predomi-
+nantly toward food production (Naylor et al., 2021) and pro-
+ducing biochar for agricultural use (Roberts et al., 2015).
+Published by Copernicus Publications on behalf of the European Geosciences Union.
+
+--- p2 ---
+3736 P. Anugerahanti et al.: Macroalgae cultivation and marine biogeochemistry
+However, most of these uses return the carbon ﬁxed by
+macroalgae to the atmosphere on timescales too short to be
+climate-relevant, so does not provide a long-term reservoir
+for carbon sequestration. In natural systems, a substantial
+fraction of macroalgal NPP is released as particulate and dis-
+solved organic carbon (POC and DOC), as demonstrated by
+experimental and ﬁeld-based estimates (Kennedy and Blain,
+2025; Chen et al., 2020), which may either be consumed
+and/or respired or exported to the deep ocean or seaﬂoor
+sediments where long-term storage may occur over climate-
+relevant timescales (Krause-Jensen and Duarte, 2016). In
+contrast, aquaculture practices commonly involve harvest-
+ing the biomass at the end of the growing season or after
+it reaches a target biomass (Arzeno-Soltero et al., 2023).
+While cultivated macroalgae release DOC and POC during
+growth, the removal of standing biomass during harvest lim-
+its the macroalgae-sequestered carbon, than can be exported
+to the deep ocean, and therefore limiting the contribution to
+climate-relevant carbon sequestration (Hurd et al., 2023). To
+ensure durable storage of macroalgae carbon, active sink-
+ing of harvested biomass to the deep ocean has been pro-
+posed as a potential strategy (Froehlich et al., 2019; Alevi-
+zos and Barillé, 2023), despite studies suggesting that replac-
+ing carbon intensive products, such as fertiliser and fuels,
+with macroalgae-based products would have greater poten-
+tial for reducing atmospheric greenhouse gas than by sink-
+ing macroalgae for sequestration (Roque et al., 2019; Bullen
+et al., 2024).
+There are two critical challenges in evaluating the efﬁ-
+cacy of all mCDR methods: (1) quantifying additional atmo-
+spheric CO2 uptake by the ocean relative to an established
+baseline, and (2) robustly estimating durability of additional
+carbon storage (Boyd and Vivian, 2019). Macroalgae pho-
+tosynthesis induces a local DIC deﬁcit in seawater, shifting
+air–sea CO2 equilibrium, which promotes CO 2 uptake from
+the atmosphere (Hurd et al., 2023). The rate of equilibration
+depends on environmental conditions: weeks to months in
+coastal areas, several months to a year in open-ocean settings,
+and more than a year in high-latitude or ice-covered regions
+(Jones et al., 2014; Bach et al., 2021). If DIC-deﬁcient water
+is rapidly subducted before atmospheric equilibration occurs,
+CO2 removal may not occur (Hurd et al., 2023; Bach et al.,
+2021).
+When assessing the CDR potential of macroalgae culti-
+vation, the minimum criterion is that, in utilising the re-
+sources and space of natural ecosystems, their activity se-
+questers more atmospheric CO2 than the background natural
+system. In an observational study, Jiang et al. (2013) found
+that phytoplankton can be as effective at driving ocean uptake
+of CO2 as cultivated macroalgae. Since both macroalgae and
+phytoplankton rely on the same limiting resources, such as
+light, nitrogen (N), and phosphorus (P), intensive macroal-
+gae aquaculture may reduce phytoplankton biomass through
+competitive exclusion (Boyd et al., 2022), potentially dimin-
+ishing primary production of macroalgae and phytoplankton
+leading to an increase in outgassing (Berger et al., 2023). On
+larger spatial scales, macroalgae nutrient uptake could alter
+regional nutrient ﬂuxes. For example, in the Southern Ocean,
+large-scale cultivation may induce “nutrient trapping” (Wu
+et al., 2023), a phenomenon where nutrient removal and
+transport to the deep ocean by macroalgae limits downstream
+phytoplankton production in the low latitudes because less
+nutrients are transported out of the Southern Ocean, as previ-
+ously simulated in ocean Fe fertilisation experiments (Tagli-
+abue et al., 2023).
+Prior to large-scale implementation of macroalgae cultiva-
+tion, it is essential to estimate the potential CDR efﬁciency
+and assess its impact on marine biogeochemistry. Global
+ocean biogeochemical (OBGC) models provide a suitable
+scale for undertaking these assessments. Previous studies
+have estimated the potential of large-scale macroalgae CDR
+under different assumptions, such as different nutrient sce-
+narios (Arzeno-Soltero et al., 2023; Berger et al., 2023; Wu
+et al., 2023). Large-scale simulations of macroalgae culti-
+vation consistently show that nutrient limitations Arzeno-
+Soltero et al. (2023) and competition with phytoplankton Wu
+et al. (2023); Berger et al. (2023) can reduce macroalgae
+production, air–sea CO2 ﬂux, and therefore CDR efﬁciency.
+Moreover, large-scale deployment could negatively impact
+ocean ecosystems; such as lowering phytoplankton produc-
+tivity, expanding oxygen minimum zones (Wu et al., 2023;
+Berger et al., 2023), and can lead to net decreases in carbon
+sequestration (Bach et al., 2021).
+To optimise large-scale offshore macroalgae CDR, it is
+important to assess constraints beyond nutrient limitation,
+such as considering other cultivation protocols, micronutri-
+ent fertlisation and limitation, biomass sinking, and reminer-
+alisation pathways as these affect CDR efﬁciency and may
+impede natural carbon cycling. We address three key ques-
+tions in this study:
+1. To what extent can macroalgae cultivation and harvest-
+ing lead to additional oceanic CO2 uptake?
+2. How does large-scale macroalgae cultivation modify
+nutrient and light availability, and what are the result-
+ing biogeochemical responses of phytoplankton and the
+biological pump?
+3. What are the consequences of remineralisation-induced
+deoxygenation at depth when we sink harvested
+macroalgae biomass?
+We investigate these questions using global simulations of
+an OBGC model that includes macroalgae in a new marine
+aquaculture submodel, simulated under the “near-present-
+day” period under observational forcing. This framework al-
+lows us to explore a range of cultivation and harvesting sce-
+narios to assess mCDR efﬁcacy and evaluate its wider im-
+pacts on marine ecosystems and processes.
+Our study extends previous global assessments
+of macroalgae cultivation (e.g. Wu et al., 2023;
+Biogeosciences, 23, 3735–3754, 2026 https://doi.org/10.5194/bg-23-3735-2026
+
+--- p3 ---
+P. Anugerahanti et al.: Macroalgae cultivation and marine biogeochemistry 3737
+Arzeno-Soltero et al., 2023; Berger et al., 2023; Wu
+et al., 2025; Berger et al., 2025) by incorporating a suite
+of cultivation protocol experiments that explore the effects
+of harvest threshold, non-harvest loss, biomass extraction,
+nutrient supplementation, and limitation. This framework
+allows us to quantify how different modelling assumptions
+and protocols affect ocean biogeochemistry, including
+air–sea CO2 ﬂux, nutrient distribution, seaﬂoor oxygen, and
+phytoplankton NPP, providing a more comprehensive view
+of large-scale macroalgae cultivation in the global ocean.
+2 Method
+2.1 Ocean Model
+Our study uses a macroalgae model embedded within a cou-
+pled physical-biogeochemical ocean model. Ocean physics
+is represented by the Nucleus for European Modelling of the
+Ocean framework (NEMO; Madec, 2016). NEMO is com-
+posed of an ocean general circulation model coupled to a
+separate sea-ice model, the Sea Ice modelling Integrated Ini-
+tiative (SI3; Vancoppenolle et al., 2023). The NEMO domain
+used here (the extended ORCA1 grid; eORCA1) is at a hor-
+izontal resolution of approximately 1°, and uses a tripolar
+model grid and incorporates an equatorial band of enhanced
+resolution. Vertical space in NEMO is resolved into 75 z-
+levels that range in thickness from approximately 1 m at the
+surface to approximately more than 200 m at abyssal depths.
+Ocean biogeochemistry is represented by the Model of
+Ecosystem Dynamics, nutrient Utilisation, Sequestration and
+Acidiﬁcation (MEDUSA; Yool et al., 2013). MEDUSA is a
+dual size-class “intermediate complexity” ecosystem/biogeo-
+chemistry model that resolves nutrients and two size classes
+of phytoplankton, zooplankton, and detritus (NPZD) com-
+ponents. The smaller size class includes non-diatom phy-
+toplankton, microzooplankton and small particles of slow-
+sinking detritus, while the larger size class includes diatoms,
+mesozooplankton and large particles of fast-sinking detritus
+(the latter modelled implicitly). The biogeochemical cycles
+of N, Fe, C, silicon, oxygen, and alkalinity are represented,
+coupled in both ﬁxed and dynamic stoichiometric relation-
+ships.
+Air–sea CO2 ﬂux in NEMO-MEDUSA is calculated prog-
+nostically using standard equations for the partition of dis-
+solved inorganic carbon (DIC) into dissolved CO 2 and car-
+bonic acid, bicarbonate, and carbonate ions. Partitioning is
+a function of local temperature, salinity, DIC, and total alka-
+linity, and uses the MOCSY-2.0 carbonate chemistry routines
+(Orr and Epitalon, 2015). The exchange of CO 2 with the at-
+mosphere is then calculated from the dissolved CO2 fraction,
+atmospheric CO2, temperature, salinity, and surface winds,
+following the gas transfer parameterisation of Wanninkhof
+(2014). Because gas transfer is ﬁnite and wind speed depen-
+dent, the rate at which surface ocean pCO2 anomalies equi-
+librate with the atmosphere is limited, introducing a natural
+lag between biological carbon drawdown and atmospheric
+CO2 uptake. A full description of MEDUSA can be found in
+Yool et al. (2013), with the current version evaluated in Yool
+et al. (2021).
+The ocean model is forced at its surface boundary using a
+climatologically-adjusted version of the ERA-5 atmospheric
+reanalysis (Hersbach et al., 2020). Ocean physical ﬁelds and
+the biogeochemical ﬁelds of oxygen and nutrients (N and sil-
+icon) are initialised using the World Ocean Atlas 2023 (Rea-
+gan et al., 2024). As simulations are initialised from a time-
+point prior to the reference period of the GLODAP climatol-
+ogy (Lauvset et al., 2016), dissolved inorganic carbon (DIC)
+and alkalinity ﬁelds are initialised from prior simulations of
+the model (in the UKESM1 framework; Yool et al., 2021)
+to minimise bias in the CO 2 air–sea ﬂux due to model equi-
+libration. For other plankton tracers we use uniform nomi-
+nal values. Riverine nutrient inputs are not included in this
+conﬁguration, so nutrient supply is limited to oceanic initial
+conditions and internal cycling.
+This initial state is then simulated for two cy-
+cles of the forcing period between 1976 to 2024
+(2 ×49 years =98 years). This is done so that surface bio-
+geochemical properties reach quasi-equilibrium, minimising
+the drift during the experimental period when macroalgae are
+introduced (see Sect. 2.2). Note that, since DIC has a strong
+secular signal during the 1976–2024 period caused by ris-
+ing atmospheric pCO2, its concentration is reset to the 1976
+UKESM1 state at the beginning of each forcing cycle, and
+the rising atmospheric pCO2 is still simulated during the
+simulation until the end of the cycle. The temperature in-
+crease within this simulated period is relatively small com-
+pared to late 21st-century warming used in other CDR stud-
+ies (e.g. in Palmiéri and Yool, 2024) and therefore show lim-
+ited effects on the macroalgae and other biogeochemical trac-
+ers.
+2.2 Macroalgae Module
+mCDR by macroalgae is simulated by adding a new aquacul-
+ture module to MEDUSA. This module effectively represents
+macroalgae as being cultivated on a fabricated ﬂoating struc-
+ture that is anchored and immobile (Ross et al., 2022; Wu
+et al., 2023). As such, macroalgae is located on the ocean
+model’s grid but it is not advected by ocean currents, al-
+though it interacts with MEDUSA’s advected passive trac-
+ers. We assume that macroalgae cultivation started from the
+last 20 years of the control run (2004–2023), starting from a
+small initial biomass of 0.01 mmol N m−3. This initial value
+is consistent with other biological tracers in MEDUSA and
+serves as an “inoculation”, after which biomass grows in re-
+sponse to temperature, light and nutrient limitation.
+Fundamentally, the macroalgae growth and loss processes
+are similar to those of phytoplankton with the key differences
+subsequently outlined. Unlike MEDUSA’s phytoplankton,
+https://doi.org/10.5194/bg-23-3735-2026 Biogeosciences, 23, 3735–3754, 2026
+
+--- p4 ---
+3738 P. Anugerahanti et al.: Macroalgae cultivation and marine biogeochemistry
+Figure 1. Schematic diagram of the macroalgae model. Macroal-
+gae is grown 5 m below the surface, consuming C, N, and Fe. In
+the model, we limit the macroalgae growth to 30 m. Seaweed cul-
+tivation includes non-harvest loss and harvesting, where the latter
+is directly sunk to the seaﬂoor, contributing to seaﬂoor DIN, DIC,
+DFe, and Oxygen.
+modelled macroalgae biomass is static within the model grid
+and has a restricted vertical extent, by default from approxi-
+mately 5 to 30 m in the water column (10 model levels) fol-
+lowing previous modelling studies (Wu et al., 2023, 2025)
+and offshore cultivation experiment (Zollmann et al., 2023;
+Tullberg et al., 2022). This depth range is intended to
+represent large-scale offshore cultivation and differs from
+nearshore farming practices, where shallower deployments
+are common (e.g. Choi et al., 2025; Sato et al., 2023; Hwang
+et al., 2018). In an initial simulation, we found negligible dif-
+ferences between cultivating macroalgae between 1–30 and
+5–30 m (results not shown). Functionally, macroalgae growth
+is loosely based on that of MEDUSA’s phytoplankton, with
+separate chlorophyll (Chl) and N biomass, and with its rate
+governed by temperature and the availability of light and dis-
+solved inorganic nitrogen (DIN) and iron (DFe). No exter-
+nal nutrient inputs or pulsed fertilisation are applied. As a
+result macroalgae compete directly with phytoplankton for
+the same nutrient resources. Fig. 1 presents a schematic of
+the macroalgae model and its relationships with MEDUSA’s
+dissolved tracers.
+In terms of loss processes, while the simulated macroal-
+gae incur non-harvest losses, they are assumed not to be ex-
+plicitly grazed by zooplankton. However, their cultivation in-
+volves active harvesting, the precise mechanism and fate of
+which forms part of the experimental design described below.
+Following the work of Arzeno-Soltero et al. (2023), we use
+multiple species in our macroalgae module with: two cold
+water species ( Macrocystis and Saccharina) and two warm
+water species (Sargassum and Euchema). These taxa span a
+board range of thermal niches and cultivation context: cold
+water species usually occupies high latitude nutrient-rich up-
+welling system, commonly found in the North Atlantic aqua-
+culture industry (Veenhof et al., 2024), while warm water
+species are predominantly cultivated in tropical and subtrop-
+ical regions (Hayashi et al., 2017; Magcanta-Mortos et al.,
+2025). All four are represented in identical functional from,
+with a number of shared parameters, but each species has
+different values for certain key parameters. These include
+optimal temperature range (between T1
+opt and T2
+opt), half-
+saturation constant for DIN uptake ( kDIN), and C :N ra-
+tio ( 2C:N) adopted from Arzeno-Soltero et al. (2023). Al-
+though these taxa differ in their real-world cultivation meth-
+ods and physiological traits, they are represented using a
+common idealised cultivation framework to isolate ﬁrst-order
+biogeochemical effects at large spatial scales. We acknowl-
+edge that growth rates, carbon content, and other physiolog-
+ical traits vary considerably across and within taxa in reality
+(Sato et al., 2025), but our choice rather reﬂects a functional
+representation designed to capture ﬁrst-order biogeochem-
+ical effects at global scale. Our analysis therefore focuses
+on the sensitivity of large-scale biogeochemical responses to
+macroalgal cultivation.
+Macroalgae growth is limited by temperature ( TL), light
+(LL), and nutrient ( NL), and its losses comprises of non-
+harvest loss Loss noharv and harvesting loss Loss harv. There-
+fore the change in each macroalgae type, Mn is calculated
+by:
+dMn
+dt =Growth −Lossnoharv −Lossharv (1)
+The temperature limitation term is similar to a Gaus-
+sian probability curve with ﬂat peak, adopted from Arzeno-
+Soltero et al. (2023):
+TL =exp
+(
+β1(T −T1,opt)2
+)
+, T <T1,opt (2)
+TL =exp
+(
+β2(T −T2,opt)2
+)
+, T >T2,opt (3)
+TL =1,T =Topt (4)
+Where Topt is a 5 °C optimal temperature range for each
+macroalgae group. β1 and β2 are adjusted near the lower
+(β1) and upper temperature limits (β2) to reach zero, respec-
+tively. The temperature limitation function acts as a smooth
+growth ﬁlter rather than a binary on-off switch. As such,
+growth declines gradually as temperature departs from the
+optimal range for each represented taxon, ensuring more re-
+alistic transitions across latitude and season.
+Biogeosciences, 23, 3735–3754, 2026 https://doi.org/10.5194/bg-23-3735-2026
+
+--- p5 ---
+P. Anugerahanti et al.: Macroalgae cultivation and marine biogeochemistry 3739
+Light limitation is formulated in the same way as in phy-
+toplankton:
+LL = µTL ˆαmI
+(
+(µTL)2 +ˆα2mI2)0.5 (5)
+Where I is the irradiance and ˆα is the initial slope of
+photosynthesis-irradiance curve, so that macroalgae with a
+high chlorophyll content have an elevated response to irradi-
+ance.
+Macroalgae compete with phytoplankton to obtain nu-
+trients ( n), and nutrient uptake ( nup) is formulated using
+Michaelis–Menten kinetics:
+nup = n
+km +n (6)
+Unlike the default formula for phytoplankton, in the
+macroalgae default simulation, we assume that Fe is supple-
+mented (Fe up ==1) and only DIN is the limiting nutrient.
+However, we allow multiple nutrient limitation, by using the
+Liebig’s law of minimum, described below (NL):
+NL =min(DINup,Feup) (7)
+In addition to harvesting, simulated macroalgae experi-
+ence non-harvest losses, which represents biomass losses
+outside deliberate harvesting, such as physical erosion, ag-
+ing, fragmentation, and implicit grazing processes. Non-
+harvesting loss are transferred directly to the slow detrital
+pool, where they are remineralised according to the stan-
+dard MEDUSA slow sinking detritus formulation. As a re-
+sult, processes such as direct DOC release during production
+are implicitly subsumed within the detrital pathway rather
+than treated explicitly:
+Lossnoharv =m2maxMn (8)
+Where m2max is the rate of mortality.
+For harvesting, once total integrated macroalgae biomass
+at a grid point has reached the target harvesting threshold
+(TW), it is harvested over the course of a single simulated
+day, using a linear loss term and parameter m1max. Other-
+wise, the macroalgae continues to grow.
+Lossharv =m1maxMn (9)
+In the default case, harvested macroalgae biomass is as-
+sumed to be baled-up and immediately sunk to the seaﬂoor in
+the same water column, so that the associated carbon biomass
+is durably stored and isolated from the surface ocean and
+atmosphere. This process is formulated similarly to that of
+fast-sinking organic detritus in MEDUSA (see Sect. 2.3.10
+of Yool et al., 2013), but with a different remineralisation
+length-scale, and without the inﬂuence of any biomineral
+ballasting. The value of the length-scale is set to consider-
+ably deeper than the seaﬂoor (40 km) to represent this active
+baling and deposition that aims to ensure that the harvested
+biomass reaches the seaﬂoor does not undergo substantial de-
+cay. The organic material reaching the seaﬂoor in this way is
+added to MEDUSA’s existing benthic reservoirs and is rem-
+ineralised from these in the same manner as material arriving
+via the natural biological pump (i.e. slow remineralisation to
+DIN, DIC and DFe with the associated consumption of oxy-
+gen). This approach avoids cultivated macroalgae biomass
+undergoing remineralisation in the upper water column and
+increases the efﬁciency with which ﬁxed CO2 is stored in the
+ocean (and removed from exchange with the atmosphere).
+Parameter values used in these equations are described in Ta-
+ble 1.
+Note that MEDUSA resolves biological respiration and
+remineralisation for both phytoplankton and macroalgae at
+every depth level and timestep. Air–sea CO2 ﬂux is therefore
+driven by the net change in surface DIC after all biological
+production, community respiration, grazing, and reminerali-
+sation processes operate, rather than by NPP alone. The net
+ecosystem production (NEP) signal is thus an emergent prop-
+erty of the model’s coupled biological and chemical state.
+After initialisation and a spin-up period (see Sect. 2.1), we
+run the control model (NEMO-MEDUSA only) using ERA-
+5 forcing from 1976 until 2024. We assume that macroalgae
+cultivation started from the last 20 years of the control run
+(2004–2023). We will focus on quantifying CO 2 sequestra-
+tion, biomass harvested, and assessing how harvesting strat-
+egy would affect ocean biogeochemistry including nutrient
+cycles (N and Fe), phytoplankton net primary production
+(NPP) and plankton biomass, carbonate chemistry (air–sea
+CO2 ﬂux), seaﬂoor oxygen, and carbon pool distributions.
+The results shown in this manuscript are the average from
+2015–2024.
+2.3 Experimental Design
+To assess the biogeochemical impacts of large-scale macroal-
+gae cultivation, we compare a baseline MEDUSA simu-
+lation with one incorporating dynamic macroalgae growth
+(MEDUSA +Macroalgae). Building on this framework, we
+conduct four sensitivity experiments to explore key interven-
+tion strategies and test modelling uncertainties:
+1. varying the biomass threshold for harvesting and sink-
+ing
+2. increasing non-harvest loss
+3. extracting harvested biomass from the ocean system en-
+tirely rather than sinking it
+4. applying Fe limitation.
+These experiments and shorthands are summarised in Ta-
+ble 2.
+In all experiments we deﬁne the target biomass as the sum
+of local integrated macroalgae biomass in mmol N m −2.
+https://doi.org/10.5194/bg-23-3735-2026 Biogeosciences, 23, 3735–3754, 2026
+
+--- p6 ---
+3740 P. Anugerahanti et al.: Macroalgae cultivation and marine biogeochemistry
+Table 1. Parameter table for different macroalgae species. The different macroalgae parameters are based on Arzeno-Soltero et al. (2023)
+(Supplementary material). C :N ratio is based on the initial cell quota of different macroalgae species from the same study. We apply
+a common set of physiological parameters across macroalgal taxa in order to focus on ﬁrst-order biogeochemical responses rather than
+species-speciﬁc physiological variability.
+Parameter Symbol Units Saccharina Sargassum Eucheuma Macrocystis
+DIN half-saturation uptake constant kDIN mmol N m−3 2.00 2.95 5.60 10.13
+Optimum Temperature 1 T1,opt °C 10.0 20.5 22.5 13.0
+Optimum Temperature 2 T2,opt °C 15.0 25.5 27.5 18.0
+Biomass C :N ratio 2C:N mol C(mol N)−1 26.8 34.3 34.3 26.8
+Maximum growth rate µm d−1 0.2 (Zhang et al., 2016; Arzeno-Soltero et al., 2023)
+Chl aspeciﬁc initial slope of P-I curve ˆαm 15 (Enríquez et al., 1996)
+DFe half-saturation uptake constant kDFe mmol Fe m−3 1.5 ×10−3(Paine et al., 2023)
+Biomass Fe :N ratio 2Fe:N mol N(mol Fe)−1 5.08 ×10−3(Sharma et al., 2018)
+Non-harvest loss m2max d−1 0.025 (Arzeno-Soltero et al., 2023)
+Adjusted coefﬁcient lower T limit β1 0.03 (Arzeno-Soltero et al., 2023)
+Adjusted coefﬁcient upper T limit β2 0.1 (Arzeno-Soltero et al., 2023)
+Fraction of macroalgae that are harvested m1max d−1 0.9
+Target harvesting threshold TH mmol N m −2 400 (Bak et al., 2018; Wang et al., 2020)
+Carbon content of dry macroalgae CDW 0.3 (Chung et al., 2011)
+Wet weight :Dry Weight WW :DW 9.33 (Van Der Molen et al., 2018)
+Table 2.Experiment summary table. Macroalgae experiments are initialised from the Control simulation in 2004 and simulated for 20 years.
+Experiment Simulation description Run period
+Control NEMO-MEDUSA 1976–2023
+Default (Harvest 400) +Macroalgae, harvest at 400 mmol N m−2, Fe fertilised 2004–2023
+Harvest 200 +Macroalgae, harvest at 200 mmol N m−2, Fe fertilised 2004–2023
+Harvest 800 +Macroalgae, harvest at 800 mmol N m−2, Fe fertilised 2004–2023
+High Loss +Macroalgae, non harvesting loss =0.05 d−1, Fe fertilised 2004–2023
+Extraction +Macroalgae, no biomass sinking, Fe fertilised 2004–2023
+Fe limitation +Macroalgae, with Fe limitation 2004–2023
+The default target biomass is 400 mmol N m −2
+(500 g dry weight (DW)m−2), resulting in two harvests
+a year on average based on studies by Bak et al. (2018);
+Wang et al. (2020), although warmer macroalgae species can
+be harvested up to 12 times a year (Valderrama et al., 2013).
+To assess the sensitivity of target biomass in harvesting, we
+vary the weight to 200 and 800 mmol N m −2. Macroalgae
+are not harvested until they reach these target biomasses,
+so will continue to grow until they do (and will continue
+to experience non-harvest losses). Harvesting involves
+decreasing the biomass of macroalgae by 90 % during the
+harvest day. Since Fe is one of the limiting nutrients for
+macroalgae, we prescribe Fe :N ratio of 5.1 ×10−3 and half
+saturation constant of 1.5×10−3 based on laboratory studies
+(Sharma et al., 2018; Paine et al., 2023). However, in the
+default simulation (as well as all other experiments except
+for Fe limitation), we assume that macroalgae are only
+limited by DIN. This corresponds to an assumption that Fe is
+supplemented, following established farming practices Ya-
+mamoto et al. (2017), and that it is at non-limiting (replete)
+concentrations. When macroalgae is being remineralised,
+the added Fe will also be released.
+To determine whether CDR is efﬁcient within a certain
+region, we use two different CDR efﬁciency metrics; efﬁ-
+ciency calculated using macroalgae NPP (CDR eff NPP) and
+harvested macroalgae biomass (CDReffHarv). CDReff NPP can
+be calculated as the proportion between macroalgae NPP and
+the additional air–sea CO 2 ﬂux within each grid cell (CDR
+ﬂux) (Berger et al., 2023):
+CDReff NPP =CO2 ﬂuxmacroalgae −CO2 ﬂuxcontrol
+Macroalgae NPP
+×100 % (10)
+If annual average macroalgal NPP associated carbon is
+equivalent to the annual average of additional atmospheric
+CO2 uptake within a grid cell then the CDR efﬁciency would
+be 100 %, as it is assumed that the macroalgae-induced
+DIC deﬁcit within the grid cell has driven the CO 2 uptake.
+Biogeosciences, 23, 3735–3754, 2026 https://doi.org/10.5194/bg-23-3735-2026
+
+--- p7 ---
+P. Anugerahanti et al.: Macroalgae cultivation and marine biogeochemistry 3741
+Figure 2. Macroalgae Biomass (a), NPP (b), harvest (c), and percentage of how much NPP are harvested (d) from the default experiment
+averaged between 2015–2024.
+The calculation of CDR eff NPP is therefore a net measure,
+incorporating macroalgal production, phytoplankton feed-
+back, and air–sea carbon equilibration collectively (Berger
+et al., 2023). It should be noted that we use annual aver-
+age macroalgae NPP, to account for macroalgae seasonality,
+whereas the modelling study by Berger et al., 2023 uses pre-
+scribed maximal macroalgal NPP.
+To calculate how much carbon is assumed to be durably
+stored, we calculate CDR efﬁciency using the proportion be-
+tween harvested macroalgae biomass and the CDR ﬂux (Wu
+et al., 2025; Ocean Visions and Monterey Bay Aquarium Re-
+search Institute, 2022):
+CDReff NPP =CO2 ﬂuxmacroalgae −CO2 ﬂuxcontrol
+Macroalgae Harvest
+×100 % (11)
+3 Results
+3.1 Seaweed Production and Harvesting
+In the default simulation, macroalgae occupies
+51.7 ×106 km2, accounting for approximately 14.35 %
+of the global ocean surface. Macroalgae were primarily
+distributed across nitrogen-rich surface waters and major
+upwelling zones, including the Equatorial Paciﬁc, North
+Paciﬁc, North Atlantic, Southern Ocean, and coastal re-
+gions such as Chile, Argentina and Namibia (Fig. 2a). The
+average annual macroalgae NPP of 111.1 g C m −2 yr−1
+(40.34 Pg C yr−1) was similar in magnitude to the average
+phytoplankton NPP from the control run (47.7 Pg C yr −1).
+The most dominant macroalgae species are Saccharina
+and Sargassum in high and low latitudes, respectively (see
+Fig. S1 in the Supplement), with the former contributing
+the most to macroalgae NPP (36.11 Pg C yr −1). The an-
+nual harvest yield that is sunk to the deep ocean reached
+12.5 Pg C yr−1 (135.59 tDW (tonne Dry Weight) km−2 yr−1),
+31.1 % of the macroalgae NPP, with a high proportion
+harvested in the North Atlantic, Southern Ocean, and along
+the coast of Chile (Figs. 2b–d and 3). The spatial patterns
+of macroalgae, NPP, and nutrients shown here are emer-
+gent outcomes of open-ocean biogeochemical conditions
+within a coarse-resolution global model, and should be
+interpreted as indicating potential cultivation areas and not
+as plausible regions for macroalgae farms. Many regions
+identiﬁed as productive for macroalgae would present
+extreme technological, logistical, and societal challenges.
+Different cultivation protocols and model assumptions af-
+fect macroalgae outcomes. Varying the harvesting threshold
+changes NPP magnitude while preserving the general spa-
+tial pattern (Figs. S2 and S3 in the Supplement). Harvest 800
+led to less harvested biomass ( −8.7 %), higher area of cov-
+https://doi.org/10.5194/bg-23-3735-2026 Biogeosciences, 23, 3735–3754, 2026
+
+--- p8 ---
+3742 P. Anugerahanti et al.: Macroalgae cultivation and marine biogeochemistry
+Figure 3. Global macroalgae cultivation and its inﬂuence on air–sea carbon ﬂux across all experiments averaged between 2015–2024.
+(a) Absolute values of macroalgae primary production, phytoplankton primary production, the resulting enhancement in air–sea CO 2 ex-
+change (CDR ﬂux), and harvest in Pg C yr−1. (b) CDR efﬁciency and harvest expressed as a proportion of macroalgae NPP (CDR eff NPP).
+Dark green bar shows the decline of phytoplankton net primary production.
+erage (+6.28 %), and higher macroalgae NPP (+49 %). Har-
+vest 200 decreases macroalgae coverage (−5.43 %), reduced
+total macroalgae NPP (−30 %), and modestly raised the har-
+vested biomass (+13 %) due to more frequent harvest (see
+Fig. 3). This resulted in a higher harvest efﬁciency (i.e., har-
+vested biomass as a fraction of macroalgae NPP, see Fig. S3b
+in the Supplement) compared to the default simulation (Har-
+vest 400). Other protocols also affected macroalgae produc-
+tion, Fig. 3. Extraction shows slight decreases of macroal-
+gae NPP and area (by −1.37 %). Introducing Fe limitation
+(i.e. stopping Fe supplementation), dramatically suppressed
+macroalgae growth and harvest was almost entirely elimi-
+nated (−99.2 %), and the cultivated area shrank by 47.95 %.
+Macroalgae NPP also declined by 72.8 %, especially in re-
+gions where Fe concentration is low, such as the Equatorial
+and North Paciﬁc (see Fig. S2f in the Supplement). Higher
+non-harvesting loss also signiﬁcantly reduced macroalgae
+area (44.6 %), NPP and harvest.
+3.2 mCDR Efﬁciency and CO 2 Flux
+Under default simulation conditions assuming no Fe lim-
+itation, global-scale macroalgae cultivation enhanced net
+air–sea CO2 ﬂux by approximately 11.0 Pg C yr−1 (equiva-
+lent to 40.3 Pg CO2 yr−1; Fig. 3), while without macroalgae,
+Biogeosciences, 23, 3735–3754, 2026 https://doi.org/10.5194/bg-23-3735-2026
+
+--- p9 ---
+P. Anugerahanti et al.: Macroalgae cultivation and marine biogeochemistry 3743
+Figure 4. CO2 ﬂux for (a) the control and (b) the difference between control and default macroalgae simulations. We also calculate the
+proportion of additional CO2 ﬂux and macroalgae NPP, expressed as CDReffHarv.
+CO2 ﬂux is only 1.4 Pg C yr−1, indicating a substantial con-
+tribution to marine carbon dioxide removal (mCDR). The in-
+crease in CO2 ﬂux under the default simulation is sufﬁcient to
+limit warming to +2 °C (between 0.7–3.6 Pg C yr−1 (DeAn-
+gelo et al., 2021; IPCC, 2022)). Although 31.1 % of primary
+production is being harvested and sunk, the CDR eff NPP (the
+proportion of additional CO 2 ﬂux to macroalgae NPP) was
+only 27.3 % but CDReffHarv was 87.9 %. CDReff NPP also var-
+ied regionally. High-efﬁciency zones (CDR eff NPP >50 %)
+were simulated along the Southern Ocean, while low-
+efﬁciency areas ( <10 %) emerged in the central Equatorial
+Paciﬁc, off the western coast of North Japan, and offshore
+South Africa (Fig. 4c). Areas off southern coast of Chile,
+exhibited net outgassing due to surface DIC accumulation
+(Fig. 4b). Since additional CO2 ﬂux often occurs outside har-
+vesting area (Fig. 2c and Fig. 4b), we do not show efﬁciency
+maps for CDReff Harv.
+The mCDR efﬁciency is sensitive to cultivation protocol.
+Harvest 200 slightly decreased the CO 2 ﬂux, improved the
+CDReff NPP to 38.4 % (Macroalgae NPP of 27.95 Pg C yr−1,
+CDR ﬂux of 10.73 Pg C yr−1), but slightly lowers CDReffHarv
+to 86.1 %, due to lower CDR ﬂux. Whereas Harvest 800 re-
+duced the CDR ﬂux to 9.6 Pg C yr−1 and lowered CDReff NPP
+to 16.0 %, but slight increases CDR effHarv to 89.4 %. In
+all threshold scenarios, the Equatorial Paciﬁc consistently
+showed the lowest CDReff NPP, whilst modest improvements
+occurred in the Southern Ocean under the low-threshold sce-
+nario (Fig. S4b in the Supplement).
+Further amendments to the cultivation strategies and mod-
+elling assumptions also inﬂuenced mCDR outcomes, Fig. 3.
+The High Loss experiment increases macroalgae NPP to
+60.18 Pg C yr−1 because of the regenerated nutrients from
+non-harvesting loss, but reduced global CO 2 ﬂux into the
+ocean to 7.3 Pg C yr−1, because there are less macroalgae
+harvested and sunk, which reduces CDR eff NPP to 16.0 %,
+but slightly increases CDR effHarv to 88.4 %. Extraction in-
+creased the global CO 2 ﬂux by 0.13 Pg C yr −1, because
+of less remineralisation in shallow waters, which induced
+CO2 ﬂux. This protocol also has the highest CDR effHarv of
+91.7 % due to higher CDR ﬂux. Simulating realistic Fe lim-
+itation constraints on macroalgae growth causes outgassing
+by contributing 0.2 Pg C yr−1 to the atmosphere, indicating
+that scaled-up macroalgae cultivation without Fe fertilisa-
+tion is not an effective mCDR technique (negative CDR efﬁ-
+ciency, −1.6 %).
+3.3 Impact of Macroalgae Cultivation on Ocean
+Biogeochemistry
+Macroalgae cultivation had signiﬁcant effects on surface nu-
+trient concentrations and oxygen levels, primarily in areas
+of cultivation and harvesting, summarised in Table 3. In the
+default simulation, surface DIN declined by 53.1 %. This de-
+cline was co-located with high macroalgae productivity. Be-
+cause of the assumption of Fe supplementation, surface DFe
+increases by 90.26 % from non-harvesting loss. Furthermore,
+to grow macroalgae ubiquitously in the default run, on av-
+erage 1.4 Pg Fe yr−1 was added to the ocean. The increased
+DFe occurs in areas occupied by macroalgae. DIN and DFe
+accumulation was also found near the seaﬂoor at deposition
+sites, reﬂecting remineralisation of sunken biomass. Due to
+high Fe :N ratio of macroalgae, the increase in seaﬂoor DFe
+can reach up to 3×the control simulation.
+Altering the harvest threshold had a signiﬁcant effect on
+surface nutrients (Table 3 and Fig. S5a–h in the Supple-
+ment). Harvest 200 shows slightly weaker DIN drawdown
+(−50.3 %), while Harvest 800 showed a slightly stronger
+DIN drawdown (−53.9 %). These experiments also produce
+higher and lower surface DFe compared to the control sim-
+ulation (83.56 % and 102.84 % more DFe for Harvest 200
+and Harvest 800, respectively). Among the alternative culti-
+vation protocols, higher non-harvesting loss rate leads to less
+DIN decline ( −42.5 %) and lower DFe increase (41.05 %).
+In contrast, the Extraction experiment removed the benthic
+DIN enrichment entirely, and shows a slight benthic DFe in-
+crease, while having similar surface impacts to the default
+run. For the Fe limited experiment, the surface DIN and
+DFe increases and decreases by 47.2 % and −30.7 %, re-
+spectively. At the seaﬂoor, the DIN concentration declines
+https://doi.org/10.5194/bg-23-3735-2026 Biogeosciences, 23, 3735–3754, 2026
+
+--- p10 ---
+3744 P. Anugerahanti et al.: Macroalgae cultivation and marine biogeochemistry
+Table 3. Summary of absolute concentrations and percentage changes across macroalgae cultivation protocols, relative to the control simu-
+lation, for DIN and Fe at the surface and seaﬂoor, Oxygen at the seaﬂoor, as well as integrated phytoplankton NPP, surface phytoplankton,
+and zooplankton biomass.
+control Harvest 200 Default Harvest 800 High Loss Extraction Fe limitation
+Surface DIN (mmol m−3) 6.19 3.08 2.90 2.85 3.56 2.89 9.11
+1(%) −50.3 −53.1 −53.9 −42.5 −53.3 +47.2
+Surface DFe (mmol m−3) 0.60 ×10−3 1.10×10−3 1.14×10−3 1.22×10−3 0.85×10−3 1.13×10−3 0.42×10−3
+1(%) +83.6 +90.3 +102.8 +41.1 +89.1 −30.7
+Seaﬂoor DIN (mmol m−3) 30.31 31.01 30.96 30.86 30.76 29.81 30.17
+1(%) +2.3 +2.1 +1.8 +1.5 −1.7 −0.5
+Seaﬂoor DFe (mmol m−3) 0.55 ×10−3 1.61×10−3 1.59×10−3 1.42×10−3 0.56×10−3 0.55×10−3 0.55×10−3
+1(%) +195.1 +191.7 +159.5 +3.0 +1.3 +1.6
+Seaﬂoor oxygen (mmol m−3) 205.5 162.6 163.7 168.8 176.6 205.8 205.1
+1(%) −20.9 −20.3 −17.9 −14.1 +0.2 −0.2
+Phytoplankton (mmol m−3) 0.37 0.22 0.20 0.19 0.24 0.20 0.27
+1(%) −40.7 −45.4 −48.1 −35.8 −46.0 −26.1
+Zooplankton (mmol m−3) 0.26 0.13 0.14 0.16 0.17 0.13 0.19
+1(%) −49.6 −47.2 −36.8 −34.5 −48.1 −27.8
+Phytoplankton NPP (Pg C yr−1) 47.7 26.0 24.0 23.0 29.5 23.8 31.7
+1(%) −45.5 −49.8 −51.9 −38.2 −50.2 −33.6
+by 0.48 % because of the lack of harvest but DFe increases
+by 1.64 % due to high Fe :N ratio.
+Oxygen concentrations were affected by both macroalgae
+growth and biomass disposal. At the seaﬂoor, oxygen losses
+reached 20.3 % on average globally, but can reach 70 % de-
+cline in the harvesting and deposition areas (see Fig. 2c).
+These areas can also become suboxic (Fig. 5k), which cov-
+ers 7.9 % of the seaﬂoor, compared to 0.5 % in the control
+simulation.
+Impact on oxygen concentration is closely linked with
+harvesting threshold (Table 3 and Figs. S5o–u and S6 in
+the Supplement). Harvest 200 led to greater seaﬂoor oxygen
+loss. Whereas Harvest 800 reduced oxygen depletion at the
+seaﬂoor due to less deposition. Similarly, High Loss shows
+lower oxygen loss in the deep ocean, as less macroalgae is
+harvested (see Fig. 3). In contrast, the Extraction experiment
+eliminated benthic oxygen loss. The inclusion of Fe limita-
+tion also shows very low benthic oxygen less compared to
+other experiments owing to suppressed harvest and sinking
+(Fig. S6f and g in the Supplement).
+Large-scale macroalgae cultivation substantially altered
+surface nutrient availability and light conditions, leading to
+pronounced changes in the phytoplankton NPP. Note that
+these changes reﬂect competition for nutrients and light as
+represented in the model and provide an indicative esti-
+mate of the potential biogeochemical response, rather than
+a detailed prediction of realised ecosystem behaviour. In
+the default simulation, phytoplankton NPP fell by 49.78 %
+(−24.81 Pg C yr−1), accompanied by declines of in phy-
+toplankton biomass (45.40 %) and zooplankton biomass
+(47.16 %), with the largest reductions in nutrient-rich and
+upwelling regions (Fig. 6b, e, and h). There are also areas
+where both phytoplankton and zooplankton concentrations
+are increasing, such as the polar Southern Ocean (Fig. 6d, e,
+and f), which may occur due to the increase in DFe concen-
+tration (Fig. 5d–f). Adjusting harvesting threshold modiﬁed
+the severity but not the direction of these changes (Fig. 7c, d,
+j, and k in the Supplement): Harvest 200 slightly alleviated
+phytoplankton biomass and NPP losses but intensiﬁed zoo-
+plankton declines, while Harvest 800 worsened phytoplank-
+ton and NPP reductions but not as much zooplankton decline
+as the default run.
+Other modelling considerations, such as imposing higher
+non-harvest loss would reduce less phytoplankton biomass,
+NPP, and zooplankton biomass. Extraction had little effect on
+plankton dynamics compared to the default, suggesting that
+surface processes dominate short-term responses. Imposing
+Fe limitation sharply constrained macroalgal growth and
+partly restored surface nutrients, especially DIN, yet phy-
+toplankton and zooplankton showed net decline (Table 3),
+although regions such as the Indian, Atlantic, and parts of
+North Paciﬁc did exhibit increased phytoplankton and zoo-
+plankton concentrations (Fig. S7 in the Supplement). These
+results underscore that ecosystem-wide impacts persist even
+when macroalgae productivity is minimal.
+4 Discussion
+Our study extends previous large-scale macroalgal cultiva-
+tion modelling by focusing on cultivation protocols, such as
+harvesting and extracting biomass, physiological constraints,
+and biogeochemical feedbacks using the NEMO–MEDUSA
+ocean biogeochemistry model. This approach allowed us to
+assess not only the theoretical mCDR potential of large-scale
+Biogeosciences, 23, 3735–3754, 2026 https://doi.org/10.5194/bg-23-3735-2026
+
+--- p11 ---
+P. Anugerahanti et al.: Macroalgae cultivation and marine biogeochemistry 3745
+Figure 5. Changes in nutrients distribution in the surface between control and the default macroalgae simulation.(a), (d), and (g) show DIN,
+DFe, and seaﬂoor oxygen from the control simulation, respectively, while from the default simulations are shown in (b), (e), and (h). The
+difference between the two simulations are shown in (c), (f), and (i).
+macroalgae cultivation, but also the ecological trade-offs as-
+sociated with different deployment strategies and assump-
+tions.
+Our default simulation is broadly consistent with previ-
+ous observations and models. Simulated macroalgae NPP
+(111.1 g C m−2 yr−1) falls within the observed global range
+of 91–522 g C m−2 yr−1 (Hurd et al., 2014; Duarte et al.,
+2017; Paine et al., 2021. The simulated harvesting yield
+of 135.6 tDW km−2, is slightly smaller than previous mod-
+elling study (Wu et al., 2023), yet remains within the ob-
+servational range (Peteiro et al., 2014). Macroalgae biomass
+hotspots align with previously reported patterns from mod-
+els (e.g. Arzeno-Soltero et al., 2023; Wu et al., 2023) and
+the estimated suitable ocean area for macroalgae cultivation,
+(51.7 ×106 km2 of the ocean) agrees with previous estimates
+using N :P ratios and Earth system models (Froehlich et al.,
+2019; Wu et al., 2023). These agreements show that our sim-
+ulation captures the key ﬁrst-order biogeochemical drivers
+relevant to large-scale macroalgae cultivation.
+From the default simulation, global macroalgae cultivation
+has the potential to increase CO 2 uptake by 11.0 Pg C yr−1
+exceeding the amount required to align with 2 °C climate
+pathway (0.7–3.6 Pg C yr−1 by mid-century DeAngelo et al.,
+2022; IPCC, 2022). This magnitude is higher than the earlier
+global cultivation study of Wu et al. (2023) (3.63 Pg C yr−1),
+which may be due to no phosphate limitation and Fe sup-
+plementation in our simulation. Relative to macroalgal NPP
+the increase in CO 2 uptake remains modest ( ∼27 %, see
+Fig. 3), and is lower than a modelling cultivation study within
+EEZs (58 %; Berger et al., 2023). It is important to note
+https://doi.org/10.5194/bg-23-3735-2026 Biogeosciences, 23, 3735–3754, 2026
+
+--- p12 ---
+3746 P. Anugerahanti et al.: Macroalgae cultivation and marine biogeochemistry
+Figure 6. Plankton biomass and phytoplankton NPP and how it changes after macroalgae cultivation. The top, middle, and bottom rows
+show phytoplankton biomass, zooplankton biomass, and phytoplankton NPP. Control simulations are shown in (a), (d), and (g), while (b),
+(e), and (h) shows the default macroalgae simulation. The difference between the two simulations are shown in (c), (f), and (i).
+that the 27 % CDR efﬁciency already accounts for the dis-
+placement of phytoplankton productivity. CDR eff NPP mea-
+sures the fraction of macroalgal NPP that results in addi-
+tional CO2 uptake by the ocean, relative to a control simu-
+lation without macroalgae (Eq. 10, following Berger et al.,
+2023). The 50 % suppression of phytoplankton NPP reported
+in Sect. 3.3 is therefore not an additional loss to be subtracted
+from the 27 % ﬁgure, it is already embedded within it. In
+other words, macroalgae cultivation under the default sce-
+nario replaces roughly half of the natural biological pump
+while delivering only 27 % additional CDR, highlighting the
+modest net climate beneﬁt relative to the scale of ecosystem
+disruption. This reﬂects the strong nutrient constraints on bi-
+otic mCDR.
+Although up to 87.9 % of the CO 2 uptake in our simu-
+lations is associated with harvested and sunk biomass, only
+31 % of macroalgal production is actually harvested, indi-
+cating that most ﬁxed carbon is lost than durably stored.
+While our idealised experiments allow macroalgae cultiva-
+tion over large oceanic areas, such conﬁguration should be
+viewed as upper-bound scenarios. When cultivation is re-
+stricted to shelf-sea area (depth <200m, Fig. S8 in the Sup-
+plement), simulated CO2 uptake is reduced to 0.81 Pg C yr−1
+using default simulation condition, higher than that in pre-
+vious EEZ study (0.21 Pg C yr−1, Berger et al., 2023). This
+also suggests that constraining the spatial extent of cultiva-
+tion affects the magnitude, rather than direction of biogeo-
+chemical response. As with other biotic CDR approaches, the
+net removal ultimately depends on both biogeochemical con-
+Biogeosciences, 23, 3735–3754, 2026 https://doi.org/10.5194/bg-23-3735-2026
+
+--- p13 ---
+P. Anugerahanti et al.: Macroalgae cultivation and marine biogeochemistry 3747
+straints and equilibration timescales governing air–sea CO 2
+exchange.
+4.1 Biogeochemical Impacts
+The enhanced CO 2 uptake in the default scenario was ac-
+companied by major biogeochemical side-effects. Macroal-
+gae cultivation reduced global phytoplankton NPP and zoo-
+plankton biomass by almost half the control model, which
+is caused by DIN depletion in surface waters. This decline
+exceeded 50 %, consistent with nutrient robbing seen in pre-
+vious modelling studies (Aldridge et al., 2021; Boyd et al.,
+2022; Wu et al., 2023). However it is also important to
+note that the macroalgae submodule includes only a sim-
+ple loss term and does not explicitly resolve grazing or
+other higher trophic food-web feedbacks (e.g. in Wu et al.,
+2023, 2025 zooplankton grazing is explicitly represented).
+Additionally, MEDUSA only represents two phytoplankton
+functional types, which do not fully capture the diversity
+of nutrient acquisition strategies and ecological responses
+present in natural systems. As a result, the simulated re-
+duction in phytoplankton NPP and zooplankton biomass re-
+ported here may represent an overestimation, because ex-
+plicit herbivory on macroalgae could recycle nutrients and
+reduce the impact on phytoplankton NPP, as illustrated in the
+High Loss experiment (see Fig. 3). A more diverse represen-
+tation of phytoplankton functional types could also alter the
+magnitude and spatial pattern of NPP responses. This makes
+the simulated phytoplankton response in this study a ﬁrst-
+order biogeochemical estimate of potential competition ef-
+fects.
+Sustaining large-scale global macroalgal cultivation re-
+quired Fe supplementation, which drove a ∼90 % increase
+in surface DFe and up to 3 ×increase at the seaﬂoor due
+to the remineralisation of biomass deposition. Despite the
+DFe enrichment phytoplankton NPP biomass declined by
+nearly half (see Fig. 3, Table 3) due to macronutrient robbing
+by macroalgae. An ocean Fe fertilisation modelling study
+also showed large-scale Fe fertilisation caused enhanced con-
+sumption of major nutrients in surface waters, and also re-
+duces nutrients availability for lower latitudes, which off-
+sets overall NPP (Tagliabue et al., 2023). This suggests that
+mCDR approaches can risk redistributing ecological pres-
+sure, while also suppressing additional carbon removal from
+phytoplankton.
+Deep-sea biogeochemistry will also be altered due to
+macroalgal deposition. In the default simulation, deep-sea
+oxygen losses can reach suboxic levels in deposition zones
+(Fig. 5j-l) which has been a concern in previous studies (Wu
+et al., 2023; Levin et al., 2023; Chopin et al., 2024). Severe
+deoxygenation would favour smaller species, reduces large
+predators and bioturbation, and triggers faunal emergence or
+habitat avoidance, especially in the coastal benthos (Levin
+et al., 2023, 2009), which may alter natural carbon sequestra-
+tion in the deep sea environment. Deposition also increases
+DIN at the seaﬂoor (Table 3) and the introduction of nutrients
+to the oligotrophic seaﬂoor may also alter benthic species in-
+teractions (Levin et al., 2023). We note that these results are
+not a detailed characterisation of benthic ecosystem impacts.
+MEDUSA’s representation is intentionally simple, and a full
+assessment of seaﬂoor community responses, including ben-
+thic respiration dynamics and faunal impacts, would require
+dedicated benthic ecological models. However, these results
+may be used to identify large-scale signals and pattens that
+would motivate future benthic studies.
+4.2 Model Sensitivities
+To examine how these impacts depend on cultivation and
+modelling design, we tested alternative harvesting threshold,
+extraction, loss rates, and nutrient limitations. Harvest tim-
+ing and threshold can affect the optimal yield and capital
+expenditure (Bak et al., 2018). Lowering the harvest thresh-
+old improved CDR ﬂux and efﬁciencies, both CDReffHarv and
+CDReff NPP, while slightly reducing biogeochemical disrup-
+tion, and with similar CDR ﬂux as the default run. A ﬁeld
+study has showed that a more frequent harvest without re-
+seeding, would increase yield per meter growth line and re-
+duced cultivation cost (Bak et al., 2018, 2020). However, it
+also resulted in a greater decline in zooplankton biomass than
+phytoplankton biomass (Table 3) indicating potential down-
+stream effects of macroalgae cultivation on higher trophic
+levels and, potentially, ﬁsheries (Guibourd de Luzinais et al.,
+2023; Kwiatkowski et al., 2019). Higher thresholds allow
+more macroalgae biomass to accumulate ahead of harvesting,
+leading to an increase in macroalgal NPP. However, as more
+of this NPP is lost to non-harvesting losses in the model,
+the associated CDR efﬁciency is actually lower compared
+to other harvest experiments (Fig. 3). Further, by increas-
+ing the quantity of harvested material transferred to depth,
+higher thresholds additionally cause greater seaﬂoor oxygen
+depletion, as well as a larger reduction in the NPP of phyto-
+plankton (Table 3, Fig. 5k).
+Other modelling and cultivation protocols can also sig-
+niﬁcantly affect macroalgae production and CDR capacity.
+When non-harvesting loss is doubled, the macroalgae NPP is
+reduced by 2.20 Pg C yr−1 and its CDR ﬂux, by 3.7 Pg C yr−1,
+making it less efﬁcient (Fig. 3a). High-loss experiments also
+lose less surface DIN compared to the default run because of
+higher remineralisation near the surface. In farmed macroal-
+gae, non-harvesting loss due to falloff and frond erosion can
+reach more than 10 % of its growth rate (Zhang et al., 2012).
+This simulation explores how CO 2 ﬂux and ocean biogeo-
+chemistry are affected when non-harvesting loss consume
+more of macroalgal biomass. When harvested biomass is ex-
+tracted rather than sunk to the deep ocean, CDR efﬁciencies
+become slightly higher than the default simulation because
+of the lack of carbon leaking when depositing macroalgae
+at shallower depths. This simulation also shows minimal im-
+https://doi.org/10.5194/bg-23-3735-2026 Biogeosciences, 23, 3735–3754, 2026
+
+--- p14 ---
+3748 P. Anugerahanti et al.: Macroalgae cultivation and marine biogeochemistry
+pacts at the seaﬂoor due to the absence of deposition (Ta-
+ble 3).
+The CDR capacity of macroalgae is lower when Fe is
+not supplemented, since most areas of the open ocean will
+not be suitable for growing macroalgae (Paine et al., 2023).
+When Fe limitation is implemented, macroalgae NPP col-
+lapsed with a 73.7 % decrease in magnitude, aligning with re-
+cent work by Berger et al. (2025), and simulate a net increase
+in CO 2 ﬂux to the atmosphere of 0.2 Pg C yr −1. However,
+due to the positive bias in Fe concentration in MEDUSA,
+compared to the major decline of macroalgae harvest in the
+Southern Ocean that is simulated in Berger et al. (2025), the
+decline in this study is not as dramatic. The Fe limitation ex-
+periment also simulated 30.7 % less DFe concentrations in
+surface waters than the control model (Table 3), further de-
+pressing phytoplankton NPP in the Southern Ocean, Equa-
+torial Paciﬁc, and subpolar North Atlantic. This simulation
+emphasises that large-scale macroalgal CDR depends criti-
+cally on Fe supplementation and the enhanced CO 2 uptake
+simulated under Fe-replete conditions depends on nutrient
+subsidies.
+4.3 Challenges for Implementation and Uncertainties
+In carbon dioxide removal, additionality denotes that an
+mCDR strategy must demonstrate more CO2 uptake relative
+to what would occur without it which will require model as-
+sessments due to the global scale of impacts and potential
+feedbacks between reservoirs (Bach et al., 2024). Assessing
+the additionality of macroalgae-based mCDR can be chal-
+lenging because its CO2 uptake enhancement is tightly cou-
+pled to the redistribution of nutrients and phytoplankton NPP
+loss within the ocean. In our simulation large-scale cultiva-
+tion suppressed phytoplankton NPP both within and beyond
+cultivation areas (Figs. 6 and S7 in the Supplement), and
+this can complicate the measurement of net carbon removed
+(Bach et al., 2024). In terms of macroalgal cultivation, even
+with Fe supplementation, the increase of macroalgae biomass
+is at the expense of natural biological carbon export (Bach
+et al., 2021; Berger et al., 2023; Wu et al., 2023). According
+to the framework of Bach et al. (2024) macroalgae cultivation
+may show even smaller additionality since the carbon cost for
+setting up offshore macroalgae farm can be more than half of
+the potential CDR (Coleman et al., 2022).
+Compared to abiotic approaches, such as coastal ocean al-
+kalinity enhancement (OAE), our large-scale macroalgal cul-
+tivation uptake is less spatially concentrated. Using the same
+modelling framework, Palmiéri and Yool (2024) reported
+that 13.8 % of the shelf accounts for 50 % of the total extra
+CO2 ﬂux, with warmer areas contributing higher CO 2 up-
+take, indicating that CDR ﬂux is dominated by a few high
+efﬁciency regions. In contrast, our default macroalgae simu-
+lation indicates that 28.9 % of the cultivation area is required
+to reach the same proportion (Fig. 7a). The regions driving
+this uptake coincide with areas of high macroalgae NPP and
+CDR ﬂux (Figs. 2b and 4b) particularly subpolar Southern
+Ocean and coast of Chile, as shown in Fig. 7b, reﬂecting a
+more widespread uptake pattern. This difference arises from
+the tight nutrient constrain in macroalgae-cultivation, while
+in OAE, additional CO2 uptake is dependent on temperature,
+that enhances dissolution rate and the geography of the shelf.
+Furthermore, the rate of air–sea CO 2 gas transfer, parame-
+terised following Wanninkhof (2014) as a function of local
+wind speed, introduces a natural lag between biological car-
+bon drawdown and atmospheric CO 2 uptake. DIC deﬁcits
+that persist beyond a single growing season continue to drive
+CO2 uptake as surface waters are re-exposed to the atmo-
+sphere through seasonal mixed layer dynamics and circula-
+tion. This explains the regional variation in CDR efﬁciency
+shown in Fig. 4c. In the Equatorial Paciﬁc, relatively high
+macroalgal NPP is associated with lower CDR efﬁciency. In
+contrast, the deeper mixed layer in the Southern Ocean keeps
+low-DIC water in contact with the atmosphere for longer,
+resulting in higher efﬁciency. Although regions where high
+cumulative CO2 share, CDR ﬂux, and macroalgae NPP are
+located in the Southern Ocean, this area may not be suit-
+able. Large-scale offshore macroalgae deployment would re-
+quire extensive ﬂoating infrastructure, long-distance opera-
+tions, and resilience to extreme wave and weather conditions
+(Jiao et al., 2025; Kwon et al., 2024). Such engineering and
+logistical considerations are not represented in the present
+model and remain outside the scope of this study.
+Macroalgal extraction and product substitution can of-
+fer co-beneﬁts such as substituting high-emission products
+with seaweed-based alternative. However, life-cycle analyses
+show that processing macroalgal products can offset much
+of the theoretical climate advantage (Jiao et al., 2025). A
+recent economic model estimates that product substitution
+yields a net proﬁt of ∼USD 50 per t CO2 avoided, compared
+to a cost of USD 480 per t CO 2 for deep-ocean deposition
+(DeAngelo et al., 2022), and product substitution could cut
+regional emissions by up to 13 %, whereas direct sequestra-
+tion contributes relatively little (Bullen et al., 2024). Together
+these studies highlight the importance of robust monitoring,
+reporting, and veriﬁcation frameworks that can verify addi-
+tionality and durable sequestration.
+Natural climate solutions, such as saltmarshes, mangroves,
+and seagrass ecosystems or coastal macroalgal cultivation,
+can deliver both carbon sequestration and a range of co-
+beneﬁts, including coastal protection, nutrient retention, and
+biodiversity support (Macreadie et al., 2021; Pessarrodona
+et al., 2023). These systems provide relatively direct and
+more veriﬁable carbon storage through sediment burial,
+while also helping mitigate eutrophication. Such coastal ap-
+proaches may offer more tractable mCDR deployment, even
+though at smaller scale. These ﬁndings reinforce that no sin-
+gle approach is likely to deliver the required scale of carbon
+removal.
+Several model limitations highlight the need for cau-
+tious interpretation of the quantitative estimates. Although
+Biogeosciences, 23, 3735–3754, 2026 https://doi.org/10.5194/bg-23-3735-2026
+
+--- p15 ---
+P. Anugerahanti et al.: Macroalgae cultivation and marine biogeochemistry 3749
+Figure 7. Large variation in CO2 uptake within macroalgae cultivation areas. (a) Model grid cells are sorted by their quantitative contribu-
+tions to additional CO 2 uptake and then the associated cultivation area and CO 2 uptake are accumulated. (b) Geographical distribution of
+cultivation area which contributes the most to additional CO 2. Deep red regions are those that contribute most to CO 2 uptake, while deep
+blue regions contribute least.
+MEDUSA captures the patterns and concentration of
+macronutrients fairly well (Yool et al., 2021), the model
+tends to overestimates DFe concentrations in regions known
+for persistent Fe limitation (Tagliabue et al., 2016). Addi-
+tionally, our macroalgae module lacks variable stoichiome-
+try (Arzeno-Soltero et al., 2023), DOC release (Paine et al.,
+2021), and explicit macroalgal grazing and erosion (Wu
+et al., 2023, 2025; Arzeno-Soltero et al., 2023). The model
+also does not represent calcifying epibionts that commonly
+colonise sargassum, and their calciﬁcation can offset CDR
+(Bach et al., 2021). Furthermore, MEDUSA does not resolve
+coccolithophores phytoplankton types, meaning that poten-
+tial reduction in calcite ballasting due to the reduction in phy-
+toplankton concentration, are not captured. These omissions
+would act to further reduce CDR efﬁciency.
+The absence of riverine nutrient inputs and coastal-shelf
+processes also prevents realistic simulation of Sargassum dy-
+namics (Wang et al., 2019) and likely underestimates the pro-
+ductive potential of warm-water cultivation in regions such as
+Southeast and East Asia where terrestrial nutrient subsidies
+support high macroalgal biomass in nearshore systems. Al-
+though the four taxa represented in this study span a range of
+thermal niches, cold and warm water taxa are associated with
+different cultivation systems, whereby warm water species
+are usually farmed using single step methods through vege-
+tative propagation and low-cost ﬁxed or ﬂoating raft systems
+in nearshore environments (Behera et al., 2022) while cold
+water species require multi-step propagation from spores,
+hatchery-based seeding, and deployment on longlines system
+(Boderskov et al., 2023; Bak et al., 2020). These differences
+are not captured in this idealised framework and may mean
+that the modelled growth potential presented here translates
+differently to real-world aquaculture output depending on the
+region in question.
+Although MEDUSA includes deoxygenation and acidi-
+ﬁcation processes, the simplicity of its benthic ecosystem
+model cannot represent the impacts of such mechanisms
+on the seaﬂoor ecosystems. While some processes may
+be partially represented within MEDUSA’s remineralisation
+scheme, a targeted evaluation of acidiﬁcation dynamics was
+beyond the scope of this study. Our results should be inter-
+preted as a ﬁrst order approximation of the biogeochemical
+consequences of large-scale macroalgae cultivation, and that
+representing these additional processes in future model de-
+velopments will be important in estimating macroalgal CDR
+potential
+Taken together, our results reinforce growing concerns that
+large-scale macroalgae cultivation may offer limited net cli-
+mate beneﬁts when ecological externalities and feedbacks
+are considered (Bach et al., 2021; Gallagher et al., 2022;
+Hurd et al., 2022). Despite its theoretical potential, macroal-
+gal CDR appears constrained by nutrient bottlenecks, com-
+petition with natural carbon pumps, and low CDR capacity
+compared to macroalgal NPP. These ﬁndings point to the
+need for regionally tailored deployment, modelling and ob-
+servation monitoring strategies, and explicit additionality ac-
+counting if macroalgal cultivation is to play a role in future
+climate mitigation portfolios.
+5 Conclusions
+This study provides a global-scale assessment of macroalgae
+cultivation within a coupled ocean biogeochemical model.
+Our simulations highlight the potential for carbon seques-
+tration, while also revealing signiﬁcant trade-offs, as well as
+sensitivities to model assumptions and different cultivation
+strategies. Given the uncertainties and model limitations, the
+results presented here should be interpreted as a ﬁrst-order
+https://doi.org/10.5194/bg-23-3735-2026 Biogeosciences, 23, 3735–3754, 2026
+
+--- p16 ---
+3750 P. Anugerahanti et al.: Macroalgae cultivation and marine biogeochemistry
+approximation of the biogeochemical consequences of large-
+scale macroalgae cultivation. Overall, our ﬁndings suggest
+that solely relying on large-scale macroalgae cultivation is
+unlikely to provide a viable mCDR solution, and that mit-
+igation efforts will likely need to be distributed across dif-
+ferent mCDR strategies, such as OAE and coastal ecosystem
+restoration. The key ﬁndings of this study are summarised as
+follows:
+– This study presents a global scale implementation of a
+macroalgae cultivation module within a coupled OBGC
+model, and evaluates the carbon removal potential and
+biogeochemical impacts of this activity under multiple
+cultivation strategies and assumptions.
+– We ﬁnd that while macroalgae cultivation can enhance
+the net air–sea CO 2 ﬂux into the ocean by up to
+11.0 Pg C yr−1 when supplemented with Fe, the associ-
+ated CDR efﬁciency is a modest 27.3 % relative to the
+macroalgae productivity driving it.
+– However, these ﬂuxes come at the cost of substantial
+alterations to ocean biogeochemistry and ecosystems.
+In the default case, macroalgal growth reduces surface
+DIN concentrations by 53.1 %, resulting in suppres-
+sion of phytoplankton primary production by 49.8 %,
+and global reductions in phytoplankton and zooplank-
+ton biomass, by 45.4 % and 47.2 %, respectively.
+– When macroalgae are harvested and deposited, seaﬂoor
+oxygen will decline globally by 20.3 % and cause sub-
+oxic conditions in 7.9 % of the seaﬂoor, compared to
+0.5 % in the control model, especially within the depo-
+sition zones.
+– The magnitude and spatial footprint of these impacts
+are strongly modulated by cultivation protocol, with
+more frequent harvesting improving CDR efﬁciency but
+intensifying the simulated oxygen depletion at depth
+caused by macroalgae biomass dumping.
+– Exploration of other cultivation protocols and model as-
+sumptions, ﬁnds signiﬁcant changes in macroalgae pro-
+duction and CO 2 ﬂux. For example, Fe limitation of
+macroalgae growth actually causes outgassing by con-
+tributing 0.2 Pg C yr−1 to the atmosphere, indicating that
+scaled-up macroalgae cultivation without Fe fertilisa-
+tion is not an effective mCDR technique.
+Code and data availability. The FORTRAN code for MEDUSA-
+Macroalgae, instructions for its use, and model output is archived in
+the Zenodo repository at https://doi.org/10.5281/zenodo.20154696
+(Anugerahanti et al., 2026).
+Supplement. The supplement related to this article is available on-
+line at https://doi.org/10.5194/bg-23-3735-2026-supplement.
+Author contributions. EKP, AY , and CAB acquired funding. PA,
+AY , and JP developed the macroalgae module. PA and AY conceptu-
+alised the study. PA performed the simulations, model output anal-
+ysis, writing the ﬁrst draft, and produced the ﬁgures. All authors
+contributed to ideas, participated in discussions of the results, and
+editing of the manuscript.
+Competing interests. The contact author has declared that none of
+the authors has any competing interests.
+Disclaimer. Publisher’s note: Copernicus Publications remains
+neutral with regard to jurisdictional claims made in the text, pub-
+lished maps, institutional afﬁliations, or any other geographical rep-
+resentation in this paper. The authors bear the ultimate responsibil-
+ity for providing appropriate place names. Views expressed in the
+text are those of the authors and do not necessarily reﬂect the views
+of the publisher.
+Acknowledgements. The authors are grateful to the National
+Oceanography Centre’s High-Performance Computing (HPC) sys-
+tem, which facilitated model simulation and analysis. All au-
+thors are funded by UK Research and Innovation (UKRI) un-
+der National Capability Science Multi-Centre (NCSMC) fund-
+ing for Atlantic Climate and Environment Strategic Science (At-
+lantiS; NE/Y005589/1). Additionally, Prima Anugerahanti, An-
+drew Yool, Ekaterina Popova, and Julien Palmiéri are funded un-
+der NCSMC funding for Future Impacts, Risks, and Mitigation
+Actions in a changing Earth system project (TerraFIRMA LTSM;
+NE/W004895/1). The Python code used to generate ﬁgures in this
+manuscript was written with the help of ChatGPT.
+Financial support. This research has been supported by the
+National Environment Research Council (NERC) (grant nos.
+NE/W004895/1 and NE/Y005589/1).
+The article processing charges for this open-access
+publication were covered by the National Oceanography Centre.
+Review statement. This paper was edited by Koji Suzuki and re-
+viewed by Gregory Nishihara, John Gallagher, and one anonymous
+referee.
+References
+Aldridge, J., Mooney, K., Dabrowski, T., and Capuzzo, E.:
+Modelling effects of seaweed aquaculture on phytoplank-
+ton and mussel production. Application to Strangford
+Lough (Northern Ireland), Aquaculture, 536, 736400,
+https://doi.org/10.1016/j.aquaculture.2021.736400, 2021.
+Alevizos, E. and Barillé, L.: Global ocean spatial suitability for
+macroalgae offshore cultivation and sinking, Front. Mar. Sci., 10,
+1320642, https://doi.org/10.3389/fmars.2023.1320642, 2023.
+Biogeosciences, 23, 3735–3754, 2026 https://doi.org/10.5194/bg-23-3735-2026
+
+--- p17 ---
+P. Anugerahanti et al.: Macroalgae cultivation and marine biogeochemistry 3751
+Anugerahanti, P., Palmieri, J., and Yool, A.: The Impact of Large-
+Scale Macroalgae Cultivation and Harvesting Strategies on the
+Marine Carbon Dioxide Removal Efﬁcacy and Marine Biogeo-
+chemistry – Supplementary materials, Zenodo [code and data
+set], https://doi.org/10.5281/zenodo.20154696, 2026.
+Arzeno-Soltero, I. B., Saenz, B. T., Frieder, C. A., Long, M. C.,
+DeAngelo, J., Davis, S. J., and Davis, K. A.: Large global varia-
+tions in the carbon dioxide removal potential of seaweed farming
+due to biophysical constraints, Commun. Earth Environ., 4, 185,
+https://doi.org/10.1038/s43247-023-00833-2, 2023.
+Bach, L. T., Tamsitt, V ., Gower, J., Hurd, C. L., Raven, J. A.,
+and Boyd, P. W.: Testing the climate intervention potential of
+ocean afforestation using the Great Atlantic Sargassum Belt, Nat.
+Commun., 12, 2556, https://doi.org/10.1038/s41467-021-22837-
+2, 2021.
+Bach, L. T., Vaughan, N. E., Law, C. S., and Williamson,
+P.: Implementation of marine CO2 removal for climate
+mitigation: The challenges of additionality, predictabil-
+ity, and governability, Elem. Sci. Anth., 12, 00034,
+https://doi.org/10.1525/elementa.2023.00034, 2024.
+Bak, U. G., Mols-Mortensen, A., and Gregersen, O.: Production
+method and cost of commercial-scale offshore cultivation of kelp
+in the Faroe Islands using multiple partial harvesting, Algal Res.,
+33, 36–47, https://doi.org/10.1016/j.algal.2018.05.001, 2018.
+Bak, U. G., Gregersen, O., and Infante, J.: Technical challenges for
+offshore cultivation of kelp species: lessons learned and future
+directions, Bot. Mar., 63, 341–353, https://doi.org/10.1515/bot-
+2019-0005, 2020.
+Barrett, L. T., Theuerkauf, S. J., Rose, J. M., Alleway, H. K.,
+Bricker, S. B., Parker, M., Petrolia, D. R., and Jones,
+R. C.: Sustainable growth of non-fed aquaculture can gener-
+ate valuable ecosystem beneﬁts, Ecosyst. Serv., 53, 101396,
+https://doi.org/10.1016/j.ecoser.2021.101396, 2022.
+Behera, D. P., Vadodariya, V ., Veeragurunathan, V ., Siga-
+mani, S., Moovendhan, M., Srinivasan, R., Koland-
+hasamy, P., and Ingle, K. N.: Seaweeds cultivation meth-
+ods and their role in climate mitigation and environmental
+cleanup, Total Environment Research Themes, 3–4, 100016,
+https://doi.org/10.1016/j.totert.2022.100016, 2022.
+Berger, M., Kwiatkowski, L., Ho, D. T., and Bopp, L.: Ocean dy-
+namics and biological feedbacks limit the potential of macroal-
+gae carbon dioxide removal, Environ. Res. Lett., 18, 024039,
+https://doi.org/10.1088/1748-9326/acb06e, 2023.
+Berger, M., Kwiatkowski, L., Bopp, L., and Ho, D. T.: Efﬁcacy
+of seaweed-based carbon dioxide removal reduced by iron lim-
+itation and nutrient competition with phytoplankton, CDRxiv
+[Preprints], https://doi.org/10.70212/cdrxiv.2025385.v1, 2025.
+Boderskov, T., Rasmussen, M. B., and Bruhn, A.: Upscaling culti-
+vation of Saccharina latissima on net or line systems; compar-
+ing biomass yields and nutrient extraction potentials, Front. Mar.
+Sci., 10, 992179, https://doi.org/10.3389/fmars.2023.992179,
+2023.
+Boyd, P. and Vivian, C. M. G., e.: GESAMP “High level review
+of a wide range of proposed marine geoengineering techniques”,
+Tech. rep., Joint Group of Experts on the Scientiﬁc Aspects of
+Marine Environmental Protection, 2019.
+Boyd, P. W., Bach, L. T., Hurd, C. L., Paine, E., Raven, J. A.,
+and Tamsitt, V .: Potential negative effects of ocean afforesta-
+tion on offshore ecosystems, Nat. Ecol. Evol., 6, 675–683,
+https://doi.org/10.1038/s41559-022-01722-1, 2022.
+Bullen, C. D., Driscoll, J., Burt, J., Stephens, T., Hessing-Lewis,
+M., and Gregr, E. J.: The potential climate beneﬁts of sea-
+weed farming in temperate waters, Sci. Rep., 14, 15021,
+https://doi.org/10.1038/s41598-024-65408-3, 2024.
+Chen, J., Li, H., Zhang, Z., He, C., Shi, Q., Jiao, N., and
+Zhang, Y .: DOC dynamics and bacterial community suc-
+cession during long-term degradation of Ulva prolifera and
+their implications for the legacy effect of green tides on re-
+fractory DOC pool in seawater, Water Res., 185, 116268,
+https://doi.org/10.1016/j.watres.2020.116268, 2020.
+Choi, D., Lee, H.-G., Jung, Y .-H., Lee, D.-W., Han, J., Hyeon, J.-
+Y ., and Choi, Y .-U.: Pilot-Scale Cultivation of Seaweed (Undaria
+pinnatiﬁda) Along an Offshore Wind Farm in Southwestern Ko-
+rea, J. Mar. Sci. Eng., 13, https://doi.org/10.3390/jmse13050882,
+2025.
+Chopin, T., Costa-Pierce, B. A., Troell, M., Hurd, C. L., Costello,
+M. J., Backman, S., Buschmann, A. H., Cuhel, R., Duarte,
+C. M., Gröndahl, F., Heasman, K., Haroun, R. J., Johansen, J.,
+Jueterbock, A., Lench, M., Lindell, S., Pavia, H., Ricart, A. M.,
+Sundell, K. S., and Yarish, C.: Deep-ocean seaweed dumping
+for carbon sequestration: Questionable, risky, and not the best
+use of valuable biomass, One Earth, 7, S2590332224000356,
+https://doi.org/10.1016/j.oneear.2024.01.013, 2024.
+Chung, I. K., Beardall, J., Mehta, S., Sahoo, D., and Sto-
+jkovic, S.: Using marine macroalgae for carbon sequestra-
+tion: a critical appraisal, J. Appl. Phycol., 23, 877–886,
+https://doi.org/10.1007/s10811-010-9604-9, 2011.
+Coleman, S., Dewhurst, T., Fredriksson, D. W., St. Gelais, A. T.,
+Cole, K. L., MacNicoll, M., Laufer, E., and Brady, D. C.: Quanti-
+fying baseline costs and cataloging potential optimization strate-
+gies for kelp aquaculture carbon dioxide removal, Front. Marine
+Sci., 9, https://doi.org/10.3389/fmars.2022.966304, 2022.
+Corrigan, S., Brown, A. R., Ashton, I. G. C., Smale, D. A.,
+and Tyler, C. R.: Quantifying habitat provisioning at
+macroalgal cultivation sites, Rev. Aquacult., 14, 1671–1694,
+https://doi.org/10.1111/raq.12669, 2022.
+DeAngelo, J., Azevedo, I., Bistline, J., Clarke, L., Luderer,
+G., Byers, E., and Davis, S. J.: Energy systems in scenar-
+ios at net-zero CO2 emissions, Nat. Commun., 12, 6096,
+https://doi.org/10.1038/s41467-021-26356-y, 2021.
+DeAngelo, J., Saenz, B. T., Arzeno-Soltero, I. B., Frieder,
+C. A., Long, M. C., Hamman, J., Davis, K. A., and Davis,
+S. J.: Economic and biophysical limits to seaweed farm-
+ing for climate change mitigation, Nat. Plants, 9, 45–57,
+https://doi.org/10.1038/s41477-022-01305-9, 2022.
+Duarte, C. M., Wu, J., Xiao, X., Bruhn, A., and Krause-
+Jensen, D.: Can Seaweed Farming Play a Role in Climate
+Change Mitigation and Adaptation?, Front. Mar. Sci., 4,
+https://doi.org/10.3389/fmars.2017.00100, 2017.
+Duarte, C. M., Bruhn, A., and Krause-Jensen, D.: A seaweed aqua-
+culture imperative to meet global sustainability targets, Nat. Sus-
+tain., 5, 185–193, https://doi.org/10.1038/s41893-021-00773-9,
+2021.
+Enríquez, S., Duarte, C. M., Sand-Jensen, K., and Nielsen,
+S. L.: Broad-scale comparison of photosynthetic rates
+across phototrophic organisms, Oecologia, 108, 197–206,
+https://doi.org/10.1007/BF00334642, 1996.
+https://doi.org/10.5194/bg-23-3735-2026 Biogeosciences, 23, 3735–3754, 2026
+
+--- p18 ---
+3752 P. Anugerahanti et al.: Macroalgae cultivation and marine biogeochemistry
+Froehlich, H. E., Afﬂerbach, J. C., Frazier, M., and Halpern,
+B. S.: Blue Growth Potential to Mitigate Climate Change
+through Seaweed Offsetting, Curr. Biol., 29, 3087–3093.e3,
+https://doi.org/10.1016/j.cub.2019.07.041, 2019.
+Gallagher, J. B., Shelamoff, V ., and Layton, C.: Seaweed ecosys-
+tems may not mitigate CO2 emissions, ICES J. Mar. Sci., 79,
+585–592, https://doi.org/10.1093/icesjms/fsac011, 2022.
+Guibourd de Luzinais, V ., du Pontavice, H., Reygondeau, G., Bar-
+rier, N., Blanchard, J. L., Bornarel, V ., Büchner, M., Cheung,
+W. W. L., Eddy, T. D., Everett, J. D., Guiet, J., Harrison, C. S.,
+Maury, O., Novaglio, C., Petrik, C. M., Steenbeek, J., Tittensor,
+D. P., and Gascuel, D.: Trophic ampliﬁcation: A model intercom-
+parison of climate driven changes in marine food webs, PLOS
+ONE, 18, 1–23, https://doi.org/10.1371/journal.pone.0287570,
+2023.
+Hayashi, L., Reis, R. P., Dos Santos, A. A., Castelar, B., Rob-
+ledo, D., De Vega, G. B., Msuya, F. E., Eswaran, K., Yasir,
+S. M., Ali, M. K. M., and Hurtado, A. Q.: The Cultivation of
+Kappaphycus and Eucheuma in Tropical and Sub-Tropical Wa-
+ters, in: Tropical Seaweed Farming Trends, Problems and Op-
+portunities, edited by: Hurtado, A. Q., Critchley, A. T., and
+Neish, I. C., Springer International Publishing, Cham, pp. 55–90,
+https://doi.org/10.1007/978-3-319-63498-2_4, 2017.
+Hersbach, H., Bell, B., Berrisford, P., Hirahara, S., Horányi, A.,
+Muñoz-Sabater, J., Nicolas, J., Peubey, C., Radu, R., Schepers,
+D., Simmons, A., Soci, C., Abdalla, S., Abellan, X., Balsamo,
+G., Bechtold, P., Biavati, G., Bidlot, J., Bonavita, M., De Chiara,
+G., Dahlgren, P., Dee, D., Diamantakis, M., Dragani, R., Flem-
+ming, J., Forbes, R., Fuentes, M., Geer, A., Haimberger, L.,
+Healy, S., Hogan, R. J., Hólm, E., Janisková, M., Keeley, S.,
+Laloyaux, P., Lopez, P., Lupu, C., Radnoti, G., de Rosnay, P.,
+Rozum, I., Vamborg, F., Villaume, S., and Thépaut, J.-N.: The
+ERA5 global reanalysis, Q. J. Roy. Meteor. Soc., 146, 1999–
+2049, https://doi.org/10.1002/qj.3803, 2020.
+Hurd, C. L., Harrison, P. J., Bischof, K., and Lobban,
+C. S.: Seaweed Ecology and Physiology, Cambridge
+University Press, Cambridge, ISBN 9781139192637,
+https://doi.org/10.1017/CBO9781139192637, 2014.
+Hurd, C. L., Law, C. S., Bach, L. T., Britton, D., Hoven-
+den, M., Paine, E. R., Raven, J. A., Tamsitt, V ., and Boyd,
+P. W.: Forensic carbon accounting: Assessing the role of
+seaweeds for carbon sequestration, J. Phycol., 58, 347–363,
+https://doi.org/10.1111/jpy.13249, 2022.
+Hurd, C. L., Gattuso, J., and Boyd, P. W.: Air-sea car-
+bon dioxide equilibrium: Will it be possible to use sea-
+weeds for carbon removal offsets?, J. Phycol., 60, jpy.13405,
+https://doi.org/10.1111/jpy.13405, 2023.
+Hwang, E. K., Liu, F., Lee, K. H., Ha, D. S., and Park, C. S.: Com-
+parison of the cultivation performance between Korean (Sugwa-
+won No. 301) and Chinese strains (Huangguan No. 1) of kelp
+Saccharina japonica in an aquaculture farm in Korea, Algae, 33,
+101–108, https://doi.org/10.4490/algae.2018.33.2.4, 2018.
+IPCC: Summary for Policymakers, Cambridge University Press, 3–
+48, https://doi.org/10.1017/9781009157896.001, 2022.
+Jiang, Z., Fang, J., Mao, Y ., Han, T., and Wang, G.: Inﬂuence of
+Seaweed Aquaculture on Marine Inorganic Carbon Dynamics
+and Sea-air CO 2 Flux, J. World Aquacult. Soc., 44, 133–140,
+https://doi.org/10.1111/jwas.12000, 2013.
+Jiao, T., Feng, E. Y ., Li, Y ., and Tian, Y .: Carbon dioxide re-
+moval dilemma of macroalgae products: Evidence from car-
+bon footprint and proﬁtability, J. Clean. Prod., 492, 144870,
+https://doi.org/10.1016/j.jclepro.2025.144870, 2025.
+Jones, D. C., Ito, T., Takano, Y ., and Hsu, W.-C.: Spatial
+and seasonal variability of the air-sea equilibration timescale
+of carbon dioxide, Global Biogeochem. Cy., 28, 1163–1178,
+https://doi.org/10.1002/2014GB004813, 2014.
+Kennedy, J. R. and Blain, C. O.: A systematic review of ma-
+rine macroalgal degradation: Toward a better understanding of
+macroalgal carbon sequestration potential, J. Phycol., 61, 399–
+432, https://doi.org/10.1111/jpy.70031, 2025.
+Koesling, M., Kvadsheim, N. P., Halfdanarson, J., Emblemsvåg,
+J., and Rebours, C.: Environmental impacts of protein-
+production from farmed seaweed: Comparison of possi-
+ble scenarios in Norway, J. Clean. Prod., 307, 127301,
+https://doi.org/10.1016/j.jclepro.2021.127301, 2021.
+Krause-Jensen, D. and Duarte, C. M.: Substantial role of macroal-
+gae in marine carbon sequestration, Nat. Geosci., 9, 737–742,
+https://doi.org/10.1038/ngeo2790, 2016.
+Kwiatkowski, L., Aumont, O., and Bopp, L.: Consistent
+trophic ampliﬁcation of marine biomass declines un-
+der climate change, Glob. Change Biol., 25, 218–229,
+https://doi.org/10.1111/gcb.14468, 2019.
+Kwon, H., Hawkins, T. R., Zaimes, G. G., Infante, J., Kite-Powell,
+H. L., Stekoll, M. S., Roberson, L., Zotter, B., Augyte, S., Roche-
+leau, G., and Sims, N.: Life-cycle analysis of offshore macroal-
+gae production systems in the United States, Algal Rese., 82,
+103654, https://doi.org/10.1016/j.algal.2024.103654, 2024.
+Lauvset, S. K., Key, R. M., Olsen, A., van Heuven, S., Velo, A.,
+Lin, X., Schirnick, C., Kozyr, A., Tanhua, T., Hoppema, M.,
+Jutterström, S., Steinfeldt, R., Jeansson, E., Ishii, M., Perez, F.
+F., Suzuki, T., and Watelet, S.: A new global interior ocean
+mapped climatology: the 1°×1° GLODAP version 2, Earth Syst.
+Sci. Data, 8, 325–340, https://doi.org/10.5194/essd-8-325-2016,
+2016.
+Levin, L. A., Ekau, W., Gooday, A. J., Jorissen, F., Middelburg, J.
+J., Naqvi, S. W. A., Neira, C., Rabalais, N. N., and Zhang, J.:
+Effects of natural and human-induced hypoxia on coastal ben-
+thos, Biogeosciences, 6, 2063–2098, https://doi.org/10.5194/bg-
+6-2063-2009, 2009.
+Levin, L. A., Alfaro-Lucas, J. M., Colaço, A., Cordes, E. E.,
+Craik, N., Danovaro, R., Hoving, H.-J., Ingels, J., Mestre, N. C.,
+Seabrook, S., Thurber, A. R., Vivian, C., and Yasuhara, M.:
+Deep-sea impacts of climate interventions, Science, 379, 978–
+981, https://doi.org/10.1126/science.ade7521, 2023.
+Macreadie, P. I., Costa, M. D. P., Atwood, T. B., Friess, D. A.,
+Kelleway, J. J., Kennedy, H., Lovelock, C. E., Serrano, O., and
+Duarte, C. M.: Blue carbon as a natural climate solution, Nat.
+Rev. Earth Environ., 2, 826–839, https://doi.org/10.1038/s43017-
+021-00224-1, 2021.
+Madec, G.: NEMO ocean engine, Tech. rep., publication Title: Note
+du Pole de modelisation Issue: 27, Institut Pierre-Simon Laplace
+No 27, ISSN No 1288-1619, 2016.
+Magcanta-Mortos, M. L. M., Tahiluddin, A. B., Mortos, J.
+M. R., Aspe, N. M., Aaron-Amper, J., Leopardas, V . E.,
+and Uy, W. H.: Sargassum hatchery-based cultivation and
+mariculture techniques in the Philippines: Practices, chal-
+Biogeosciences, 23, 3735–3754, 2026 https://doi.org/10.5194/bg-23-3735-2026
+
+--- p19 ---
+P. Anugerahanti et al.: Macroalgae cultivation and marine biogeochemistry 3753
+lenges, and future prospects, Aquat. Bot., 201, 103925,
+https://doi.org/10.1016/j.aquabot.2025.103925, 2025.
+Naylor, R. L., Hardy, R. W., Buschmann, A. H., Bush, S. R., Cao,
+L., Klinger, D. H., Little, D. C., Lubchenco, J., Shumway, S. E.,
+and Troell, M.: A 20-year retrospective review of global aquacul-
+ture, Nature, 591, 551–563, https://doi.org/10.1038/s41586-021-
+03308-6, 2021.
+N‘Yeurt, A. D. R., Chynoweth, D. P., Capron, M. E.,
+Stewart, J. R., and Hasan, M. A.: Negative carbon via
+Ocean Afforestation, Process Saf. Environ., 90, 467–474,
+https://doi.org/10.1016/j.psep.2012.10.008, 2012.
+Ocean Visions and Monterey Bay Aquarium Research Insti-
+tute: Answering Critical Questions About Sinking Macroalgae
+for Carbon Dioxide Removal: A Research Framework to In-
+vestigate Sequestration Efﬁcacy and Environmental Impacts,
+Tech. rep., Ocean Visions, Monterey Bay Aquarium Research
+Institute, https://oceanvisions.org/wp-content/uploads/2022/10/
+Ocean-Visions-Sinking-Seaweed-Report_FINAL.pdf (last ac-
+cess: 29 October 2025), 2022.
+Orr, J. C. and Epitalon, J.-M.: Improved routines to model the ocean
+carbonate system: mocsy 2.0, Geosci. Model Dev., 8, 485–499,
+https://doi.org/10.5194/gmd-8-485-2015, 2015.
+Paine, E. R., Schmid, M., Boyd, P. W., Diaz-Pulido, G., and Hurd,
+C. L.: Rate and fate of dissolved organic carbon release by sea-
+weeds: A missing link in the coastal ocean carbon cycle, J. Phy-
+col., 57, 1375–1391, https://doi.org/10.1111/jpy.13198, 2021.
+Paine, E. R., Boyd, P. W., Strzepek, R. F., Ellwood, M., Brewer,
+E. A., Diaz-Pulido, G., Schmid, M., and Hurd, C. L.: Iron lim-
+itation of kelp growth may prevent ocean afforestation, Com-
+mun. Biol., 6, 607, https://doi.org/10.1038/s42003-023-04962-4,
+2023.
+Palmiéri, J. and Yool, A.: Global-Scale Evaluation of Coastal
+Ocean Alkalinity Enhancement in a Fully Coupled
+Earth System Model, Earths Future, 12, e2023EF004018,
+https://doi.org/10.1029/2023EF004018, 2024.
+Pessarrodona, A., Franco-Santos, R. M., Wright, L. S., Vanderklift,
+M. A., Howard, J., Pidgeon, E., Wernberg, T., and Filbee-Dexter,
+K.: Carbon sequestration and climate change mitigation using
+macroalgae: a state of knowledge review, Biol. Rev., 98, 1945–
+1971, https://doi.org/10.1111/brv.12990, 2023.
+Peteiro, C., Sánchez, N., Dueñas-Liaño, C., and Martínez, B.:
+Open-sea cultivation by transplanting young fronds of the
+kelp Saccharina latissima, J. Appl. Phycol., 26, 519–528,
+https://doi.org/10.1007/s10811-013-0096-2, 2014.
+Reagan, J. R., Boyer, T. P., García, H. E., Locarnini, R. A., Bara-
+nova, O. K., Bouchard, C., Cross, S. L., Mishonov, A. V ., Paver,
+C. R., Seidov, D., Wang, Z., and Dukhovskoy, D.: World Ocean
+Atlas 2023, NCEI [data set], https://doi.org/10.25921/va26-
+hv25, 2024.
+Roberts, D. A., Paul, N. A., Dworjanyn, S. A., Bird, M. I.,
+and De Nys, R.: Biochar from commercially culti-
+vated seaweed for soil amelioration, Sci. Rep., 5, 9665,
+https://doi.org/10.1038/srep09665, 2015.
+Roque, B. M., Salwen, J. K., Kinley, R., and Kebreab, E.: Inclusion
+of Asparagopsis armata in lactating dairy cows’ diet reduces en-
+teric methane emission by over 50 percent, J. Clean. Prod., 234,
+132–138, 2019.
+Ross, F., Tarbuck, P., and Macreadie, P. I.: Seaweed afforestation at
+large-scales exclusively for carbon sequestration: Critical assess-
+ment of risks, viability and the state of knowledge, Front. Mar.
+Sci., 9, 1015612, https://doi.org/10.3389/fmars.2022.1015612,
+2022.
+Sato, Y ., Fujiwara, T., and Endo, H.: Density regulation
+of aquaculture production and its effects on commer-
+cial proﬁt and quality as food in the cosmopolitan ed-
+ible seaweed Undaria pinnatiﬁda, Front. Mar. Sci., 10,
+https://doi.org/10.3389/fmars.2023.1085054, 2023.
+Sato, Y ., Saito, D., Inomata, E., Tanaka, A., and Nishihara, G. N.:
+Carbon and nitrogen contents depends on macroalgal species,
+their tissue section, and development stage, Phycol. Res., 74,
+https://doi.org/10.1111/pre.70007, 2025.
+Sharma, S., Neves, L., Funderud, J., Mydland, L. T., Øverland, M.,
+and Horn, S. J.: Seasonal and depth variations in the chemical
+composition of cultivated Saccharina latissima, Algal Rese., 32,
+107–112, https://doi.org/10.1016/j.algal.2018.03.012, 2018.
+Sheppard, E. J., Hurd, C. L., Britton, D. D., Reed, D. C., and Bach,
+L. T.: Seaweed biogeochemistry: Global assessment of C:N and
+C :P ratios and implications for ocean afforestation, J. Phycol.,
+59, 879–892, https://doi.org/10.1111/jpy.13381, 2023.
+Tagliabue, A., Aumont, O., DeAth, R., Dunne, J. P., Dutkiewicz,
+S., Galbraith, E., Misumi, K., Moore, J. K., Ridgwell, A., Sher-
+man, E., Stock, C., Vichi, M., Völker, C., and Yool, A.: How
+well do global ocean biogeochemistry models simulate dis-
+solved iron distributions?, Global Biogeochem. Cy., 30, 149–
+174, https://doi.org/10.1002/2015GB005289, 2016.
+Tagliabue, A., Twining, B. S., Barrier, N., Maury, O., Berger,
+M., and Bopp, L.: Ocean iron fertilization may amplify cli-
+mate change pressures on marine animal biomass for lim-
+ited climate beneﬁt, Glob. Change Biol., 29, 5250–5260,
+https://doi.org/10.1111/gcb.16854, 2023.
+Tullberg, R. M., Nguyen, H. P., and Wang, C. M.: Review of the Sta-
+tus and Developments in Seaweed Farming Infrastructure, J. Mar.
+Sci. Eng., 10, https://doi.org/10.3390/jmse10101447, 2022.
+Valderrama, D., Cai, J., Hishamunda, N., and Ridler, N.: Social
+and economic dimensions of carrageenan seaweed farming, Fish-
+eries and aquaculture technical paper no. 580, Food and Agri-
+culture Organization of the United Nations (FAO), Rome, Italy,
+https://www.fao.org/4/i3344e/i3344e.pdf (last access: 29 Octo-
+ber 2025), 2013.
+Vancoppenolle, M., Rousset, C., Blockley, E., Aksenov, Y .,
+Feltham, D., Fichefet, T., Garric, G., Guémas, V ., Iovino, D.,
+Keeley, S., Madec, G., Massonnet, F., Ridley, J., Schroeder,
+D., and Tietsche, S.: Sea Ice modelling Integrated Initia-
+tive (SI 3) – The NEMO sea ice engine, Zenodo [software],
+https://doi.org/10.5281/zenodo.7534900, 2023.
+van der Molen, J., Ruardij, P., Mooney, K., Kerrison, P., O’Connor,
+N. E., Gorman, E., Timmermans, K., Wright, S., Kelly, M.,
+Hughes, A. D., and Capuzzo, E.: Modelling potential produc-
+tion of macroalgae farms in UK and Dutch coastal waters,
+Biogeosciences, 15, 1123–1147, https://doi.org/10.5194/bg-15-
+1123-2018, 2018.
+Veenhof, R. J., Burrows, M. T., Hughes, A. D., Michalek, K., Ross,
+M. E., Thomson, A. I., Fedenko, J., and Stanley, M. S.: Sus-
+tainable seaweed aquaculture and climate change in the North
+Atlantic: challenges and opportunities, Front. Mar. Sci., 11,
+1483330, https://doi.org/10.3389/fmars.2024.1483330, 2024.
+https://doi.org/10.5194/bg-23-3735-2026 Biogeosciences, 23, 3735–3754, 2026
+
+--- p20 ---
+3754 P. Anugerahanti et al.: Macroalgae cultivation and marine biogeochemistry
+Wang, M., Hu, C., Barnes, B. B., Mitchum, G., Lapointe, B., and
+Montoya, J. P.: The great Atlantic Sargassum belt, Science, 365,
+83–87, https://doi.org/10.1126/science.aaw7912, 2019.
+Wang, X., He, L., Ma, Y ., Huan, L., Wang, Y ., Xia, B.,
+and Wang, G.: Economically important red algae re-
+sources along the Chinese coast: History, status, and
+prospects for their utilization, Algal Rese., 46, 101817,
+https://doi.org/10.1016/j.algal.2020.101817, 2020.
+Wanninkhof, R.: Relationship between wind speed and gas ex-
+change over the ocean revisited, Limnol. Oceanogr.-Meth., 12,
+351–362, https://doi.org/10.4319/lom.2014.12.351, 2014.
+Wu, J., Keller, D. P., and Oschlies, A.: Carbon dioxide removal
+via macroalgae open-ocean mariculture and sinking: an Earth
+system modeling study, Earth Syst. Dynam., 14, 185–221,
+https://doi.org/10.5194/esd-14-185-2023, 2023.
+Wu, J., Yao, W., Keller, D. P., and Oschlies, A.: Nearshore
+Macroalgae Cultivation for Carbon Sequestration by Biomass
+Harvesting: Evaluating Potential and Impacts With an Earth
+System Model, Geophys. Res. Lett., 52, e2025GL116774,
+https://doi.org/10.1029/2025GL116774, 2025.
+Yamamoto, M., Kato, T., Kanayama, S., Nakase, K., and Tsutsumi,
+N.: Effectiveness of Iron Fertilization for Seaweed Bed Restora-
+tion in Coastal Areas, J. Water Environ. Tech., 15, 186–197,
+https://doi.org/10.2965/jwet.16-080, 2017.
+Yool, A., Popova, E. E., and Anderson, T. R.: MEDUSA-2.0: an
+intermediate complexity biogeochemical model of the marine
+carbon cycle for climate change and ocean acidiﬁcation studies,
+Geosci. Model Dev., 6, 1767–1811, https://doi.org/10.5194/gmd-
+6-1767-2013, 2013.
+Yool, A., Palmiéri, J., Jones, C. G., de Mora, L., Kuhlbrodt, T.,
+Popova, E. E., Nurser, A. J. G., Hirschi, J., Blaker, A. T., Cow-
+ard, A. C., Blockley, E. W., and Sellar, A. A.: Evaluating the
+physical and biogeochemical state of the global ocean com-
+ponent of UKESM1 in CMIP6 historical simulations, Geosci.
+Model Dev., 14, 3437–3472, https://doi.org/10.5194/gmd-14-
+3437-2021, 2021.
+Zhang, J., Fang, J., Wang, W., Du, M., Gao, Y ., and Zhang,
+M.: Growth and loss of mariculture kelp Saccharina japon-
+ica in Sungo Bay, China, J. Appl. Phycol., 24, 1209–1216,
+https://doi.org/10.1007/s10811-011-9762-4, 2012.
+Zhang, J., Wu, W., Ren, J. S., and Lin, F.: A model for
+the growth of mariculture kelp Saccharina japonica in
+Sanggou Bay, China, Aquacult. Env. Interac., 8, 273–283,
+https://doi.org/10.3354/aei00171, 2016.
+Zollmann, M., Liberzon, A., Palatnik, R. R., Zilberman, D., and
+Golberg, A.: Effects of season, depth and pre-cultivation fertiliz-
+ing on Ulva growth dynamics offshore the Eastern Mediterranean
+Sea, Sci. Rep., 13, 14784, https://doi.org/10.1038/s41598-023-
+41605-4, 2023.
+Biogeosciences, 23, 3735–3754, 2026 https://doi.org/10.5194/bg-23-3735-2026

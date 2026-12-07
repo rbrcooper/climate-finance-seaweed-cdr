@@ -1,0 +1,926 @@
+Article
+Open access
+Published: 11 March 2026
+In-situ deep ocean monitoring reveals rapid kelp degradation limits marine biomass-based carbon sequestration potential and alters benthic ecosystems
+Kohen W. Bauer, Paulo V. F. Correa, Alex Lupin, Stefanie Mellon, Mojtaba Fakhraee, Anna C. Savage, Alison K. Tune, Alexander L. Slonimer, Bradley Rochlin & Fabio C. De Leo 
+
+Communications Earth & Environment 
+volume
+ 7, Article number: 367 (2026) Cite this article
+
+Save article
+
+7330 Accesses
+
+3 Citations
+
+14 Altmetric
+
+Metrics
+details
+
+Abstract
+
+Sinking macroalgal biomass carbon to the deep seafloor has been proposed as a means of removing atmospheric carbon dioxide, but the persistence of this carbon and its ecological impacts remain poorly constrained. Here, we present results from a year-long in-situ experiment in the Northeast Pacific oxygen minimum zone, where kelp was deployed and monitored with high-resolution time-lapse imaging. Over 90% of the biomass decomposed and disappeared within approximately 100 days, primarily via microbial and faunal activity. Some fraction of the carbon likely entered dissolved pools with longer residence times, but overall carbon sequestration efficiency may be limited under these conditions. Kelp emplacement also altered benthic community structure, based on >5000 annotated faunal observations from video imagery spanning 13 species, underscoring important ecological trade-offs. These results highlight the need for site-specific, process-based monitoring to inform environmental, ecological, and carbon storage verification frameworks for responsible biomass-based carbon dioxide removal.
+
+Similar content being viewed by others
+The combined impact of fisheries and climate change on future carbon sequestration by oceanic macrofauna
+Article Open access
+27 October 2025
+Organic–inorganic carbon coupling shapes carbon dioxide fluxes in seagrass ecosystems
+Article Open access
+13 July 2026
+Biotic induction and microbial ecological dynamics of Oceanic Anoxic Event 2
+Article Open access
+16 June 2022
+Explore related subjects
+Discover the latest articles and news in related subjects.
+Carbon cycle
+Climate-change ecology
+Marine chemistry
+Kelp Forest Ecosystem Dynamics and Responses to Climate Change
+Introduction
+
+Approaches for marine-based atmospheric carbon dioxide removal (mCDR) are gaining traction as tools for mitigating further planetary warming and avoiding climate catastrophe1,2. While projected future climate scenarios vary3, it is clear that some form of CDR is a critical aspect in limiting global warming to below 2 °C relative to preindustrial levels, as outlined in the international Paris Agreement3,4. In this effort, much focus has been placed on the global ocean, which contains roughly 50 times more inorganic carbon relative to the preindustrial atmosphere and currently acts as a sink for approximately 30% of anthropogenic CO2 emissions annually5,6, thus serving as an immense carbon storage reservoir. Accordingly, mCDR approaches aim to enhance carbon uptake and storage by amplifying existing biogeochemical pathways that govern the ocean’s capacity to sequester atmospheric CO22.
+
+Several mCDR strategies focus on the augmentation of the ocean’s biological carbon pump, the biologically mediated conversion of inorganic dissolved CO2 from the upper ocean into organic carbon7. Through application of these strategies, the goal is to increase oceanic carbon uptake via biological productivity, with the aim that the corresponding biomass becomes sequestered in the deep ocean through sinking2. Importantly, however, remineralization of organic carbon leads to the conversion of organic carbon back to CO2, potentially yielding no net carbon storage if the CO2 is produced can re-exchange with the atmosphere8. Therefore, to avoid rapid water column recycling of organic carbon, one approach is to deliberately sink the biomass into the deep ocean, where it has the potential to remain out of contact with the atmosphere over longer timescales, promoting longer-term carbon sequestration.
+
+Due to their high carbon fixing efficiencies and rates of net primary production (NPP) ( ~ 90-750 gC m2 yr-1, ref. 9), biomass sinking for mCDR has largely focused on different macroalgae species (e.g., Macrocystis pyrifera, Saccharina latissima; herein referred to as “kelp”), cultivated in coastal and open-ocean settings2. While some conceptual and numerical models imply large mCDR potential associated with macroalgae cultivation and sinking9,10,11, several limitations and concerns temper the optimism surrounding this approach12,13. For example, the ecological impacts of large-scale macroalgae farming in the open ocean are not fully understood, particularly concerning nutrient depletion in surface waters and potential disruptions to marine food webs14,15,16,17. In addition, robust verification that CO2 fixed by kelp through photosynthesis ultimately leads to long-term carbon sequestration, sometimes referred to as monitoring, reporting, and verification (MRV), is complex8,18,19 and requires additional research and refinement of frameworks for both rigorous carbon accounting and corresponding monitoring of potential ecological impacts (i.e., environmental/ecological MRV, or eMRV)8,20,21,22.
+
+The fate of large quantities of kelp biomass in the deep ocean remains poorly known. As such, major eMRV concerns extend to the deep-sea benthic environment, where sunken kelp is proposed to reside23. Geographically distributed kelp remineralization studies reveal that rates and corresponding ecological responses of benthic communities are highly variable24,25,26,27, making the durability of kelp in deep-sea ecosystems unclear. Furthermore, the introduction of organic carbon to benthic ecosystems can lead to ecological perturbations, including oxygen depletion and shifts in microbial and faunal communities28,29,30. For example, the episodic introduction of organic matter to the deep seafloor can significantly alter benthic ecosystem structure and function by creating ephemeral resource patches that lead to colonization by opportunistic scavengers, shifts in species dominance, and altered trophic dynamics24,28,29,31. While detrital export from coastal kelp forests and aquaculture operations contributes kelp organic carbon to adjacent deep-ocean environments32, deliberate large-scale sinking has potential to greatly amplify these fluxes, creating concentrated deposition events with distinct ecological and biogeochemical consequences. In addition, large-scale decomposition of kelp biomass has the potential to contribute to deep-ocean acidification, ocean deoxygenation, and biologically harmful metabolic byproduct accumulation (e.g. hydrogen sulfide, H2S) through different organic carbon respiration pathways33,34, diminishing intended environmental and climate benefits.
+
+Kelp degradation involves a complex interplay of biological, chemical, and mechanical processes35. For example, following initial detachment, kelp tissues can undergo further fragmentation due to wave action36, grazing by different organisms, and remineralization by bacteria26,37,38,39. Microbial remineralization of kelp organic carbon in the water column and sediments proceeds via aerobic pathways when oxygen is available, but transitions to anaerobic processes (e.g., sulfate reduction, methanogenesis) in low-oxygen environments40,41,42. Furthermore, the rate and extent of kelp decomposition are closely linked to its composition, as kelp tissues comprise a mix of both labile and more recalcitrant organic compounds43,44. In particular, brown seaweeds (e.g., S. latissima) are carbohydrate-rich (up to 40% dry mass) with protein concentrations between 3 and 15%45 and nutrient C:N ratios two to four times larger than marine phytoplankton46, depending on the species and seasonality. This chemical composition, which differs from other marine organic matter, results in organic matter breakdown and degradation timescales that can range widely depending on environmental conditions24,26,27,35. To date, however, due to the logistical challenges of long-term high-resolution studies in deep-sea environments, most in situ kelp degradation studies have focused on coastal or intertidal zones under dominantly oxic conditions, with few—if any—in situ high-resolution timeseries observations of kelp degradation in poorly oxygenated deep-sea settings27. As a result, the mechanisms, rates, and ecological consequences of kelp decay under persistent deep ocean hypoxia (<1.4 ml L−1 or <61 µmol kg−1) remain poorly known.
+
+To provide new insights on the fate of sunken biomass in the deep ocean, our study explicitly targets the deep ocean phase of the kelp-sinking mCDR pathway. We conducted a controlled benthic lander experiment in the Cascadia Basin within the Northeast Pacific oxygen minimum zone (OMZ) (Fig. 1), a region characterized by persistent hypoxia (in situ dissolved O2 <0.5 ml L−1 or approximately <21 µmol L−1). Oxygen availability plays a critical role in deep-sea biomass remineralization41,47,48, and while kelp degradation under fully oxic and anoxic conditions has been studied in laboratory and environmental settings (refs. 26,40,42,49), in situ data from hypoxic deep-sea environments remain scarce, despite the likelihood that certain kelp sinking mCDR activities may occur within low-oxygen marine zones. By providing high-resolution in situ observations of kelp degradation and ecological succession within a well-characterized OMZ, and extending these observations through conceptual and numerical models of biogeochemical cycling, our study informs future sequestration strategies and limitations.
+
+Fig. 1: Description of the study site.
+Full size image
+
+The benthic lander is deployed at the yellow star located within the inset. The observatory location is known as Clayoquot Slope, Bullseye. All observatory data from this location, including video and water property information, can be openly accessed via Ocean Networks Canada’s data management portal Oceans 3.0.
+
+Results
+Water properties
+
+The site is characterized by persistent hypoxic conditions, with dissolved oxygen concentrations generally below 0.5 ml L−1, with a long-term mean of 0.46 ± 0.03 SD ml L−1, or approximately 20 µmol L−1 (Supplementary Fig. S1). The low-oxygen values coincide with the lower boundary of the OMZ along this portion of the Cascadia Margin50. Throughout the experiment (September 2023–September 2024), average daily temperature and salinity were 2.87 ± 0.06 SD °C and 34.654 ± 0.007 SD, respectively. Salinity data between January and June 2024 were excluded due to a drifting conductivity sensor. Near-bottom currents were collected at ~18 m above bottom (mab) with an average daily current speed of 0.078 ± 0.034 SD m s−1. During the experiment, most long-term water properties (T, S, and dissolved oxygen) remained within ±1 SD of their respective climatological means based on 14 years of data at the site, except for only a few brief temperature excursions in the spring months (April–May) (Supplementary Fig. S1).
+
+Kelp degradation rates
+
+Our high-resolution imagery time series shows that kelp (S. latissima) is rapidly degraded in the deep ocean within the NE Pacific OMZ. Analysis of the video imagery permitted the development of a high-resolution time-resolved dataset of kelp degradation based on visual biomass disappearance in situ (Fig. 2, see Methods). Our analysis reveals that most kelp organic carbon is rapidly processed and disappears, with approximately less than 10% of the initial biomass remaining within ~100 days in both the upper (water column only) and lower (sediment contact) lander bins (Fig. 2 and Supplementary Fig. S2). Near-complete degradation is observed at roughly 210 days (Supplementary Videos 1 and 2). Degradation rates were highest between 60 and 120 days, coinciding with peak microbial activity and faunal colonization (Figs. 2 and 3). Exponential decay curves are fit to kelp treatments in the upper (8Ta, 3Ta) and lower (8Ba, 3Ba) bins (R2 > 0.75, RMSE = 11%, n = 4, Supplementary Table S2), with organic carbon effective first-order degradation rate constants (k) of 6.1 and 6.0, and 4.8 and 3.7 yr−1, respectively (with overall average degradation rates of 0.14 ± 0.23 mol C d−1 and 1.5 ± 2.4% d−1, SD, n = 4) (Fig. 2 and Supplementary Table S2). In general, k-values were similar in both the upper (8Ta and 3Ta) and lower bin (8Ba and 3Ba) treatments (Fig. 2C and Table S2), with 3Ta showing poorer agreement with the exponential decay model compared to other treatments (Supplementary Table S2). Rates plateau after 100 days with a relatively minor amount of kelp (~10%) appearing to be more resistant to degradation. Even this more recalcitrant fraction disappeared in all treatments within a year.
+
+Fig. 2: Kelp degradation rates.
+Full size image
+
+A Top bins (3Ta and 8Ta). Anchored (M0 = 100%) exponential decay curves are shown for the data in 8Ta (R2 = 0.92) and 3Ta (R2 = 0.68). B Bottom bins (3Ba and 8Ba). Anchored exponential decay curves are shown for the data in 8Ba (R2 = 0.93) and 3Ba (R2 = 0.77). The value of the exponents represents the effective first-order decay constant (k). C Compilation of previously published organic carbon degradation rates, binned by organic carbon source26. For box plots, outliers are drawn as filled-in circles. An outlier is a value that is larger than 1.5 times the interquartile range (IQR) from the median. IQR is the difference between the first and third quartiles. The whiskers are only drawn to the smallest/largest non-outliers. Extreme outliers that are three times the IQR are drawn as open circles. D Compilation (n = 171) of published marine sediment organic carbon apparent first-order decay constants (k)56, binned by ocean depth. The right-most box represents the distribution of k-values larger than 1. The purple-shaded region corresponds to the range of kelp-derived k-values determined from our experiment. It is notable that sedimentary k-values >1 are observed in all ocean environments, but represent outliers for the environments >200 m.
+
+Community succession
+
+A total of 5487 individuals classified in 13 species were annotated, belonging to phyla Arthropoda, Annelida, Mollusca, Chordata, and Echinodermata. On the top bins, abundance was 5.1 times larger than in the bottom bins. Most of this difference was driven by amphipods, which dominated the community (94.9% on control, 86.5% on kelp) throughout the experiment, except for the later stages on the kelp (Fig. 3A–H). In the bottom bins, amphipods were much less abundant (42.8% in control, 9.0% in kelp). On the kelp, visits of the grooved tanner crab (Chionoecetes tanneri) started showing up after 50 elapsed days on both top and bottom bins, and their relative abundance increased throughout the experiment (Fig. 3F, H). C. tanneri was also present in the control bottom bin, with 15.3% abundance, although this was lower than in the bottom kelp bin (26.4%). The scaled worm (Polynoidae sp. 1) dominated the bottom kelp substrates (40.0%). Limidae sp. 1 was only observed on the control bottom (Fig. 3H), where it represented 12.6% of the fauna. Amphipoda sp. 1 was found at 13.7% abundance on the kelp bottom substrate. All other species had abundances lower than 10%. Figure 4 shows frame grabs of each species identified in the study. The applied GAM analysis on H’ index explained 40.6% of the deviance. Pairwise comparisons (Supplementary Fig. S3) showed that the diversity index at the control top was significantly lower than the control bottom (z = −2.953, p = 0.017) and the kelp bottom (z = −3.358, p = 0.004). Other comparisons were not significant.
+
+Fig. 3: Time-resolved biological succession dynamics.
+Full size image
+
+Mean (A–D) and relative (E–H) species abundance over the course of the experiment within the kelp and control bins. A, C, E, G Control substrate. B, D, F, H Kelp substrate. Each bar represents a ten-day period. The black line on the kelp panels represents the relative area of the bacterial mat compared with the initial respective substrate area. I, J Principal response curves (PRC) for the top (I) and bottom (J) bins, comparing the kelp and control substrates. 21.05 and 11.24% of the inertia is explained by the first canonical axis on the top and bottom PRCs, respectively. The species weights on the right represent the affinity of each species with the response shown in the plot.
+
+Fig. 4: Species observed over the course of the experiment.
+Full size image
+
+A Amphipoda sp. 1, B Amphipoda sp. 2, C Annelida sp. 1, D Buccinum sp., E Chionoecetes tanneri, F Decapoda sp. 1, G Limidae sp. 1, H Nudibranchia sp. 1, I Ophiuroidea sp. 1, J Paralomis multispina, K Polynoidae sp. 1, L Psychrolutes phrictus, M Sebastolobus sp., N Putative sulfur bacteria mat on the kelp, bin 8Ba. Red arrows indicate the small amphipods. Scaling lasers are 10-cm apart.
+
+The principal response curve (PRC) analysis revealed a statistically distinguished community structure interacting with the kelp and control both on the top (F = 37.514, p = 0.003) and bottom (F = 34.142, p = 0.001) bins. On the top bins, community composition starts more similarly in the first 50 days of the experiment, but community on the kelp deviates from the control over time, even after the kelp has degraded (Fig. 3I). This difference is mainly attributable to Amphipoda 1 on the control and C. tanneri on the kelp. On the bottom bins, the community on the kelp was more different from the control between 40 and 90 elapsed days, but they gradually became more similar afterwards (Fig. 3J). This difference is mainly due to Amphipoda 1 on the control and Polynoidae sp. 1 and C. tanneri on the kelp. The kelp top and kelp bottom communities are statistically different (F = 49.044, p = 0.001) from each other and the location of the bins (top vs. bottom) explains 45.96% of the variance in the community. There is significant evidence that sulfur bacteria mat extent explains the variability in the community (F = 1.664, p = 0.028), but it only accounts for 1.56% of the variance.
+
+Discussion
+Insights on kelp degradation in the deep ocean
+
+Our experiments provide direct insights into the capacity of deep-sea ecosystems to decompose kelp organic carbon under OMZ conditions. As the water properties at the site were relatively stable (Supplementary Fig. S1), our experiment isolates potential impacts due to strong fluctuation in environmental conditions26 and highlights the role of the hypoxia-tolerant deep-sea biological community in kelp breakdown. A notable limitation of our experimental design, however, is that the chemical transformation of organic carbon to CO2 (dissolved inorganic carbon, DIC) was not measured directly; instead, our estimates are based on in situ visual observations of biomass disappearance. While this is consistent with microbial and faunal degradation processes reported in a limited number of comparable studies (e.g., ref. 24), we recognize that the fate of the lost carbon, whether remineralized to CO2, transferred to smaller particulate pools or underlying sediments, and/or consumed by fauna, cannot be definitively resolved from video imagery alone. In addition, to stabilize imaging and avoid disturbing sediments, bottom-bin kelp treatments rested on perforated stainless-steel trays lined with Nytex mesh (see Methods). This reduced sediment contact in the bottom bins and likely curtailed microbial colonization, burrowing, and bioturbation that influence organic matter degradation51. While some biogeochemical exchange across the lander base is possible, our observations mainly reflect open-system benthic degradation at the sediment–water interface.
+
+Despite these constraints, the kelp degradation rates we observed (Fig. 2 and Supplementary Table S2) are broadly consistent with previously reported decomposition rates of S. latissima and other seaweeds and seagrasses (mean = 1.96 % d−1, n = 12) across a wide range of marine environments (two-sided Mann–Whitney U-test indicated no significant difference between the two groups: U = 38, p = 0.68, Fig. 2C), spanning large latitudinal and temperature gradients26. Notably, this geographically distributed dataset also reveals a strong positive relationship between kelp decomposition rates and temperature26. Acknowledging these rates were determined in fundamentally different ocean environments (i.e., depth, dissolved oxygen concentrations), when simply extrapolated to the low temperatures of our deep-sea site (2.8–3.0 °C), this relationship predicts a decay rate of approximately 0.5% d−1—at least half the rate we observed. This discrepancy suggests that additional factors beyond temperature, such as oxygen availability, organic carbon reactivity, and benthic community composition, also play critical roles in regulating kelp degradation in deep-ocean settings. We note, however, that such comparisons may not only be influenced by environmental differences, but also by distinct methodological approaches27. Whereas the use of litterbags in previous studies constrained physical fragmentation and faunal access26, our open-bin design enabled direct high-resolution observation of biomass loss, providing colonization succession evidence. While this makes our results particularly relevant to more faunally accessible benthic carbon deposition scenarios, methodological differences may partly account for observed discrepancies27. Future standardized comparative studies across experimental designs and environmental gradients are needed to further disentangle these effects27.
+
+The initial days to months following kelp deposition represent a critical phase of biogeochemical and ecological reactivity, during which rapid microbial and faunal breakdown of labile organic matter can produce fluxes of CO2, dissolved organic carbon (DOC), nutrients, and other metabolic byproduct compounds such as sulfide and methane24. As highlighted in (ref. 22), this “short-term response” phase to biomass emplacement may feature maximal respiration due to microbial growth as well as breakdown by grazers and other heterotrophic organisms as the particularly labile or physically accessible components of the biomass are quickly metabolized. These patterns closely align with the timing of microbial mat proliferation and faunal turnover we observed (Figs. 2 and 3). Noting again that while our experiment cannot directly evaluate the relative proportion of dissolved and particulate products (e.g., POC, DOC, and DIC) and possible metabolic byproducts and their ultimate fate in underlying sediments and bottom water, our imagery unambiguously shows a rapid and complex sequence of biogeochemical and ecological processes taking place, revealing that more accurately estimating carbon speciation and retention in open system deep-sea environments will require frequent tracer-based or concentration-dependent sampling strategies24,29. Approaches could include sediment geochemical analyses to quantify possible carbon accumulation around kelp deposits (ref. 24), isotopic tracing and in situ incubations to follow kelp-derived carbon into dissolved pools and benthic food webs (refs. 52,53), and biogeochemical modeling to simulate sediment carbon reactivity under variable redox conditions (ref. 54). Together, such approaches would allow more direct quantification of organic-to-inorganic carbon transformation and help resolve the fate of carbon during biomass sinking and degradation experiments.
+
+Throughout the deployment, a clear successional sequence of detritivores and scavengers interacted with the kelp material in both the top and bottom bins, contributing to its processing through grazing and fragmentation (Figs. 3 and 4). These observations, alongside microbial colonization, suggest that kelp degradation was facilitated by both microbial and macrofaunal activity. The relatively high coefficients of determination (R2) for our fitted exponential degradation curves (Fig. 2 and Supplementary Table S2) indicate consistent and gradual loss of biomass, allowing us to rule out substantial contributions from unfurling or current-driven physical removal, which supports the interpretation that observed biomass disappearance primarily reflects biological degradation. By extension, we hypothesize that decomposition rates derived from experiments that exclude larger grazers may systematically underestimate the true rate of kelp carbon turnover. Our results indicate that an appreciable fraction of this kelp material is rapidly degraded in the deep sea, consistent with the potential for incorporation into deep-sea food webs via microbial respiration and macrofaunal consumption24,53,55.
+
+In general, our experiments reveal that the quantities of macroalgae tested can be degraded in the deep ocean under hypoxic conditions at rates comparable to, or possibly even faster than, in well-oxygenated temperate coastal environments26 (Fig. 2). Acknowledging methodological differences in how organic carbon decay constants are determined (e.g., ref. 27), a recent compilation of in situ macroalgae degradation studies reveal an average first-order decay constant (k) of 5.98 ± 7.39 yr−1, SD, n = 38 for S. latissima27, a range statistically indistinguishable from our own measurements (two-sided Mann–Whitney U-test: U = 112, p = 0.27, 95% CI). Notably, these S. latissima reported k-values all derive from in situ experiments conducted in shallow (<20 m) environments27. Using the same compilation and considering all in situ data across multiple kelp species, the average k-value is 113 ± 355 yr−1, SD, n = 242). Furthermore, based on a global compilation of marine sediment k-values56, it is notable that k-values from our experiment are comparable to those determined in upper sediments from the Arabian Sea, Eastern Boundary Upwelling zones (e.g., Iberian Margin), and the Southern Ocean, as well as from coastal sites like Aarhus Bay56. In this compilation, sediment k-values >1.0 represent only 20% of compiled values (n = 33/171), which are higher than the overall median for deep sea environments (>1000 m, k = 0.14 yr−1, SD, n = 52). Together, these data support the idea that a combination of biogeochemical and environmental factors is critical to predicting the complex nature of organic carbon processing at and within the seafloor. It follows that accurately quantifying degradation rates of different organic matter types under varying experimental conditions will be essential for modeling sunken biomass deployments and forecasting long-term carbon durability at larger scales. Because these comparatively high k-values imply rapid degradation, they also predict relatively short-lived fluxes of energy to the seafloor community. Therefore, we examine the ecological responses to kelp emplacement in more detail below.
+
+Ecological responses
+
+All megafaunal (>1 cm) benthic species observed during our study are well characterized from this region of the Cascadia Margin from long-term fisheries bycatch and fisheries-independent trawl surveys (see Methods section “Study area” and references therein). Smaller macrofauna (<1 cm), particularly the abundant amphipods, despite not being taxonomically resolved from the imagery, are likely to represent one or multiple species within the infraorder Lysianassida, including Orchomenella obtusa30. Lysianassid amphipods, typically found scavenging carrion, can also occur in high abundances grazing on macroalgae and gelatinous plankton detritus57,58,59,60. O. obtusa, for example, has been observed feeding under poorly oxygenated conditions in the much shallower Saanich Inlet BC. This suggests an adaptive resource-use strategy under low-oxygen conditions in which reduced predation and competition, in combination with access to organic matter that may be more slowly degraded, provide a net ecological advantage61.
+
+Consistent with previously documented fauna along the Cascadia Margin, kelp emplacement at Clayoquot Slope rapidly reorganized the benthic community and initiated coupled microbial–metazoan processing of organic matter, of which the tempo and mode of succession resemble prior deep-sea organic enrichment experiments. For example, at 1670 m in Santa Cruz Basin (4 °C, 260 μmol L−1 [O2]), ~100 kg kelp falls triggered within-months increases in macrofaunal abundance, reduced evenness, and conspicuous bacterial mat development. Nearby sediments displayed a modest, albeit transient, enrichment in TOC (+0.5 wt%) over 0.25–0.5 years, consistent with rapid processing and limited long-term POC retention24. In Norwegian fjords, time-lapse camera deployments at 431 m in Oslofjord showed that kelp deployments attracted shrimp and amphipods within tens of hours31. A 10-month lander experiment at 530 m in Osterfjorden (8 °C, [O2] ~135 µmol L−1) revealed assemblages of sulfide-tolerant specialists, including dorvilleid polychaetes, on kelp parcels55. Isotopic and mixing model analyses revealed that multiple macrofaunal taxa derived 60–100% of their nutrition from the emplaced kelp53,55. These Norwegian experiments, however, were designed to assess kelp detritus as a food web subsidy in the context of coastal kelp loss, not as a carbon sequestration strategy; as such, degradation rates were not estimated. Our experiment extends this body of work by providing high-resolution in situ degradation rates and ecological succession under persistent hypoxia, conditions relevant to mCDR scenarios yet rarely captured by seafloor time-series.
+
+Microbial mat dynamics further support intense, localized kelp degradation. Putative sulfur bacteria mats formed on kelp and significantly covaried with community structure (Fig. 3), albeit explaining a small fraction of variance (1.56%). Rapid degradation of fresh kelp carbon by deep-sea microbes is consistent with its predominantly labile biochemical composition43,62. For example, laboratory experiments show that microbial degradation can remineralize >90% of kelp carbon, returning it to the atmosphere, with only ~10% persisting as recalcitrant DOC, POC, or other stable forms such as DIC and particulate inorganic carbon (PIC)43. Other laboratory experiments conducted under anaerobic conditions reveal slower degradation, with 20-30% kelp detritus persisting after 150–200 days49. While such controlled laboratory experiments are not directly extensible to natural environmental conditions, it is notable that our in situ observations reveal broadly consistent effects (Fig. 2). The persistence of this residual organic carbon pool likely represents the slower breakdown of more structurally complex or nutrient-poor kelp components that are less accessible to microbes. Nonetheless, in our in-situ experiment this fraction is also transient on sub-annual timescales and ultimately disappears within the duration of our experiment. Overall, the presence of these bacteria suggests the generation of microenvironments conducive to anaerobic organic carbon respiration (e.g., sulfate reduction), potentially yielding reduced metabolites (e.g., H2S) that may propagate additional biogeochemical feedbacks and further influence macrofaunal sorting (Fig. 5).
+
+Fig. 5: Conceptual schematic of kelp degradation and associated ecological–biogeochemical processes.
+Full size image
+
+The figure highlights several key processes (labeled 1–4) important for quantifying the fate of sunken biomass carbon under OMZ conditions, with a focus on the short-term response phase of biomass-based marine carbon storage projects22. Our experimental observations provide insights into these processes in a way that enables their explicit accounting in future biomass sinking research and MRV framework development for biomass sinking. (1) We depict the main fauna involved in kelp breakdown during the experiment, primarily through aerobic respiration. (2) The presence of bacterial mats also implies anaerobic respiration of organic carbon, likely through sulfate reduction and possibly methanogenesis. Importantly, such pathways produce reduced metabolic products (H2S, CH4) that may also be retained or transported away from the site and have the potential to drive further ecological risks (e.g., H2S toxicity). (3) Grazing of the kelp imposes possible food web transfers that introduce an appreciable challenge in accounting for carbon durability. (4) Some fraction of carbon could be directly transferred to sediments. Based on previous results, however, the durability of this carbon may be low as diagenetic processing of deposited particulate organic carbon can effectively eliminate these transient enrichments on timescales of months, even at much larger kelp loads24. Inset image credits as follows; bacterial mat and crab images via Ocean Networks Canada; amphipod image by Aldona/istock via Getty Images; shrimp image by kristina-s/istock via Getty images; Polychaete image by johnandersonphoto/istock via Getty images.
+
+A distinguishing feature of our observations is the sustained activity of hypoxia-tolerant fauna throughout the kelp degradation sequence. Amphipods, polychaetes, and decapods remained active within bottom-water oxygen concentrations below 0.5 ml L−1 (approximately 20 µmol L−1), directly participating in kelp degradation. Consistent with this ecology, amphipods were dominant colonizers at our site, rapidly mobilizing under hypoxic conditions to initiate degradation of the deposited kelp biomass. The ability of these species to tolerate and exploit hypoxia likely accelerates particulate organic carbon turnover and redistribution under OMZ conditions63. From a trophic perspective, the observed ecological sequence supports rapid transfer of kelp carbon into benthic food webs via direct metazoan grazing and detritivory, in addition to microbial pathways. Some of this carbon may be further biologically redistributed in the water column through biological pump processes operating within the ocean’s interior, including additional trophic interactions such as food web transfers by vertical migrants18,64,65. These direct observations of food-web alterations pose several non-trivial implications for sunken biomass eMRV frameworks (Fig. 5). In particular, the diversion of kelp carbon into metazoan biomass and microbial respiration creates multiple fate pathways (e.g., benthic consumers, DOC, POC, and DIC) with distinct turnover times and transport trajectories, greatly increasing uncertainty in local carbon retention and accounting. In addition, the persistent divergence between kelp and control communities in the top bins (Fig. 3), even after most kelp had degraded, suggests ecological impacts that could accumulate under repeated deployments.
+
+Implications for carbon sequestration and biogeochemical cycling
+
+The rapid degradation of kelp biomass observed in this study implies limited potential for kelp-derived particulate organic carbon to contribute to long-term carbon storage in deep-sea environments, like the NE Pacific OMZ. These findings align with previous studies highlighting the dynamic nature of benthic ecosystems and their capacity for rapid organic matter turnover at the seabed29,66,67. Conservatively, we assume that the rapid kelp degradation we observed resulted in the quantitative conversion of organic carbon to CO2. In this case, the sinking event would only qualify as mCDR if the resulting CO2 remained isolated from the atmosphere for sufficiently long timescales (>1000 years68), which we evaluate further below.
+
+The atmospheric return time of CO2 injected into the deep ocean is strongly influenced by local and regional circulation patterns, depth of injection, and the complexity of return pathways to the surface69. Our experimental results show that most kelp biomass degrades rapidly (roughly 100 days), suggesting that the durability of carbon storage in the deep ocean via kelp sinking is unlikely to be constrained by remineralization rates alone. Rather, a key uncertainty lies in how long any resulting CO2 produced through remineralization of emplaced kelp remains isolated from the atmosphere. Dynamical ocean circulation models reveal that multiple mixing pathways contribute to a broad distribution of atmospheric return times for CO2 released in the ocean’s interior, with median sequestration times of approximately 400 years at depths of 1022 m in the open NE Pacific Ocean69. Closer to the location of our experiment, model particle tracking simulations show possible surface transport times of <100 days, for a small subset of particles released below 800 m under upwelling-favorable conditions70. Placed in the context of our findings, the degradation of organic carbon is likely not the rate-limiting step for durable carbon storage in parts of the NE Pacific OMZ. Instead, it is the physical transport and return time of any CO2 produced in the ocean interior that governs sequestration efficiency, and this factor must be explicitly resolved through fit-for-purpose regional and deployment-scale modeling.
+
+In addition to producing CO2 that can diminish carbon storage, respiration of large quantities of kelp organic carbon consumes oxygen, with the potential to drive enhanced deep ocean deoxygenation and perturb benthic ecosystems71. To calculate kelp respiration-driven oxygen consumption at the scale of our experiment and assess possible deoxygenation of the local environment, we conducted an idealized closed-system oxygen mass balance box calculation (see Methods). We compared the rate of oxygen supply at the site with the rate of kelp organic carbon degradation. The resulting calculation yields a liberal upper bound for the oxygen delivery capacity of ~70–220 mol m−2 d−1, which is orders of magnitude higher than the maximum possible kelp remineralization oxygen demand inside the lander (0.2–0.6 mol m−2 d−1). Thus, under observed conditions, intensified oxygen depletion is unlikely at our site, consistent with stable oxygen concentrations during the deployment (Supplementary Fig. S1).
+
+It remains likely, however, that microscale deoxygenation did occur in the sediment directly beneath, or within kelp biomass parcels, as suggested by the emergence of putative sulfur bacteria mats (Fig. 4N). Furthermore, in regions where the combination of lower initial oxygen concentrations and faster kelp respiration rates yields higher oxygen utilization, the balance between oxygen supply and consumption may narrow. Extrapolating the experimentally determined stoichiometric relationships and assuming uniform degradation, our calculations predict the lower threshold (70 mol O2 m−2 d−1) could be surpassed in the lander footprint with deposition upwards of roughly 900 kg of kelp (wet mass). This implies that if kelp is concentrated into small “patchy” areas, biogeochemical feedbacks such as intensified localized deoxygenation and the onset of associated anaerobic processes may emerge as a risk.
+
+Scaling our oxygen results to much larger depositional areas (1000 km2), assuming the same values, implies that huge quantities of kelp, on the order of 0.1% the existing annual kelp C flux to the deep ocean (35 TgC)9, would be required to drive more widespread changes in ocean oxygen. Importantly, however, substantial heterogeneity in biogeochemical and ecological conditions at these broader spatial scales warrants caution in simply extrapolating our findings beyond the local setting of this experiment. Assuming deliberate macroalgae cultivation and sinking were scaled to effectively sequestering only 0.1 Gt C yr−1 (or ~58% of total natural macroalgal carbon sequestration9), this additional kelp organic carbon flux to the deep sea would elevate kelp carbon loading in many deep basins, indeed becoming comparable to or exceeding present-day deep ocean fluxes depending on spatial distribution and environmental conditions9. To more rigorously evaluate potential regional-scale impacts, future analyses would need to quantify these related parameters, such as the quantity of kelp deposited, its integrated oxygen demand during remineralization, prevailing bottom-water chemistry, and baseline ecological information across larger depositional footprints.
+
+Our results highlight that even modest kelp inputs can trigger biogeochemical and ecological change under OMZ conditions. Thus, a central question for deep-sea biomass-based mCDR is not simply whether kelp carbon persists, but how much biomass deep ocean environments can accommodate without crossing ecological and biogeochemical thresholds. Our experiment provides process-level constraints to inform future experiments and evolving eMRV frameworks that are needed to determine, baseline, and evaluate these thresholds.
+
+Future directions
+
+Our findings highlight rapid kelp degradation in a Northeast Pacific OMZ and underscore the need for expanded experimentation across diverse deep-sea environments22. While kelp degradation occurred on timescales of ~100 days, it remains poorly constrained how degradation dynamics may vary across other deep-sea settings with contrasting chemical and biological regimes24,26,40. Expanding controlled field trials across these gradients, incorporating multiple macroalgal species and deposition strategies, will be critical for quantifying key biogeochemical thresholds relevant to eMRV and mCDR life cycle analyses. Our estimates of effective first-order degradation constants, observations of microbial and faunal succession, and model results provide a useful base for further constraining organic carbon turnover rates and potential ecosystem responses. Long-term monitoring will also be essential to evaluate potential cumulative biodiversity and geochemical impacts22.
+
+Our conceptual and numerical models, which directly couple in situ observations with local water properties and biology, emphasize that biomass sinking cannot be evaluated solely on decay kinetics and carbon storage durability must be assessed within specific oceanographic and ecological contexts. While our study reveals challenges for durable sequestration in an open-ocean OMZ, greater carbon persistence may occur in physically restricted, permanently anoxic systems72 like the Black Sea, Cariaco Basin, or Orca Basin40. The characteristics of anoxic basins40, such as the exclusion of animal activity that limits non-microbial remineralization and physical mixing, offer advantages over our OMZ study site, where hypoxia-tolerant fauna sustain kelp degradation, implying even low-oxygen settings are prone to ecological perturbation well before achieving climatically meaningful kelp carbon sequestration. Targeted experimental-scale approaches that leverage such settings, deploy more refractory biomass, or couple with other CDR methods that enhance storage efficacy should continue to be explored. Importantly, as emphasized by (ref. 16), progress in mCDR depends on grounding applied experiments in the fundamental science of ocean biogeochemistry and ecology. Interdisciplinary research that integrates biogeochemistry, ecology, and oceanography remains essential to evaluate whether deep-sea biomass sinking can contribute meaningfully and responsibly to climate change mitigation portfolios.
+
+Methods
+Study area
+
+The study was conducted at the “Bullseye” location at the Clayoquot Slope site on Ocean Networks Canada’s (ONC) NEPTUNE observatory, located in the Northeast Pacific Ocean. The site is located at latitude: 48.67022 and longitude: −126.8480, at a water depth of 1255 m. The experiment utilized Ocean Networks Canada’s seafloor cabled observatory infrastructure and obtained power from a junction box located ~40-m away from the study site (Fig. 1), and a standard suite of oceanographic sensors has measured essential ocean variables (e.g., temperature, salinity, pressure, dissolved oxygen, current speed, and direction) at the site at high frequency (1-Hz) since September 2013, including during the course of the experiment (September 2023–September 2024). A Sea-Bird 16plus V2 SeaCAT CTD (conductivity-temperature-depth) was initially deployed in 2011, followed by a Sea-Bird 63 Optical Dissolved Oxygen Sensor in 2013 and an upward-facing 75 kHz RDI Workhorse Long Ranger Acoustic Doppler Current Profiler (ADCP) in 2017.
+
+The local benthic fauna community structure has been characterized predominantly by fisheries bycatch73 and fishery-independent trawl surveys74,75, and by sparse remotely operated vehicle (ROV) video surveys50,76. Some of the most conspicuous and abundant macro- and megafauna species present at Clayoquot Slope, are also frequently observed in Barkley Canyon, 100 km SE by ONC’s seafloor observatory cameras installed since 200977,78,79, having a relatively wide latitudinal spatial distribution spanning across the Cascadia Margin oxygen minimum zone74. Notably, the metabolic adaptations to permanent deep slope hypoxic conditions have been well described for some of the biomass dominant species such as such as rockfish Sebastolobus alascanus, S. altivelis59,80, sablefish81 (Anoplopoma fimbria), Lysianassid amphipods61. A wide range of benthic faunal behavioral and metabolic adaptations to OMZ hypoxia is well described in the literature63,82,83,84.
+
+Experimental design, deployment, and automated observation routine
+
+A custom-designed benthic lander 2.4 m in diameter with a nonahedron structure, i.e., nine trapezoid compartments of 47 × 46 × 48 cm in size, was fabricated for the experiment (Supplementary Fig. S1). The lander frame included a centrally mounted SubC 1Cam Alpha high-definition video camera, mounted on a ROS PT-25 pan and tilt system capable of panning 360º and tilting up to 65º to image each of the bins and substrates uniformly. Two dimmable SubC Aquorea Mk3 LED lights (120 W, 15000 lumens each) provided illumination during video recording, and parallel laser beams 10-cm apart provided scaling.
+
+Each of the nine lander compartments comprised of upper and lower “bins”, with kelp observations being conducted in 2/9 of the compartments (Supplementary Fig. S1 and Supplementary Table S1). Within each kelp compartment there were two distinct treatment bins, one occurring in the lower bin in contact with the seafloor, lined with a 500-μm Nytex mesh (deemed lower bin, treatments labeled “B” in Fig. 2), and one occurring in the inner side of the bin’s lid (deemed upper bin, treatments labelled “T” in Fig. 2). See Supplementary Table S1 for detailed experimental description. Within each bin (both upper and lower), one kelp package was protected by a 5 × 5 cm Nylon mesh (“a” labels), while a second was completely sealed inside a 500 μm Nytex mesh bag (“b” labels), avoiding larger macrofaunal consumption (Supplementary Fig. S1). Unfortunately, it was unforeseen that the fine Nytex “b” mesh treatments, once on the seafloor, obscured robust visual identification of the kelp emplaced inside the bags, especially once bacterial mats and biofilms formed inside. This precluded an accurate assessment of the kelp degradation for these treatments, and therefore, these have not been included in the present analysis. This study only presents results from kelp (excluding Nytex treatments) and control substrates. Additional substrates mounted on remaining bins (wood: bins 5 and 9, mycelium: bins 2 and 6) form the basis of parallel ongoing studies. The kelp treatment provides the most direct test of macroalgal carbon fate under low-oxygen deep-sea conditions, which is the central focus of the overall experiment and of direct relevance to ongoing “sinking seaweed” discussions23,85.
+
+Prior to deployment of the lander to the seafloor, on the deck of the vessel fresh-refrigerated kelp packages (~1-kg wet mass, Supplementary Table S2) were loaded into each of the kelp bins #3 (treatments 3Ta, 3Tb, 3Ba, and 3Bb) and #8 (treatments 8Ta, 8Tb, 8Ba, and 8Bb) (Supplementary Table S1). The estimated amount of organic kelp carbon deployed (mol C) was calculated by converting the initial wet mass (Supplementary Table S2), and assuming 80% water content in fresh kelp (i.e., 20% dry weight)86, and that a conservative maximum of 50% of the dry mass is carbon87, this yields an overall conversion factor of 10% C by wet mass. Moles of carbon were then calculated using the molar mass of carbon (12.01 gmol−1). The kelp (S. latissima) was sourced locally by divers from Barkley Sound 2 days prior to deployment and stored at 4 °C.
+
+On September 7, 2023, aboard the CCGS John. P. Tully, the lander containing all treatments, was deployed on the wire by the vessel’s winch. Upon touching the seafloor, the ROV Odysseus performed the platform connection with the observatory cable network, opened the nine PVC bin lids protecting all the substrates during the descent. All bins were held open by a stopping mechanism for the duration of the experiment. After opening, the top bin substrates sat at ~65 cm above the seafloor and became exposed to the local bottom currents.
+
+On September 9 2023, following final adjustments of optimal field of view, the video camera was set on an automated schedule, recording 5-min videos, panning and tilting to record individual kelp packages for at least 15 s each. Videos were recorded every 4 h from bins #6 to #9 and once every two days from bins #1 to #5. This schedule was chosen to avoid wear of the pan and tilt system and prevent camera failure during the duration of the experiment. All video clips from the entire deployment are freely and openly available through ONC’s SeaTube Pro (https://data.oceannetworks.ca/SeaTube).
+
+Data analysis
+
+Video recordings were manually annotated using BIIGLE software88 to identify fauna present in bins #3 and #8 (kelp), and #4 and #7 (controls). Annotations were classified and identified to the lowest taxonomic level possible. Only videos once every two days were annotated, which represents the highest frequency available for bins #3 and #4. Only fauna with a size ≥1 cm and within the plate below the substrate were annotated. Annotations were made by a single person and reviewed by a second one using BIIGLE’s Largo tool to ensure consistency in the annotations. Also, in BIIGLE, a polygon was drawn masking the area covered by kelp and sulfur bacteria mats on bins #3 and #8. The polygon area was calculated in pixels in BIIGLE, then divided by the area measured on the first day to generate a percentage of kelp remaining and the sulfur bacteria mat extent. Mass loss data were exported from BIIGLE to the R language environment89, where subsequent analyses were performed. Plots were made using the “ggplot2” package90. Data were binned by 10 days, to aggregate samples as most days (59.7%) had two or fewer observations in a bin.
+
+Exponential decay models were applied to quantify kelp mass loss over time. Kelp surface area was measured from each image frame using polygon masks in BIIGLE and normalized to the initial deployment day to yield the fraction of biomass remaining. These time series were fit with an exponential decay function;
+
+$${M}_{t}={M}_{0}{e}^{-{kt}}$$	(1)
+
+where Mt is the fraction of biomass remaining at time t, M0 is the initial biomass, and k is the effective first-order degradation rate constant. Fits were performed using nonlinear least squares fitting of exponential models, with both free-intercept and anchored (M0 = 100%) formulations evaluated. Coefficients of determination were consistently high (mean R2 = 0.86, with average RMSE of 11%, n = 4, Supplementary Table S2). This improves to an RMSE of 8% when treatment 3Ta is excluded, supporting the general validity of exponential decay as the dominant trajectory of biomass disappearance. Sensitivity tests excluding occasional anomalous positive changes in kelp cover, arising from image contrast variability, showed negligible influence on estimated rate constants. In addition to fitted effective first-order decay constants, we calculated the daily percent loss of kelp organic carbon by conservatively computing the percentage change, including only consecutive kelp loss observations and then averaging across the full decay sequence (Supplementary Table S2). This descriptive statistic complements the effective first-order decay constant.
+
+For each day and each bin, the Shannon-Weaver index (H’)91 was calculated using the “vegan” package92. Generalized additive models (GAMs) were used to examine the effect of each treatment and sulfur bacteria mat extent on H’. The formulas for the models were:
+
+$$H{\prime} =\alpha +{factor}({substrate})+s({Elapsed}\,{Days},\,{bin},\,{bs}={\hbox{``}}{{{\rm{fs}}}}{\hbox{''}})+\varepsilon$$	(2)
+$$H{\prime} =\alpha +s({SOB})+s({Elapsed}\,{Days},\,{bin},\,{bs}={\hbox{``}}{{{\rm{fs}}}}{\hbox{''}})+\varepsilon$$	(3)
+
+where \(\alpha\) is the intercept, \(s\) indicates the smoother function and \(\varepsilon\) is a random error term. The smoother function used was a thin plate regression spline and random factor smooth interactions (bs = “fs”) to account for random effects in each bin. Models were done separately as SOB was measured only for the kelp substrates. Model fitting was accomplished using the “mgcv” package93 with Restricted Maximum Likelihood (REML) as the method to estimate the smoothing parameters. Gaussian distribution with identity link function provided a pertinent fit to the data based on the diagnostic residual plots. Autocorrelation function (ACF) and partial autocorrelation function (pACF) plots were used to check for autocorrelation on the residuals. Multiple comparisons over each substrate were done with the “multcomp” package, using the single-step method to adjust for multiple p values94.
+
+A principal response curves (PRC) analysis was used to test responses across substrates in the community data95. PRC is a modified version of redundancy analysis (RDA) that plots the first principal component of the treatment effects by time and compares the treatment effects against a “control” treatment. The analysis was run separately for top and bottom bins, i.e., Control top vs. kelp top bins and control bottom vs. kelp bottom bins. The community data were Hellinger standardized prior to the analysis, which helps to minimize the effects of different abundances in the samples. On the kelp, effects of the top and bottom bins and the SOB mat extent in the community were tested with PERMANOVA analysis96. The analysis was carried out using the adonis2 function implemented in “vegan”, considering only the period where the kelp was present in the experiment. The data were Hellinger standardized prior to the analysis and permutations were restricted by days to account for dependence of the data. In both PRC and PERMANOVA, the number of permutations was 999.
+
+Idealized oxygen depletion calculations
+
+To assess whether oxygen consumption rates could plausibly further deplete the initially hypoxic bottom-water, we calculated an upper bound on horizontal oxygen delivery to the lander under local advective conditions. We combined bottom-water oxygen concentrations (18–22 µmol L−1) with reported bottom current velocities (0.078 ± 0.034 ms−1) using 10,000 Monte Carlo simulations. In each iteration, random draws from uniform distributions of oxygen concentration and current velocity were paired to calculate the range in per-area oxygen delivery capacity across a vertical plane as:
+
+$${[{O}_{2}]}_{{del}}=[{O}_{2}]\cdot v$$	(4)
+
+where [O2] (mmolm−3) and v is the bottom current velocity (m s−1). This approach captures the observed variability in bottom-water properties but does not assume any correlation between oxygen concentrations and current fluctuations.
+
+We then compared the oxygen supply term to oxygen consumption within the lander footprint, assuming it was a closed system. Based on our idealized estimated kelp organic carbon decay rates of 0.10–0.30 mol Cd−1 per individual kelp parcel (Supplementary Table S2) and eight individuals inside the lander, this yields a combined carbon oxidation rate of 0.80–2.40 mol Cd−1. Given the lander footprint of 4 m2 (2 m × 2 m), this corresponds to an area-normalized degradation rate of 0.2–0.6 mol Cm−2 d−1. Assuming a 1:1 molar ratio for oxygen consumption during aerobic remineralization, this is equivalent to 0.2–0.6 mol O2 m−2 d−1.
+
+Animal ethics
+
+The project was assessed by the UVic Animal Care Committee and deemed exempt from requiring animal ethics review as per the Canadian Council on Animal Care (CCAC) and the UVic policy and guidelines.
+
+Data availability
+
+All water property data and video imagery used and analyzed in this study are freely and openly available through Ocean Networks Canada data management system, Oceans 3.0. Supplementary Data is available at the following link: https://doi.org/10.6084/m9.figshare.31080001.
+
+References
+
+Steel, D., DesRoches, C. T. & Mintz-Woo, K. Climate change and the threat to civilization. Proc. Natl. Acad. Sci. USA 119, e2210525119 (2022).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+National Academies of Sciences, E., and Medicine. A Research Strategy for Ocean-Based Carbon Dioxide Removal and Sequestration (The National Academies Press, 2021).
+
+Lee, H. et al. Climate Change 2023: Synthesis Report. Contribution of Working Groups I, II and III to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change (The Australian National University, 2023).
+
+Hoegh-Guldberg, O. et al. in Global warming of 1.5 °C. An IPCC Special Report (eds Masson-Delmotte, V. et al.) Ch. 3 (2018).
+
+Friedlingstein, P. et al. Global carbon budget 2021. Earth Syst. Sci. Data 14, 1917–2005 (2022).
+
+Article
+ 
+Google Scholar
+ 
+
+Gruber, N. et al. The oceanic sink for anthropogenic CO2 from 1994 to 2007. Science 363, 1193–1199 (2019).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Volk, T. & Hoffert, M. I. The Carbon Cycle and Atmospheric CO2: Natural Variations Archean to Present (American Geophysical Union, 1985).
+
+Hurd, C. L. et al. Forensic carbon accounting: assessing the role of seaweeds for carbon sequestration. J. Phycol. 58, 347–363 (2022).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Krause-Jensen, D. & Duarte, C. M. Substantial role of macroalgae in marine carbon sequestration. Nat. Geosci. 9, 737–742 (2016).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Wu, J., Keller, D. P. & Oschlies, A. Carbon dioxide removal via macroalgae open-ocean mariculture and sinking: an Earth system modeling study. Earth Syst. Dyn. 14, 185–221 (2023).
+
+Article
+ 
+Google Scholar
+ 
+
+Chen, S., Strong-Wright, J. & Taylor, J. R. Modeling carbon dioxide removal via sinking of particulate organic carbon from macroalgae cultivation. Front. Mar. Sci. 11, 1359614 (2024).
+
+Article
+ 
+Google Scholar
+ 
+
+Chopin, T. et al. Deep-ocean seaweed dumping for carbon sequestration: questionable, risky, and not the best use of valuable biomass. One Earth 7, 359–364 (2024).
+
+Article
+ 
+Google Scholar
+ 
+
+Bach, L. T., Williamson, P., House, J. I. & Boyd, P. W. Natural carbon uptake by ocean biology will not deliver credible carbon credits. Nat. Rev. Earth Environ. https://doi.org/10.1038/s43017-025-00741-3 (2025).
+
+Bach, L. T. et al. Testing the climate intervention potential of ocean afforestation using the Great Atlantic Sargassum Belt. Nat. Commun. 12, 2556 (2021).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Boyd, P. W. et al. Potential negative effects of ocean afforestation on offshore ecosystems. Nat. Ecol. Evol. 6, 675–683 (2022).
+
+Article
+ 
+Google Scholar
+ 
+
+Boyd, P., Gattuso, J.-P., Hurd, C. & Williamson, P. Limited understanding of basic ocean processes is hindering progress in marine carbon dioxide removal. Environ. Res. Lett. 19, 061002 (2024).
+
+Article
+ 
+Google Scholar
+ 
+
+Berger, M., Kwiatkowski, L., Ho, D. T. & Bopp, L. Ocean dynamics and biological feedbacks limit the potential of macroalgae carbon dioxide removal. Environ. Res. Lett. 18, 024039 (2023).
+
+Article
+ 
+Google Scholar
+ 
+
+Boyd, P. W., Claustre, H., Levy, M., Siegel, D. A. & Weber, T. Multi-faceted particle pumps drive carbon sequestration in the ocean. Nature 568, 327–335 (2019).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Hurd, C., Gattuso, J. & Boyd, P. Air-sea carbon dioxide equilibrium: Will it be possible to use seaweeds for carbon removal offsets?. J. Phycol. 60, 4–14 (2024).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Ocean Visions and Monterey Bay Aquarium Research Institute. Answering critical questions about sinking macroalgae for carbon dioxide removal: a research framework to investigate sequestration efficacy and environmental impacts. https://oceanvisions.org/our-programs/macroalgaeresearchframework/ (2022).
+
+Ricart, A. M. et al. Sinking seaweed in the deep ocean for carbon neutrality is ahead of science and beyond the ethics. Environ. Res. Lett. 17, 081003 (2022).
+
+Article
+ 
+Google Scholar
+ 
+
+Raven, M., Evans, N., Martinez, A. M. & Phillips, A. A. Big decisions from small experiments: observational strategies for biomass-based marine carbon storage. Environ. Res. Lett. 20, 051001 (2025).
+
+Levin, L. A. et al. Deep-sea impacts of climate interventions. Science 379, 978–981 (2023).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Bernardino, A. F., Smith, C. R., Baco, A., Altamira, I. & Sumida, P. Y. Macrofaunal succession in sediments around kelp and wood falls in the deep NE Pacific and community overlap with other reducing habitats. Deep Sea Res. I Oceanogr. Res. Pap. 57, 708–723 (2010).
+
+Article
+ 
+Google Scholar
+ 
+
+Snelgrove, P. V. et al. Global carbon cycling on a heterogeneous seafloor. Trends Ecol. Evol. 33, 96–105 (2018).
+
+Article
+ 
+Google Scholar
+ 
+
+Filbee-Dexter, K. et al. Kelp carbon sink potential decreases with warming due to accelerating decomposition. PLoS Biol. 20, e3001702 (2022).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+White, L. J. & Norkko, A. A path towards appropriate degradation experiments for assessing carbon sequestration potential of macroalgae. J. Ecol. 113, 2730–2743 (2025).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Levin, L. A. & Smith, C. R. Response of background fauna to disturbance and enrichment in the deep sea: a sediment tray experiment. Deep Sea Res. A Oceanogr. Res. Pap. 31, 1277–1285 (1984).
+
+Article
+ 
+Google Scholar
+ 
+
+Smith, C. R., De Leo, F. C., Bernardino, A. F., Sweetman, A. K. & Arbizu, P. M. Abyssal food limitation, ecosystem structure and climate change. Trends Ecol. Evol. 23, 518–528 (2008).
+
+Article
+ 
+Google Scholar
+ 
+
+Smith, C. R., Correa, P. V., Fleury, A. G., Levin, L. A. & De Leo, F. C. High-frequency study of megafaunal communities on whale bone, wood and carbonate in hypoxic Barkley Canyon. Front. Mar. Sci. 11, 1464095 (2024).
+
+Article
+ 
+Google Scholar
+ 
+
+Ramirez-Llodra, E. et al. A snap shot of the short-term response of crustaceans to macrophyte detritus in the deep Oslofjord. Sci. Rep. 6, 23800 (2016).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Duarte, C. M. et al. Carbon burial in sediments below seaweed farms matches that of Blue Carbon habitats. Nat. Clim. Chang. 15, 180–187 (2025).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Emerson, S. Organic Carbon Preservation in Marine Sediments. In The Carbon Cycle and Atmospheric CO2: Natural Variations Archean to Present (eds Sundquist, E. T. & Broecker, W. S.) 78–87 (Wiley, 1985).
+
+LaRowe, D. E. et al. The fate of organic carbon in marine sediments—new insights from recent data and analysis. Earth Sci. Rev. 204, 103146 (2020).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Kennedy, J. R. & Blain, C. O. A systematic review of marine macroalgal degradation: toward a better understanding of macroalgal carbon sequestration potential. J. Phycol. 61, 399–432 (2025).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Bekkby, T. et al. The abundance of Kelp is modified by the combined impact of depth, waves and currents. Front. Mar. Sci. 6, 475 (2019).
+
+Filbee-Dexter, K. & Scheibling, R. Hurricane-mediated defoliation of kelp beds and pulsed delivery of kelp detritus to offshore sedimentary habitats. Mar. Ecol. Prog. Ser. 455, 51–64 (2012).
+
+Article
+ 
+Google Scholar
+ 
+
+Filbee-Dexter, K. et al. Carbon export from seaweed forests to deep ocean sinks. Nat. Geosci. 17, 552–559 (2024).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Filbee-Dexter, K. et al. Carbon export is facilitated by sea urchins transforming kelp detritus. Oecologia 192, 213–225 (2020).
+
+Article
+ 
+Google Scholar
+ 
+
+Raven, M. et al. Biomass storage in anoxic marine basins: initial estimates of geochemical impacts and CO2 sequestration capacity. AGU Adv. 5, e2023AV000950 (2024).
+
+Article
+ 
+Google Scholar
+ 
+
+Boldreel, E. H., Attard, K. M., Hancke, K. & Glud, R. N. Microbial degradation dynamics of farmed kelp deposits from Saccharina latissima and Alaria esculenta. Mar. Ecol. Prog. Ser. 709, 1–15 (2023).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Liu, Z. et al. The impact of dissolved oxygen and sediments on the decomposition of Sargassum thunbergii. Mar. Biol. 172, 28 (2025).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Feng, X. et al. Microbial-mediated contribution of kelp detritus to different forms of oceanic carbon sequestration. Ecol. Indic. 142, 109186 (2022).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Legendre, L., Rivkin, R. B., Weinbauer, M. G., Guidi, L. & Uitz, J. The microbial carbon pump concept: potential biogeochemical significance in the globally changing ocean. Prog. Oceanogr. 134, 432–450 (2015).
+
+Article
+ 
+Google Scholar
+ 
+
+Schiener, P., Black, K. D., Stanley, M. S. & Green, D. H. The seasonal variation in the chemical composition of the kelp species Laminaria digitata, Laminaria hyperborea, Saccharina latissima and Alaria esculenta. J. Appl. Phycol. 27, 363–373 (2015).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Sheppard, E. J., Hurd, C. L., Britton, D. D., Reed, D. C. & Bach, L. T. Seaweed biogeochemistry: global assessment of C: N and C: P ratios and implications for ocean afforestation. J. Phycol. 59, 879–892 (2023).
+
+Article
+ 
+Google Scholar
+ 
+
+Vaquer-Sunyer, R. & Duarte, C. M. Thresholds of hypoxia for marine biodiversity. Proc. Natl. Acad. Sci. USA 105, 15452–15457 (2008).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Vázquez-Domínguez, E., Vaque, D. & Gasol, J. M. Ocean warming enhances respiration and carbon demand of coastal microbial plankton. Glob. Change Biol. 13, 1327–1334 (2007).
+
+Article
+ 
+Google Scholar
+ 
+
+Pedersen, M., Filbee-Dexter, K., Frisk, N., Sárossy, Z. & Wernberg, T. Carbon sequestration potential increased by incomplete anaerobic decomposition of kelp detritus. Mar. Ecol. Prog. Ser. 660, 53–67 (2021).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+De Leo, F. C., Gauthier, M., Nephin, J., Mihaly, S. & Juniper, S. K. Bottom trawling and oxygen minimum zone influences on continental slope benthic community structure off Vancouver Island (NE Pacific). Deep Sea Res. II Top. Stud. Oceanogr. 137, 404–419 (2017).
+
+Article
+ 
+Google Scholar
+ 
+
+Kristensen, E. & Kostka, J. E. Macrofaunal burrows and irrigation in marine sediment: Microbiological andbiogeochemical interactions. In Interactions Between Macro- and Microorganisms in Marine Sediments (eds Kristensen, E. Haese, R. R. & Kostka, J. E.) pp. 125–158 (American Geophysical Union, 2005).
+
+Witte, U., Aberle, N., Sand, M. & Wenzhöfer, F. Rapid response of a deep-sea benthic community to POM enrichment: an in situ experimental study. Mar. Ecol. Prog. Ser. 251, 27–36 (2003).
+
+Article
+ 
+Google Scholar
+ 
+
+Harbour, R. P., Smith, C. R., Fernandes, T. F. & Sweetman, A. K. Trophic ecology surrounding kelp and wood falls in deep Norwegian fjords. Deep Sea Res. I Oceanogr. Res. Pap. 173, 103553 (2021).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Rakshit, S., Luo, J. Y. & Stock, C. A. Mechanistic evaluation of benthic carbon sequestration as a marine carbon dioxide removal strategy. https://www.authorea.com/doi/full/10.22541/essoar.176087318.87558880/v1?commit=e86cebfef8b8a46d1a84376c56cba35c40dbb41e (2025).
+
+Harbour, R. P. et al. Biodiversity, community structure and ecosystem function on kelp and wood falls in the Norwegian deep sea. Mar. Ecol. Prog. Ser. 657, 73–91 (2021).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Arndt, S. et al. Quantifying the degradation of organic matter in marine sediments: a review and synthesis. Earth Sci. Rev. 123, 53–86 (2013).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Lawson, G., Tyler, P. & Young, C. Attraction of deep-sea amphipods to macrophyte food falls. J. Exp. Mar. Biol. Ecol. 169, 33–39 (1993).
+
+Article
+ 
+Google Scholar
+ 
+
+Kaufmann, R. S. Structure and function of chemoreceptors in scavenging lysianassoid amphipods. J. Crustacean. Biol. 14, 54–71 (1994).
+
+Vetter, E. & Dayton, P. Macrofaunal communities within and adjacent to a detritus-rich submarine canyon system. Deep Sea Res. II Top. Stud. Oceanogr. 45, 25–54 (1998).
+
+Article
+ 
+Google Scholar
+ 
+
+Sweetman, A. K., Smith, C. R., Dale, T. & Jones, D. O. Rapid scavenging of jellyfish carcasses reveals the importance of gelatinous material to deep-sea food webs. Proc. R. Soc. B Biol. Sci. 281, 20142210 (2014).
+
+Article
+ 
+Google Scholar
+ 
+
+De Robertis, A., Eiane, K. & Rau, G. H. Eat and run: anoxic feeding and subsequent aerobic recovery by Orchomene obtusus in Saanich Inlet, British Columbia, Canada. Mar. Ecol. Prog. Ser. 219, 221–227 (2001).
+
+Article
+ 
+Google Scholar
+ 
+
+Vetter, E. W. Hotspots of benthic production. Nature 372, 47–47 (1994).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Gibson, R. & Atkinson, R. Oxygen minimum zone benthos: adaptation and community response to hypoxia. Oceanogr. Mar. Biol. Annu. Rev. 41, 1–45 (2003).
+
+Google Scholar
+ 
+
+Ohman, M. D., Frost, B. W. & Cohen, E. B. Reverse diel vertical migration: an escape from invertebrate predators. Science 220, 1404–1407 (1983).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Pinti, J., Kiørboe, T., Thygesen, U. H. & Visser, A. W. Trophic interactions drive the emergence of diel vertical migration patterns: a game-theoretic model of copepod communities. Proc. R. Soc. B https://doi.org/10.1098/rspb.2019.1645 (2019).
+
+Article
+ 
+Google Scholar
+ 
+
+Middelburg, J. J. Reviews and syntheses: to the bottom of carbon processing at the seafloor. Biogeosciences 15, 413–427 (2018).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Sweetman, A. K. et al. Key role of bacteria in the short-term cycling of carbon at the abyssal seafloor in a low particulate organic carbon flux region of the eastern Pacific Ocean. Limnol. Oceanogr. 64, 694–713 (2019).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Brunner, C., Hausfather, Z. & Knutti, R. Durability of carbon dioxide removal is critical for Paris climate goals. Commun. Earth Environ. 5, 645 (2024).
+
+Article
+ 
+Google Scholar
+ 
+
+Siegel, D. A., DeVries, T., Doney, S. & Bell, T. Assessing the sequestration time scales of some ocean-based carbon dioxide reduction strategies. Environ. Res. Lett. 16, 104003 (2021).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Brasseale, E. & MacCready, P. Seasonal wind stress direction influences source and properties of inflow to the Salish Sea and Columbia River estuary. Journal of Geophysical Research: Oceans 130, e2024JC022024 (2025).
+
+Pascal, L. et al. Ocean deoxygenation caused non-linear responses in the structure and functioning of benthic ecosystems. Glob. Change Biol. 30, e16994 (2024).
+
+Article
+ 
+Google Scholar
+ 
+
+Kennett, J. & Penrose, N. Fossil Holocene seaweed and attached calcareous polychaetes in an anoxic basin, Gulf of Mexico. Nature 276, 172–173 (1978).
+
+Article
+ 
+Google Scholar
+ 
+
+Sinclair, A. Trends in Groundfish Bottom Trawl Fishing Activity in BC (Fisheries and Oceans Canada, Science, 2007).
+
+Anderson, S. et al. Report on groundfish activities by DFO Pacific Region in 2023. https://old.psmfc.org/tsc-drafts/2024/DFO_2024_TSC_Report.pdf (2024).
+
+Williams, D. C. Summary of the West Coast Vancouver Island Synoptic Bottom Trawl Survey, May 18-June 14, 2018 (Fisheries and Oceans Canada, 2020).
+
+Seabrook, S., De Leo, F. C. & Thurber, A. R. Flipping for food: the use of a methane seep by tanner crabs (Chionoecetes tanneri). Front. Mar. Sci. 6, 43 (2019).
+
+Article
+ 
+Google Scholar
+ 
+
+Domke, L., Lacharité, M., Metaxas, A. & Matabos, M. Influence of an oxygen minimum zone and macroalgal enrichment on benthic megafaunal community composition in a NE Pacific submarine canyon. Mar. Ecol. 38, e12481 (2017).
+
+Article
+ 
+Google Scholar
+ 
+
+Chauvet, P., Metaxas, A., Hay, A. E. & Matabos, M. Annual and seasonal dynamics of deep-sea megafaunal epibenthic communities in Barkley Canyon (British Columbia, Canada): a response to climatology, surface productivity and benthic boundary layer variation. Prog. Oceanogr. 169, 89–105 (2018).
+
+Article
+ 
+Google Scholar
+ 
+
+Chauvet, P., Metaxas, A. & Matabos, M. Interannual variation in the population dynamics of juveniles of the deep-sea crab Chionoecetes tanneri. Front. Mar. Sci. 6, 50 (2019).
+
+Article
+ 
+Google Scholar
+ 
+
+Yang, T., Lai, N., Graham, J. & Somero, G. Respiratory, blood, and heart enzymatic adaptations of Sebastolobus alascanus (Scorpaenidae; Teleostei) to the oxygen minimum zone: a comparative study. Biol. Bull. 183, 490–499 (1992).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Leeuwis, R. H., Nash, G. W., Sandrelli, R. M., Zanuzzo, F. S. & Gamperl, A. K. The environmental tolerances and metabolic physiology of sablefish (Anoplopoma fimbria). Comp. Biochem. Physiol. A Mol. Integr. Physiol. 231, 140–148 (2019).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Childress, J. J. & Seibel, B. A. Life at stable low oxygen levels: adaptations of animals to oceanic oxygen minimum layers. J. Exp. Biol. 201, 1223–1232 (1998).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Levin, L. A., Gage, J. D., Martin, C. & Lamont, P. A. Macrobenthic community structure within and beneath the oxygen minimum zone, NW Arabian Sea. Deep Sea Res. II Top. Stud. Oceanogr. 47, 189–226 (2000).
+
+Article
+ 
+Google Scholar
+ 
+
+Gallo, N. & Levin, L. Fish ecology and evolution in the world’s oxygen minimum zones and implications of ocean deoxygenation. Adv. Mar. Biol. 74, 117–198 (2016).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Cornwall, W. An ambitious strategy aims to cool the planet by dumping farmed seaweed on the sea floor. Will it work? Science 385, 924–927 (2024).
+
+Wickham, S. B., Darimont, C. T., Reynolds, J. D. & Starzomski, B. M. Species-specific wet-dry mass calibrations for dominant Northeastern Pacific Ocean macroalgae and seagrass. Aquat. Bot. 152, 27–31 (2019).
+
+Article
+ 
+Google Scholar
+ 
+
+Duarte, C. M. Nutrient concentration of aquatic plants: patterns across species. Limnol. Oceanogr. 37, 882–889 (1992).
+
+Article
+ 
+CAS
+ 
+Google Scholar
+ 
+
+Langenkämper, D., Zurowietz, M., Schoening, T. & Nattkemper, T. W. BIIGLE 2.0 - Browsing and annotating large marine image collections. Front. Mar. Sci. 4, 83 (2017).
+
+R. Core Team. R: A Language and Environment for Statistical Computing (R Foundation for Statistical Computing, 2022).
+
+Wickham, H. Ggplot2: Elegant Graphics for Data Analysis (Springer-Verlag, 2016).
+
+Hill, M. O. Diversity and evenness: a unifying notation and its consequences. Ecology 54, 427–432 (1973).
+
+Article
+ 
+Google Scholar
+ 
+
+Oksanen, J. et al. Vegan: Community Ecology Package.(2022).
+
+Wood, S. N. Fast stable restricted maximum likelihood and marginal likelihood estimation of semiparametric generalized linear models. J. R. Stat. Soc. B Stat. Methodol. 73, 3–36 (2011).
+
+Article
+ 
+Google Scholar
+ 
+
+Hothorn, T., Bretz, F. & Westfall, P. Simultaneous inference in general parametric models. Biom. J. 50, 346–363 (2008).
+
+Article
+ 
+Google Scholar
+ 
+
+Van den Brink, P. J. & Braak, C. J. F. T. Principal response curves: analysis of time-dependent multivariate responses of biological community to stress. Environ. Toxicol. Chem. 18, 138–148 (1999).
+
+Article
+ 
+Google Scholar
+ 
+
+Anderson, M. J. A new method for non-parametric multivariate analysis of variance: non-parametric manova for ecology. Austral Ecol. 26, 32–46 (2001).
+
+Google Scholar
+ 
+
+Download references
+
+Acknowledgements
+
+Ocean Networks Canada is a non-profit initiative of the University of Victoria, funded primarily by the Canada Foundation for Innovation, Major Science Initiative Fund 30199. Additional funding for the work was provided by Running Tide Technologies Inc. We are grateful to Craig R. Smith, Steve Mihaly, and Richard Dewey for discussions that helped improve the manuscript. We thank Dilumie Abeysirigunawardena and Donald Lo for help with lander and camera design and data QA/QC. Jeff Samson provided GIS support. We acknowledge ship time support from the CCGS John P. Tully. We thank the Ocean Visions organization and network, and Kate Moran, who provided initial suggestions.
+
+Author information
+Authors and Affiliations
+
+Ocean Networks Canada, University of Victoria, Victoria, V8N 1V8, BC, Canada
+
+Kohen W. Bauer, Paulo V. F. Correa, Alex Lupin, Stefanie Mellon, Alexander L. Slonimer & Fabio C. De Leo
+
+Department of Earth and Planetary Sciences Yale University, 210 Whitney Ave New Haven, New Haven, CT, USA
+
+Mojtaba Fakhraee
+
+Department of Earth Sciences University of Connecticut Storrs, City, CT, USA
+
+Mojtaba Fakhraee
+
+Sofar Ocean Technologies 28 Pier Annex San Francisco, San Francisco, CA, USA
+
+Anna C. Savage
+
+Cascade Climate 77 Highland Road, Sommerville, MT, USA
+
+Alison K. Tune & Bradley Rochlin
+
+Department of Biology University of Victoria, Victoria, BC, V8W 2Y2, Canada
+
+Fabio C. De Leo
+
+Contributions
+
+Acquisition: K.W.B., B.R., A.C.S., and A.T. Conceptualization: K.W.B., F.D.L., B.R., A.T., and A.C.S. Methodology: K.W.B., F.D.L., P.C., A.L., and M.F. Investigation: K.W.B., F.D.L., P.C., A.L., S.M., A.L.S., and M.F. Visualization: K.W.B., F.D.L., P.C., A.L.S., M.F., S.M., and A.T. Writing—original draft: K.W.B., F.D.L., and P.C. Writing—review & editing: all authors.
+
+Corresponding authors
+
+Correspondence to Kohen W. Bauer or Fabio C. De Leo.
+
+Ethics declarations
+Competing interests
+
+The authors declare no competing interests. Mojtaba Fakhraee is an Editorial Board Member for Communications Earth & Environment, but was not involved in the editorial review of, nor the decision to publish this article.
+
+Peer review
+Peer review information
+
+Communications Earth and Environment thanks Evangelos Alevizos and the other, anonymous, reviewer(s) for their contribution to the peer review of this work. Primary Handling Editor: Alice Drinkwater. A peer review file is available.
+
+Additional information
+
+Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+
+Supplementary information
+Transparent Peer Review file (download PDF )
+Supplementary Information (download PDF )
+Description of Additional Supplementary File (download PDF )
+Supplementary Data_Figure 1 (download DOCX )
+Supplementary Data_Figure 2 (download XLSX )
+Supplementary Data_Figure 3 (download XLSX )
+Supplementary Video S2 (download MOV )
+Supplementary Video S1 (download MOV )
+Rights and permissions
+
+Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by-nc-nd/4.0/.
+
+Reprints and permissions
+
+About this article
+Cite this article
+
+Bauer, K.W., Correa, P.V.F., Lupin, A. et al. In-situ deep ocean monitoring reveals rapid kelp degradation limits marine biomass-based carbon sequestration potential and alters benthic ecosystems. Commun Earth Environ 7, 367 (2026). https://doi.org/10.1038/s43247-026-03342-0
+
+Download citation
+
+Received
+25 September 2025
+
+Accepted
+16 February 2026
+
+Published
+11 March 2026
+
+Version of record
+27 April 2026
+
+DOI
+https://doi.org/10.1038/s43247-026-03342-0
+
+Share this article
+
+Anyone you share the following link with will be able to read this content:
+
+Get shareable link
+
+Provided by the Springer Nature SharedIt content-sharing initiative

@@ -1,0 +1,39 @@
+# Poster source key
+
+- `CLM001` (modelled): Only ~27.3% of macroalgal NPP translates into additional air-sea CO2 uptake under default global cultivation with iron available — source `SRC001` @ Section 3.2 mCDR Efficiency and CO2 Flux
+- `CLM002` (modelled): Without iron supplementation, macroalgal production declines sharply — source `SRC001` @ Abstract / Fe sensitivity
+- `CLM003` (modelled): Phytoplankton and zooplankton biomass suppressed by almost 50% under large-scale cultivation — source `SRC001` @ Abstract
+- `CLM008` (modelled): Most injected carbon retained after 50 years only for injection depths greater than ~1000 m — source `SRC003` @ Results on depth dependence
+- `CLM009` (modelled): ~70% of carbon following a Martin-curve biological pump returns to the surface within 50 years — source `SRC003` @ Results
+- `CLM010` (modelled): Baseline Gulf of Maine 1000-acre kelp sinking project LCOC = $17048 / tCO2eq — source `SRC004` @ Results
+- `CLM011` (modelled): Optimised Gulf of Maine kelp sinking LCOC falls to $1257 / tCO2eq — source `SRC004` @ Results
+- `CLM012` (modelled): Optimistic global seaweed farming for 1 GtCO2/yr sinking averages about $480 / tCO2 — source `SRC005` @ Main results
+- `CLM006` (modelled): Biogeochemical feedbacks (nutrient reallocation and calcification) reduce Sargassum CDR efficacy by 20-100% — source `SRC002` @ Abstract
+- `CLM016` (confirmed): No accepted carbon-crediting framework exists for macroalgae CDR; few field-scale studies — source `SRC007` @ Abstract
+- `CLM029` (confirmed): Running Tide began shutting down operations in June 2024 because it could not secure financing — source `SRC016` @ Company LinkedIn post
+- `CLM044` (confirmed): OCP states none of the mCDR technologies is sufficiently mature or well understood to be deployed, except for blue carbon ecosystem restoration — source `SRC008` @ Report PDF, maturity paragraph
+- `CLM028` (confirmed): Gold Standard methodology 436 credits nearshore/onshore Sargassum collection that would otherwise landfilled; open-ocean collection outside territorial waters is ineligible — source `SRC015` @ Sections 2.1-2.2
+- `CLM036` (confirmed): Intended revenue mix: coastline protection fees; biomass sales; and carbon credits for avoided decomposition — not pure VCM sinking credits — source `SRC023` @ Overview
+- `CLM037` (confirmed): IFC closed a US$3 million convertible loan with Carbonwave to co-develop sargassum product scale-up in Mexico — source `SRC024;SRC025` @ IFC disclosure and press release
+- `CLM038` (confirmed): Carbonwave carbon project uses approved Gold Standard Sargassum collection methodology; accreditation reported in validation as of Carbonomics write-up — source `SRC026` @ Project highlights
+- `CLM040` (not_located): Peer-reviewed $/net tCO2e for coastal Sargassum-to-biochar CDR not located in this research pass — source `SRC011` @ Search outcome
+- `CLM025` (confirmed): ~30 t wet kelp required per 1 tCO2 stored in biochar under SCS current design factors — source `SRC011` @ Project accounting
+- `CLM024` (confirmed): Current SCS biochar design emissions are 2-3 times higher than biochar removals for 500 t wet kelp scenario — source `SRC011` @ Section 1.2.2 / project accounting
+- `CLM026` (confirmed): Puro.earth biochar standard allows purpose-grown aquatic biomass as feedstock — source `SRC011` @ Feasibility assessment
+- `CLM018` (confirmed): OCP cites cdr.fyi June 2026: 736000 mCDR credits sold; less than 4% delivered/verified — source `SRC008` @ Report PDF, cdr.fyi paragraph, June 2026
+- `CLM031` (disputed): Company and press reported about 21000 tCO2 (Maine Public) and nearly 22000 tCO2 (company via Latitude) from Iceland deployments for Shopify and Microsoft; a 25000 t figure was not in the documents opened — source `SRC018;SRC019;SRC020` @ Maine Public announcement; Latitude Media, company via Breighner
+- `CLM030` (confirmed): Running Tide raised a Series B of about $54 million led by Lowercarbon Capital in early 2022 — source `SRC018` @ Latitude Media narrative
+- `CLM034` (confirmed): Seafields states it no longer operates large-scale open-ocean farms and does not base its commercial model on sinking Sargassum — source `SRC021` @ Responsible Sargassum management
+- `CLM020` (confirmed): London Protocol Annex 4 currently authorises only ocean fertilization as legitimate scientific research; other ocean fertilization prohibited — source `SRC009` @ Annex 4
+- `CLM021` (confirmed): IMO identifies macroalgae cultivation and other biomass for sequestration as a priority marine geoengineering technique for evaluation — source `SRC010` @ Priority techniques list
+- `CLM022` (confirmed): Draft biomass-sinking assessment framework exists but is not an adopted Annex 4 listing — source `SRC029` @ Draft working definition
+- `CLM043` (confirmed): Nearshore collection inside territorial waters faces lower London Protocol marine-geoengineering exposure than open-ocean biomass sinking — source `SRC015;SRC009` @ Method scope vs LP
+- `CLM048` (confirmed): State of CDR 3rd edition: farmed-macroalgae production costs span under $100 to over $10000 per tCO2; likely CDR costs exceed $1000 per tCO2 — source `SRC031` @ Chapter 10 biomass sinking
+- `CLM049` (confirmed): State of CDR 3rd edition puts farmed-macroalgae CDR potential at 0.1-1 GtCO2 per year and the technology readiness level as low — source `SRC031` @ Chapter 10 biomass sinking
+- `CLM051` (confirmed): In a Cascadia Basin oxygen-minimum-zone lander experiment, over 90% of kelp biomass disappeared within about 100 days — source `SRC033` @ Abstract and results
+- `CLM050` (modelled): Iron limitation reduces seaweed afforestation potential about threefold after N and P limitation; CDR efficiency ranges from -43% to +78% — source `SRC032` @ Abstract
+- `CLM053` (confirmed): Current atmospheric CDR totals about 2.2 GtCO2 per year and is almost entirely conventional land-based (afforestation/reforestation); novel CDR is about 0.002 GtCO2 per year — source `SRC034` @ Executive summary point 3
+- `CLM054` (confirmed): Gap between country CDR pledges and highest-ambition Paris-compatible scenarios is 0.3 GtCO2/yr in 2030, 1.2 in 2035 and 5.2 in 2050 — source `SRC034` @ Executive summary point 4
+- `CLM055` (confirmed): In Targets & Pledges scenarios, conventional land-based methods supply 52-84% of total CDR in 2050 (median 75%); Highest Ambition scenarios show conventional median 61% and novel median 39% by 2050 — source `SRC037` @ Chapter 8 scenario results on conventional vs novel shares
+- `CLM027` (confirmed): Isometric biochar protocol requires durable storage >200 years and net-negative lifecycle emissions — source `SRC012` @ Protocol overview
+- `CLM058` (confirmed): CDR.fyi durable CDR market through Q1 2026: about 46.4 million tonnes sold/contracted vs 1.28 million delivered (~2.8% delivered); biogenic pathways including marine biomass are 2.8% delivered — source `SRC036` @ Durable CDR sold vs delivered table through Q1 2026

@@ -1,0 +1,152 @@
+[
+  {
+    "source_id": "SRC001",
+    "url": "https://bg.copernicus.org/articles/23/3735/2026/bg-23-3735-2026.pdf",
+    "final_url": "https://bg.copernicus.org/articles/23/3735/2026/bg-23-3735-2026.pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes": 5618865,
+    "saved": "SRC001.pdf",
+    "is_pdf": true
+  },
+  {
+    "source_id": "SRC002",
+    "url": "https://www.nature.com/articles/s41467-021-22837-2.pdf",
+    "final_url": "https://www.nature.com/articles/s41467-021-22837-2.pdf",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 3038,
+    "saved": "SRC002.html",
+    "is_pdf": false
+  },
+  {
+    "source_id": "SRC003",
+    "url": "https://iopscience.iop.org/article/10.1088/1748-9326/ac0be0/pdf",
+    "final_url": "https://iopscience.iop.org/article/10.1088/1748-9326/ac0be0/pdf",
+    "status": 200,
+    "content_type": "application/pdf;charset=UTF-8",
+    "bytes": 5333172,
+    "saved": "SRC003.pdf",
+    "is_pdf": true
+  },
+  {
+    "source_id": "SRC004",
+    "url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.966304/pdf",
+    "final_url": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2022.966304/pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes": 12171866,
+    "saved": "SRC004.pdf",
+    "is_pdf": true
+  },
+  {
+    "source_id": "SRC005",
+    "url": "https://www.nature.com/articles/s41477-022-01305-9.pdf",
+    "final_url": "https://www.nature.com/articles/s41477-022-01305-9.pdf",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 3038,
+    "saved": "SRC005.html",
+    "is_pdf": false
+  },
+  {
+    "source_id": "SRC007",
+    "url": "https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2026.1761760/pdf",
+    "final_url": "https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2026.1761760/pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes": 890472,
+    "saved": "SRC007.pdf",
+    "is_pdf": true
+  },
+  {
+    "source_id": "SRC009",
+    "url": "https://wwwcdn.imo.org/localresources/en/OurWork/Environment/Documents/LC-LP/2013/LP.4(8).pdf",
+    "final_url": "https://wwwcdn.imo.org/localresources/en/OurWork/Environment/Documents/LC-LP/2013/LP.4(8).pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes": 575863,
+    "saved": "SRC009.pdf",
+    "is_pdf": true
+  },
+  {
+    "source_id": "SRC011",
+    "url": "https://www.sintef.no/globalassets/sintef-ocean/rapporter/jip-seaweed-carbon-solutions-final-report_june2026.pdf",
+    "final_url": "https://www.sintef.no/globalassets/sintef-ocean/rapporter/jip-seaweed-carbon-solutions-final-report_june2026.pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes": 66404456,
+    "saved": "SRC011.pdf",
+    "is_pdf": true
+  },
+  {
+    "source_id": "SRC015",
+    "url": "https://globalgoals.goldstandard.org/standards/436_V1.0_WM_Methodology-for-collection-of-macroalgae-to-avoid-emissions-from-decomposition.pdf",
+    "final_url": "https://globalgoals.goldstandard.org/standards/436_V1.0_WM_Methodology-for-collection-of-macroalgae-to-avoid-emissions-from-decomposition.pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes": 862181,
+    "saved": "SRC015.pdf",
+    "is_pdf": true
+  },
+  {
+    "source_id": "SRC029",
+    "url": "https://blogs.law.columbia.edu/climatechange/files/2026/10/LC-48-5-2-Draft-revised-Biomass-Sinking-Assessment-Framework-Secretariat.pdf",
+    "final_url": "https://blogs.law.columbia.edu/climatechange/files/2026/10/LC-48-5-2-Draft-revised-Biomass-Sinking-Assessment-Framework-Secretariat.pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes": 523609,
+    "saved": "SRC029.pdf",
+    "is_pdf": true
+  },
+  {
+    "source_id": "SRC031",
+    "url": "https://www.stateofcdr.org/asset/SoCDR-Ed3_Chapter-10_Final.pdf",
+    "final_url": "https://www.stateofcdr.org/asset/SoCDR-Ed3_Chapter-10_Final.pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes": 647245,
+    "saved": "SRC031.pdf",
+    "is_pdf": true
+  },
+  {
+    "source_id": "SRC032",
+    "url": "https://www.nature.com/articles/s41467-026-73168-z.pdf",
+    "final_url": "https://www.nature.com/articles/s41467-026-73168-z.pdf",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 3038,
+    "saved": "SRC032.html",
+    "is_pdf": false
+  },
+  {
+    "source_id": "SRC033",
+    "url": "https://www.nature.com/articles/s43247-026-03342-0.pdf",
+    "final_url": "https://www.nature.com/articles/s43247-026-03342-0.pdf",
+    "status": 200,
+    "content_type": "text/html; charset=utf-8",
+    "bytes": 3038,
+    "saved": "SRC033.html",
+    "is_pdf": false
+  },
+  {
+    "source_id": "SRC034",
+    "url": "https://www.stateofcdr.org/asset/The-State-of-CDR-Executive-summary_June-2026.pdf",
+    "final_url": "https://www.stateofcdr.org/asset/The-State-of-CDR-Executive-summary_June-2026.pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes": 1935962,
+    "saved": "SRC034.pdf",
+    "is_pdf": true
+  },
+  {
+    "source_id": "SRC037",
+    "url": "https://www.stateofcdr.org/asset/SoCDR-Ed3_Chapter-8_Final.pdf",
+    "final_url": "https://www.stateofcdr.org/asset/SoCDR-Ed3_Chapter-8_Final.pdf",
+    "status": 200,
+    "content_type": "application/pdf",
+    "bytes": 1967352,
+    "saved": "SRC037.pdf",
+    "is_pdf": true
+  }
+]

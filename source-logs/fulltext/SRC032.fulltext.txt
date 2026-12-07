@@ -1,0 +1,646 @@
+Article
+Open access
+Published: 28 May 2026
+Efficacy of seaweed-based carbon dioxide removal reduced by iron limitation and nutrient competition with phytoplankton
+Manon Berger, Lester Kwiatkowski, Laurent Bopp & David T. Ho 
+
+Nature Communications 
+volume
+ 17, Article number: 6923 (2026) Cite this article
+
+Save article
+
+8299 Accesses
+
+4 Citations
+
+40 Altmetric
+
+Metrics
+details
+
+Abstract
+
+Carbon dioxide removal (CDR) through seaweed cultivation has been proposed as a promising marine CDR approach due to its high afforestation potential and favorable carbon-to-nutrient ratios. However, recent studies suggest that the afforestation potential is constrained by iron limitation, and efficiency depends on relative stoichiometry with phytoplankton. Global CDR models overlook iron limitation and fail to capture how nutrient feedbacks with phytoplankton will reduce ocean carbon uptake. Here, an ocean biogeochemical model is used to assess how nutrient demand, affinity, and limitation influence the afforestation potential and CDR efficiency of seaweed cultivation. Iron limitation reduces afforestation potential by threefold after accounting for N and P limitation. Variations in nutrient affinity and demand cause large differences in CDR efficiency, from −43% to +78%. We show that if seaweed is less nutrient-efficient than phytoplankton, cultivation results in negative net CDR. Failing to account for these nutrient dynamics risks overestimating seaweed-based CDR efficacy.
+
+Similar content being viewed by others
+Climate benefit and ecological cost trade-offs for ocean iron fertilization
+Article 29 July 2026
+Potential negative effects of ocean afforestation on offshore ecosystems
+Article 21 April 2022
+Carbon export from seaweed forests to deep ocean sinks
+Article 22 May 2024
+Explore related subjects
+Discover the latest articles and news in related subjects.
+Marine biology
+Marine chemistry
+Introduction
+
+In response to the urgent challenge posed by climate change, strategies aimed at limiting global warming to 1.5 or 2∘C by 2100 require substantial deployment of carbon dioxide removal (CDR), with projected targets ranging from 24 to 860 GtCO2 throughout the 21st century1. One proposed CDR technique is seaweed cultivation, which builds on well-established coastal seaweed aquaculture for food production and envisions its upscaling to the nearshore open ocean for CDR. In this approach, the harvested biomass would be exported to the deep ocean or buried on land, although such large-scale disposal pathways are not yet well established or quantitatively assessed2,3. The potentially high carbon uptake capacity of seaweed makes it an attractive option for CDR4,5. However, the CDR potential and possible side effects of seaweed cultivation are poorly characterized6,7.
+
+Notably, recent research has identified iron limitation as a possible bottleneck for sustainable seaweed cultivation8. However, iron dynamics have yet to be incorporated into seaweed-based CDR projections, which have focused on nitrate and phosphate macronutrient constraints. As a vital micronutrient, iron is required for essential metabolic functions of seaweed, including photosynthesis, growth, and nitrogen assimilation9. Moreover, because iron limits phytoplankton production in many ocean regions10, its reallocation to support seaweed cultivation could affect the biological carbon pump and potentially reduce the CDR potential of seaweed.
+
+Nutrient (nitrate (N), phosphate (P), and iron (Fe)) stoichiometry (i.e., demands) and uptake affinities influence seaweed-phytoplankton competition dynamics, determining the CDR benefit of seaweed11. Seaweed CDR is evaluated against a counterfactual in which there is no cultivation and primary production is entirely dominated by phytoplankton. Seaweeds provide additionality relative to phytoplankton if they assimilate more carbon per unit nutrient. Conversely, if they are less nutrient-efficient, they would fail to provide additionality and could theoretically result in negative CDR11. If the assessed scope of nutrient demands and affinities were limited, it could bias assessments of seaweed cultivation potential. Yet, studies that examined the CDR potential of seaweed cultivation have generally tested a limited range of stoichiometry (e.g., C:N ratios of 16.3 and 20 (and ±10%), and C:P ratios of 49 and 111, as reported by Berger et al.12 and Wu et al.13, respectively) and one nutrient affinity, and those that have tested variable nutrient affinity have focused on seaweed production potential and overlooked geochemical and biological feedback mechanisms that influence CDR14. As such, there are currently poor constraints on the CDR potential of seaweed cultivation, its environmental co-benefits and consequences, and the potential optimum regions for deployment11,15.
+
+This modeling study is the first to examine the effects of iron limitation8,11, nutrient demands, and affinities on ocean afforestation potential and CDR efficiency. Together, these two factors define the overall CDR potential of seaweed cultivation, i.e., the product of the ocean afforestation potential (the amount of seaweed that can be grown) and the CDR efficiency (the amount of atmospheric carbon removed per ton of seaweed biomass)15. We conduct an ensemble of simulations to explore the influence of nutrient limitation, affinity, and demand on seaweed CDR across global Exclusive Economic Zones (EEZs, which extend 200 nautical miles from the coast), including feedbacks on phytoplankton, and the resulting effects on ocean afforestation capacity and CDR efficiency.
+
+We used a modified version of the global ocean biogeochemical model NEMO-PISCES to simulate kelp cultivation (Laminariales), accounting for dissolved inorganic carbon (DIC) and nutrient uptake as functions of light, temperature, and nutrient availability. A 2∘ resolution configuration was adopted; this limits the representation of fine-scale coastal processes, a trade-off that facilitated the centennial-scale, large-ensemble simulations necessary to sample observed variability in seaweed stoichiometry and uptake kinetics. We simulated 25 years of cultivation in EEZs followed by 50 years of cessation under a high-mitigation scenario (Representative Concentration Pathway 2.6; RCP2.6) for the period 2025–2100. The choice of RCP2.6 reflects the consensus that CDR approaches should target eliminating residual emissions alongside substantial reductions in CO2 emissions1. With the exception of afforestation potential simulations, seaweed production is scaled by enhancing afforestation in nutrient-rich regions to achieve a global production target of 0.5 PgC yr−1. This ensures CDR efficiency and environmental impact comparisons are performed at a consistent afforestation level. To assess the impact of nutrient demands and affinities on CDR potential, we compiled published data on stoichiometric ratios extending the work of Sheppard et al.11 with C:Fe ratios (Fig. 1). We performed an ensemble of simulations that encapsulated the observed range in seaweed stoichiometry (or nutrient demand) and nutrient uptake kinetics (or nutrient affinity).
+
+Fig. 1: Comparative nutrient demand of seaweed and phytoplankton.
+Full size image
+
+The observed carbon to A N, B P, and C iron ratios in kelps, compiled from several sources11,32,33,34,35,36,37,38,39. One count represents one measurement. High carbon-to-nutrient ratios correspond to a low nutrient demand for carbon assimilation. Seaweed mean, maximal (max.), and minimal (min.) carbon-to-nutrient ratios are shown. Bounds are 25% greater (lower) than the maximum (minimum) biological parameter values found in the literature. Red lines represent phytoplankton carbon-to-nutrient ratios used in the PISCES model, specifically the Redfield ratios for N and P (C:N and C:P) and the minimum carbon-to-iron quota (C:Fe) (the carbon-to-iron quota in PISCES varies from 25,000 to 1,000,000). When seaweed has a higher carbon-to-nutrient ratio than phytoplankton (i.e., lower nutrient demand), it can hypothetically provide additional carbon uptake, assuming identical nutrient availability and neglecting uptake kinetics.
+
+Results
+Ocean afforestation potential is limited by iron
+
+N and P limitation constrain ocean afforestation potential, confining high production areas primarily to high latitudes and upwelling regions. N and P limitation on seaweed growth (simulation CNP) reduces ocean afforestation potential compared to the idealized afforestation potential without nutrient constraints (simulation C), with only 15% of the idealized afforestation potential achieved after 25 years of cultivation (Fig. 2A, B). Mid-latitude regions are most affected, with production reduced by 80–100%. Approximately 36% of the cultivation area experiences near-total production loss, with reductions exceeding 95% relative to the idealized potential. In contrast, high-latitude and upwelling regions maintained near-complete production.
+
+Fig. 2: Impact of nutrient limitation on afforestation potential.
+Full size image
+
+Maps of cumulative seaweed production (kgC m−2) after 25 years of cultivation under three nutrient limitation scenarios: A no nutrient limitation (simulation C; limited only by temperature and light), B nitrate and phosphate limitation (simulation CNP), and C nitrate, phosphate, and iron limitation (simulation CNPFe). Global absolute values are not shown as the model does not explicitly represent seaweed biomass. Results should be interpreted in terms of the relative afforestation potential between scenarios rather than absolute magnitudes.
+
+The inclusion of iron limitation further diminishes afforestation potential, with only 5% of the idealized capacity realized (Fig. 2A, C). Concurrent N, P, and Fe limitation (simulation CNPFe), therefore, reduces afforestation potential by a factor of three compared to the simulation where only macronutrient limitation is considered (simulation CNP). This limitation further suppresses production in high latitudes and upwelling regions, confining viable cultivation primarily to coastal zones. Pacific islands exhibit a production decline of 90% to the complete absence of production, while the Southern Ocean shows reductions of 90–99%, except in coastal areas. Overall, 63% of the cultivation area faces near-total production loss, with reductions exceeding 95% relative to the scenario without nutrient limitation. Only a limited number of coastal regions maintain viable production. Annual seaweed production remains nearly constant over the 25 years of cultivation in all simulations.
+
+Seaweed CDR is counterproductive in 20% of the ocean when iron is accounted for
+
+Seaweed-based CDR generally enhances ocean carbon uptake, but its effectiveness is strongly influenced by nutrient limitation, which can sometimes cause a reduction in the ocean carbon sink. In the following, CDR efficiency is computed as the cumulative additional carbon uptake relative to cumulative seaweed production. In the absence of nutrient constraints, seaweed cultivation causes an additional carbon flux of up to 1.76 GtCO2 yr−1 (0.48 GtC yr−1) for global seaweed production of 0.5 GtC yr−1, equivalent to 1.83 GtCO2 yr−1 (Fig. 3, simulation C). The discrepancy between seaweed production and CDR flux reflects the slow air-sea CO2 equilibration, leading to a gradual increase in CDR efficiency from 82% after 25 years of cultivation to 99% after 50 years post-cessation.
+
+Fig. 3: Impact of nutrient limitation on CDR flux and efficiency.
+Full size image
+
+Time series of A total air-sea carbon flux in the control simulation (RCP2.6 scenario) and in seaweed cultivation simulations under three nutrient limitation scenarios: no nutrient limitation (C; limited only by temperature and light), nitrate and phosphate (CNP), and nitrate, phosphate, and iron (CNPFe). B CDR flux in these scenarios; C cumulative CDR flux and CDR efficiency. D Maps of the CDR flux (gCO2 m−2 yr−1) for C, CNP, and CNPFe, averaged over 25 years of cultivation. Dashed lines represent the threshold of 0.15 kgC m−2 yr−1 for seaweed production. A negative CDR flux indicates a reduction of the oceanic carbon sink.
+
+Macronutrient limitation reduces the maximum CDR flux to 1.66 GtCO2 yr−1 (0.37 GtC yr−1), despite maintaining the same global seaweed production of 0.5 GtC yr−1 (Fig. 3, simulation CNP). This reduction is driven by the negative biological feedback associated with a decline in phytoplankton primary production due to nutrient diversion (Fig. 4). Consequently, the CDR efficiency decreases to 64% after 25 years of cultivation and only 81% after 50 years post-cessation.
+
+Fig. 4: Impact of seaweed nutrient limitation on carbon export flux at 100 m.
+Full size image
+
+Time series of A global carbon export flux at 100 m (FCexp, 100) in the control simulation (RCP2.6 scenario) and in seaweed cultivation simulations under two nutrient limitation scenarios: nitrate and phosphate (CNP), and nitrate, phosphate, and iron (CNPFe). Time series of B change in global FCexp, 100 (PgC yr−1) and C cumulative global FCexp, 100 (PgC) for the two nutrient limitation scenarios. D Spatial change in FCexp, 100 averaged over 25 years of cultivation relative to the control simulation (gC m−2 yr−1). Dashed lines represent the threshold of 0.15 kgC m−2 yr−1 for seaweed production.
+
+The inclusion of iron limitation further lowers the CDR flux to 0.73 GtCO2 yr−1 (0.2 GtC yr−1), with seaweed production remaining at 0.5 GtC yr−1 (Fig. 3, simulation CNPFe) due to enhanced biological feedback. Under these constraints, CDR efficiency drops to 24% after 25 years and recovers only to 60% after 50 years post-cessation.
+
+Regionally, in the absence of nutrient limitation, the CDR flux is relatively uniform (Fig. 3D), aligning with areas of maximum afforestation potential (Fig. 2A). When macronutrient limitation is considered, the highest CDR fluxes occur in regions of maximum afforestation potential and nutrient-rich areas, particularly in the Southern Ocean and upwelling zones, with fluxes reaching up to 52 gCO2 m−2 yr−1. The inclusion of iron limitation, however, causes a substantial shift, with approximately 20% of the ocean exhibiting negative CDR fluxes, including many regions that had previously exhibited high CDR fluxes under N and P limitation. In these areas, instead of enhancing carbon uptake, seaweed cultivation results in a net reduction in ocean carbon uptake. For example, the Pacific eastern boundary upwelling zone shows a negative CDR flux of up to −50 gCO2 m−2 yr−1. Under combined N, P, and Fe limitation, the highest CDR fluxes are found in the Northwest Pacific and Northeast Atlantic, where local fluxes reach up to 29 gCO2 m−2 yr−1.
+
+Iron amplifies the biological feedback limiting seaweed CDR efficiency
+
+Under macronutrient and iron limitation, nutrient reallocation to seaweed production weakens the biological carbon pump (BCP) and reduces carbon sequestration. Consequently, the net CDR effect of seaweed is reduced, reflecting the BCP-driven reduction relative to the counterfactual scenario without cultivation.
+
+Under macronutrient limitation, a decrease in carbon export flux of up to 0.31 PgC yr−1 (4% decline) is observed after 25 years of cultivation compared to the control (Fig. 4, CNP). The cumulative flux reaches −6.1 PgC after 25 years of cultivation and −9.2 PgC 50 years after cessation. This reflects a decline in BCP carbon sequestration, resulting in diminished CDR efficiency due to seaweed nutrient consumption (Fig. 3C).
+
+The introduction of iron limitation further exacerbates this reduction of the carbon export flux to 0.45 PgC yr−1 (5.8% decline) reached during the second year of cultivation (Fig. 4, CNPFe). After cultivation ends, the carbon export flux recovers quickly, rising by 0.28 PgC yr−1 within 2 years. Despite the rebound, cumulative carbon export flux under N, P, and Fe limitation decreases by 14.4 PgC after 25 years of cultivation and recovers to only 10.6 PgC 50 years after cessation, with most recovery occurring within the first 15 years.
+
+Regionally, reductions in carbon export flux under N and P limitation are most pronounced in the western equatorial Pacific, where fluxes decrease by 12.0 gC m−2 yr−1 (Fig.4D), aligning with the decline in NPPPHY (Fig. 5C, D). The inclusion of iron limitation leads to further reductions, with carbon export fluxes dropping by up to 60 gC m−2 yr−1, particularly in the Southern Ocean and along eastern boundary currents. In contrast, certain subtropical regions show an increase in carbon export flux of up to 10 gC m−2 yr−1.
+
+Fig. 5: Impact of seaweed nutrient limitation on phytoplankton production.
+Full size image
+
+Time series of A global phytoplankton net primary production (NPPPHY) in the control simulation (RCP2.6 scenario) and in seaweed cultivation simulations under two nutrient limitation scenarios: nitrate and phosphate (CNP), and nitrate, phosphate, and iron (CNPFe); B change in global NPPPHY in these two scenarios. Change in phytoplankton net primary production compared to control simulation (no seaweed cultivation) averaged over 25 years of cultivation in C absolute, D relative difference. Dashed lines represent the threshold of 0.15 kgC m−2 yr−1 for seaweed production.
+
+Seaweed iron consumption amplifies phytoplankton production decline
+
+In the control simulation (without seaweed cultivation) under the RCP2.6 scenario, phytoplankton primary production (NPPPHY) shows a climate change signal, with a global decline peaking in 2040, followed by a gradual recovery. In the idealized simulation C, where seaweed only consumes DIC (no nutrient limitation), phytoplankton production remains unaffected, showing no deviation from the control simulation. However, when N and P limitation is introduced, phytoplankton primary production decreases by up to 2 PgC yr−1, decreasing by 4.8% global NPPPHY compared to the control (Fig. 5, CNP). The introduction of iron limitation further exacerbates this reduction, decreasing phytoplankton primary production by up to 3.5 PgC yr−1 in the second year of cultivation, corresponding to an 8% decrease in global NPPPHY (Fig. 5, CNPFe). However, after cessation of cultivation, phytoplankton production recovers quickly, increasing to 1.9 PgC yr−1 2 years after cessation.
+
+Regionally, N and P limitation triggers NPPPHY declines in the western equatorial Pacific, with phytoplankton production declining by 106 gC m−2 yr−1—equivalent to a 57% reduction (Fig. 5C, D). The addition of iron limitation intensifies this decline to 268.3 gC m−2 yr−1, or an 81% reduction, particularly in the Southern Ocean and eastern boundary regions. However, some regions in the subtropics exhibit increased phytoplankton production of up to 90 gC m−2 yr−1, corresponding to a 97% increase under seaweed N, P, and Fe consumption.
+
+Favorable regions for seaweed CDR effectively non-existent
+
+Favorable regions for seaweed-based CDR were identified as regions with high afforestation potential, high CDR efficiency, and minimal environmental impacts on phytoplankton. Under N and P limitation, a vast area of 24 million km2 or 20% of global EEZs, was determined to have high afforestation potential (Fig. 6A, green). Some regions of high afforestation potential coincided with areas of high CDR flux, including the Pacific and Atlantic upwelling zones and the Southern Ocean (Fig. 6A, magenta). Phytoplankton impacts were mostly localized in the western equatorial Pacific, likely due to upstream cultivation effects around Pacific islands. The Southern Ocean and upwelling regions stood out as optimal areas with high production, high CDR fluxes, and minimal impacts on phytoplankton.
+
+Fig. 6: Favorable seaweed cultivation regions considering nutrient limitation and phytoplankton impacts.
+Full size image
+
+Regions where seaweed cultivation is simulated to result in high afforestation potential (green), high CDR flux (magenta), and low phytoplankton impact (gray, hatches), under two nutrient limitation scenarios: A nitrate and phosphate, and B nitrate, phosphate, and iron.
+
+When iron limitation is introduced, the area with high afforestation potential shrank drastically to 4 million km2, representing 3% of global EEZs. No regions exhibited both high CDR flux and high production, except a small region in the Senegalese upwelling center (Fig. 6B). High phytoplankton impact areas expanded, excluding most of the upwelling systems and the Southern Ocean. This reduction occurs because including iron uptake by seaweed locally depletes iron, a limiting nutrient in the Southern Ocean, leading to lower phytoplankton productivity downstream of regions with intense seaweed cultivation. Under N, P, and Fe limitation, regions with high CDR flux and minimal phytoplankton impact were concentrated in the western North Pacific and parts of the North Atlantic.
+
+Influence of nutrient demand and affinity on CDR potential
+
+The CDR potential of seaweed afforestation depends not only on the area and biomass that can be cultivated (afforestation potential) but also on how efficiently this biomass contributes to atmospheric carbon removal (CDR efficiency). Variations in nutrient demand and uptake affinity influence both afforestation potential, by limiting seaweed production (Fig. 7A), and the resulting CDR, through BCP-driven reductions in the oceanic carbon sink (Fig. 7B, C).
+
+Fig. 7: Impact of nutrient demand and affinity variability on CDR potential.
+Full size image
+
+Bounds of N (blue), P (yellow), and Fe (pink) demands (left panels) and affinities (right panels) are shown. These influence A afforestation potential, B carbon dioxide removal (CDR) flux and CDR efficiency, and C cumulative carbon export at 100 m. Dotted lines represent the mean demand and affinity values for N, P, and Fe.
+
+Nutrient demand plays a key role in determining whether seaweed cultivation enhances ocean carbon uptake and provides additionality. Ultimately, the relative nutrient demands of seaweed and phytoplankton determine whether seaweed can assimilate more carbon than phytoplankton for a given nutrient pool. Among the nutrients simulated, P demand introduces the greatest uncertainty into both afforestation potential (Fig. 7A) and CDR flux and efficiency (Fig. 7B), followed by iron and then N. The lower P demand bound (C:P of 461) of seaweed can increase afforestation potential by up to 53%, a trend consistent over 25 years of cultivation. However, high P demand (C:P of 15) results in a net reduction in ocean carbon uptake, with a cumulative loss of 15 PgC over 25 years of cultivation (i.e., negative CDR). This negative CDR flux persists, even after 50 years of cessation, due to a long-lasting BCP feedback that reduces carbon export by 58 PgC after 25 years and does not recover. Iron demand introduces the second-largest source of uncertainty. The high Fe demand bound (C:Fe ratio of 172) reduces afforestation potential by 28%, while also leading to negative CDR, with a 9.4 PgC reduction in ocean carbon uptake over 25 years, associated with a 43.6 PgC decrease in carbon export (Fig. 7C). Conversely, low Fe demand (C:Fe ratio of 23,214) enhances both the CDR flux and efficiency, with an additional 9.8 PgC of ocean carbon uptake after 50 years of cessation, corresponding to 78% CDR efficiency, and reduced impact on carbon export (−6.7 PgC after 25 years). In comparison, variability in N demand has a much smaller effect on ocean afforestation potential, with projection anomalies of less than 2%. The impact of N demand on CDR flux is more pronounced. High N demand (C:N ratio of 4) results in a globally negative CDR flux, with losses of up to 3 PgC from reduced ocean carbon uptake, and a 12% reduction in global phytoplankton production. In contrast, low N demand (C:N ratio of 144) enhances CDR, with CDR efficiency reaching 70% after 50 years of cessation.
+
+Nutrient affinity reflects the ability to uptake available nutrients. Hence, a high nutrient affinity allows seaweed to access nutrients more effectively, thereby reducing nutrient limitation. Variability in nutrient affinity contributes to uncertainty in afforestation potential. Variations in iron affinity have the strongest effect, with high Fe affinity (KFe of 0.29 nmolFe/L) increasing afforestation potential by 85%, while low Fe affinity (KFe of 5.15 nmolFe/L) decreases it by 43% (Fig. 7, right panels). Variations in N affinity are the second most influential, with a high affinity (KN of 1.1) increasing afforestation by 13%, and a low affinity reducing it by 40%. Variability in P affinity has a relatively minor impact (<8%). While nutrient affinity variations do not substantially alter total global seaweed production, they do affect its regional distribution, leading to slight changes in CDR efficiency.
+
+Discussion
+Iron diminishes seaweed CDR and exacerbates environmental impacts
+
+Iron availability emerges as a key factor influencing seaweed CDR potential, affecting both ocean afforestation potential and CDR efficiency, confirming the need to include it in CDR discussions, as suggested by Paine et al.8. Iron is a key micronutrient required for photosynthesis and cellular metabolism in both phytoplankton and seaweed8. When seaweed iron requirements and uptake kinetics are accounted for in our simulations, both projected ocean afforestation potential and CDR efficiency decline (Figs. 2, 3).
+
+Under macronutrient limitation, simulated CDR efficiency is 82% after 25 years of cultivation, aligning with previous global modeling studies on multi-centennial timescales13 but exceeding decadal estimates, which likely underestimate efficiency due to incomplete air-sea equilibration12. This also falls within the 7–50% reduction in CDR efficiency due to nutrient reallocation estimated from natural analogs16. Under iron-limited conditions, CDR efficiency is further diminished, with 20% of the ocean becoming counterproductive and exhibiting reduced ocean carbon uptake instead of enhancement (Fig. 3). Notably, regions that previously exhibited the highest CDR flux under only N and P limitation—such as the Southern Ocean and upwelling zones—experience reduced or even negative CDR flux when iron limitation is included (up to −50 gCO2 m−2 yr−1) (Fig. 3). This global reduction in CDR flux, along with the emergence of regions with negative CDR, is largely driven by stronger BCP feedback under iron limitation (Fig. 4). Since iron is already a limiting nutrient in many ocean regions, the additional iron demand from seaweed cultivation further depletes iron availability for phytoplankton, thereby constraining productivity. Iron limitation also alters the temporal dynamics of seaweed cultivation. Under iron limitation, CDR flux and phytoplankton primary production anomalies peak within just 2 years of cultivation, followed by a rebound effect after cultivation ceases (Figs. 4, 5). This rebound is attributed to the short seawater residence time of iron, with a similar response simulated in ocean fertilization experiments17. In surface waters, the residence time of dissolved iron typically ranges from only a few days to a few months18. Consequently, once the seaweed iron uptake ceases, background sources such as atmospheric dust deposition, riverine discharge, and sediment resuspension quickly restore ambient concentrations, leading to a rebound in the system’s iron availability.
+
+Iron limitation not only reduces CDR potential but also intensifies the impact of seaweed cultivation on phytoplankton (Fig. 5). Phytoplankton responses are highly variable, with production declines in some regions and increases in others due to a shift in nutrient co-limitation. These changes are likely to cascade through marine ecosystems, disrupting trophic structures and affecting zooplankton, fish, and other organisms reliant on phytoplankton, the foundation of the marine food web19. Resulting shifts in community composition and productivity could lead to broader ecological and socioeconomic impacts, including changes in biodiversity and fishery yields. Furthermore, processes not represented in this modeling framework could further affect ecosystem dynamics and CDR potential. In particular, oxygen feedbacks20 and the potential introduction of nearshore microbial and benthic communities to offshore environments may induce fundamental shifts in oceanic ecosystems6.
+
+Our simulations highlight the complexity of identifying optimal regions for ocean afforestation. While seaweed cultivation is often assumed to have high CDR potential due to the vast habitable areas within EEZs21, accounting for biogeochemical feedbacks, nutrient limitation, and phytoplankton impacts, is required to identify favorable deployment regions. Simulated high afforestation potential under macronutrient limitation (Fig. 6) aligns with production hotspots identified by Arzeno-Soltero et al.14. However, exceptions were noted in the North Pacific and Atlantic, where our model simulations showed lower production, likely due to surface nutrient biases in the NEMO-PISCES model (see Fig. S1 in Supplementary Materials). The Southern Ocean and upwelling zones emerged as favorable regions when only N and P limitation were considered, offering high production and CDR flux with minimal environmental impacts. These areas overlap with regions identified by He et al.22 as optimal for ocean alkalinity enhancement (OAE), suggesting synergies between ocean-based CDR strategies in regions where air-sea CO2 transfer timescale exceeds surface residence time23. Iron limitation, however, drastically diminishes favorable regions and excludes key regions such as the Southern Ocean and upwelling systems. This underscores the challenge of optimizing production while maintaining high CDR efficiency and minimizing environmental impacts, with iron emerging as a key limitation in this paradigm. Although combining ocean iron fertilization with seaweed cultivation could help alleviate this limitation, it would entail another large-scale intervention, raising additional economic, logistical, and environmental concerns8. Indeed, after two decades of study, iron fertilization has been shown to cause widespread and potentially adverse ecological impacts17,24.
+
+Sensitivity to nutrient demand and affinity
+
+Nutrient affinity plays a critical role in modulating the afforestation potential by determining seaweed-phytoplankton nutrient competition dynamics. Previous studies found that nutrient affinity variability had a limited influence on afforestation potential compared to other biophysical constraints but did not explicitly account for competition with phytoplankton14. Incorporating this competition, we demonstrate that nutrient affinity, particularly iron affinity, substantially affects afforestation potential.
+
+Our projections also highlight the role of nutrient demand in determining the efficacy of seaweed cultivation-based CDR (Fig. 7). For seaweed to uptake more carbon than phytoplankton using the same available nutrient pool, it must be more nutrient-efficient. Any carbon uptake advantage depends on how much lower seaweed nutrient demand is compared to phytoplankton11, as well as on the proportion of nutrients that remain unused by the BCP. Together, these factors determine overall CDR efficiency. Lower nutrient demands result in fewer nutrients being diverted from the BCP, and a smaller BCP feedback (Fig. 7B, C). Variability in P demand has the most substantial effect on CDR efficiency, causing uncertainties ranging from −70% to 61% in global efficiency, followed by iron and N. In comparison, Wu et al.13 found that a 20% increase or decrease in N demand leads to a 10% change in global CDR efficiency during continuous cultivation on a centennial scale. In contrast, our analysis using published stoichiometric ratios revealed a much larger range, with an increase of 800% and a reduction of 77% in N demand, resulting in a decrease of 45% and an increase of 10% in CDR efficiency, respectively.
+
+This reveals a fundamental trade-off: maximizing CDR efficiency requires low nutrient demand and high nutrient affinity, yet low seaweed nutrient demand is typically found in nutrient-poor environments11, which inherently limits seaweed production potential. Optimizing seaweed cultivation for climate mitigation requires a careful balance between maximizing CDR efficiency and generating substantial seaweed biomass. Future efforts should carefully consider these trade-offs when developing effective and sustainable seaweed-based strategies.
+
+Our findings underscore the need for Fe demand and affinity to be included in projections of seaweed-based CDR. Failing to account for such nutrient dynamics is likely to result in erroneous estimates of the potential of seaweed-based CDR as a mitigation strategy.
+
+Methods
+Model
+
+Simulations were performed using version 3.6 of the Nucleus for European Modelling of the Ocean (NEMO), which integrates the Louvain-La-Neuve Sea Ice Model (LIM) version 325 and the Pelagic Interaction Scheme for Carbon and Ecosystem Studies (PISCES) biogeochemical model version 226. The PISCES model incorporates various forms of carbon, including dissolved inorganic carbon, dissolved organic carbon, particulate inorganic carbon (calcite), and particulate organic carbon, as well as living compartments such as nanophytoplankton, diatoms, microzooplankton, and mesozooplankton. It also includes total alkalinity and essential marine nutrients such as nitrate, ammonium, phosphate, silicate, and iron. The PISCES model represents three sources of dissolved iron: dust deposition, riverine input, hydrothermal vents, and sediment resuspension. Scavenging is computed following Parekh et al.27, with scavenging rates dependent on particle concentrations. The model includes a representation of colloidal losses of dissolved Fe via the aggregation of dissolved organic material, as described by Aumont et al.26. It assumes a constant ligand concentration and employs a quota approach for Fe stoichiometry in organic matter, with the regeneration efficiency of particulate Fe dependent on stoichiometry. PISCES includes two sizes of particulate Fe pools28. Air-sea CO2 fluxes follow the protocols of the Ocean Model Intercomparison Project29, with gas exchange determined by the air-sea partial pressure gradient and an instantaneous gas transfer velocity parameterized based on 10 m atmospheric wind speed30,31.
+
+NEMO-PISCES simulations were performed using a 2∘ global ocean configuration (ORCA2). This resolution limits the representation of fine-scale coastal dynamics and local nutrient inputs; however, it enabled centennial-scale simulations that extensively explore the parameter space of seaweed nutrient demand and affinity.
+
+Simulations
+Seaweed production
+
+Seaweed production in NEMO-PISCES is simulated as the uptake of DIC and nutrients in EEZs. EEZ definitions are based on the Maritime Boundaries Geodatabase, version 11 (Flanders Marine Institute, 2019, available at https://www.marineregions.org). Production is continuous and is considered immediately harvested and permanently sequestered with no associated carbon emissions. Consequently, any remineralization losses are unaccounted for, and the resulting estimates represents of CDR potential are likely high-biased. Seaweed production is temperature, light, and nutrient-limited, but explicit seaweed biomass is not represented (see Supplementary Materials for detailed production functions). Two types of nutrient limitation and consumption were tested, alongside simulations that assume no nutrient demand:
+
+DIC only (C): Seaweed carbon, no nutrient limitation and consumption.
+
+Macronutrient only (CNP): Seaweed carbon, nitrate, and phosphate consumption and limitation.
+
+Macronutrient and Fe (CNPFe): Seaweed carbon, nitrate, phosphate, and Fe consumption and limitation.
+
+Moreover, we conducted two sets of seaweed cultivation simulations, each addressing a specific objective:
+
+Afforestation potential simulations: In these simulations, we use a free production approach, with homogeneous farm density (Fig. 8A). A unique scaling factor, representing a maximum production rate of 0.09 mmolC m−3 d−1, is applied consistently across all simulations. This scaling enables the reference scenario, which assumes no nutrient limitation (simulation C), to achieve a global seaweed production of 0.5 PgC.yr−1. This approach allows us to test the relative effects of macronutrient (N, P) and Fe limitation on afforestation potential.
+
+CDR efficiency and phytoplankton impact simulations: In these simulations, we use a globally constrained production approach. Each scenario has a specific scaling of the maximal per-area production of seaweed to constrain global production to 0.5 PgC.yr−1 (see Table 1). This global constraint can be viewed as boosting farm density in nutrient-rich regions capable of sustaining higher productivity (Fig. 8B). This method is used independently from the afforestation potential simulations to compare CDR efficiency under conditions of similar global seaweed production.
+
+Fig. 8: Schematic of the two simulation sets.
+Full size image
+
+A Unconstrained production, where a uniform farm density across global EEZs is used to estimate the afforestation potential. B Globally constrained production, where farm density is increased in nutrient-rich regions to achieve global production of 0.5 PgC yr−1. These simulations are used to assess CDR efficiency and impacts on phytoplankton productivity at a fixed global production level.
+
+Table 1 Model-derived maximal per-area seaweed production in C, CNP and CNPFe simulations, scaled to constrain global seaweed production to 0.5 PgC yr−1
+Full size table
+
+In other words, the afforestation potential simulations explore the relative production potential of seaweed cultivation under varying nutrient limitations, whereas the CDR efficiency simulations examine the biogeochemical consequences of maintaining a fixed global seaweed production.
+
+Nutrient demands and affinities
+
+The nutrient demands are inversely proportional to the carbon-to-nutrient ratios (C:N, C:P, and C:Fe) of seaweed biomass. To explore the variability in seaweed nutrient demand, we compiled published seaweed C:N:P stoichiometric ratios (Fig. 2)11,32,33,34,35,36 and C:Fe37,38,39, selecting temperate brown seaweed species including Laminaria digitata, Macrocystis pyrifera, Laminaria japonica, Laminaria hyperborea, and Laminaria saccharina. To account for potential variability not captured in the dataset, we set the maximum and minimum values 25% higher and lower, respectively, than the published extremes (Table 2), similar to the approach of Arzeno et al.14.
+
+Table 2 Description of the kelp biological parameters used in this study, including mean, minimum (min.), and maximum (max.) values
+Full size table
+
+The bounds we employed for half-saturation constants are based on published uptake rates for nitrate40,41,42, phosphate43,44, and Fe8,45 (Table 2). As with stoichiometric ratios, maximum (resp. minimum) values were chosen to be 25% larger (resp. smaller). Values of \({{{\rm{k}}}}_{{{{\rm{NO}}}}_{3}}\) are consistent with those used in previous studies14.
+
+These simulations, which incorporate mean, minimal, and maximal values of stoichiometric ratios (demand) and half-saturation constants (affinity) reported in the literature, provide insights into how variations in these biological parameters influence the production potential, the CDR efficiency and the impact on phytoplankton. While it may be unrealistic for global seaweed cultivation to consistently adopt the extreme C:N:P:Fe ratios and half-saturation constants, exploring such scenarios permits the assessment of the sensitivity of afforestation potential and CDR efficiency to these parameters at both global and regional scales.
+
+Evaluation of simulated nutrient fields
+
+PISCES exhibits no systematic bias in upper ocean nitrate, phosphate, and Fe concentrations, performing well in reproducing large-scale nutrient distributions26. Among the FeMIP models, PISCES demonstrates one of the highest correlation values for dissolved Fe concentrations (PISCES1 in Tagliabue et al.28), indicating reasonable agreement with observational datasets. However, discrepancies remain in certain regions. The largest biases for nitrate and phosphate are found in the North Pacific, with root mean square errors (RMSE) of up to 8.5 mmol m−3 for nitrate and 0.8 mmol m−3 for phosphate (Fig. S1 in Supplementary Materials). For dissolved iron, the most significant deviations occur in the Arctic and North Atlantic, with RMSE of up to 5 μmol m−3 (Fig. S1 in Supplementary Materials).
+
+Scenarios
+
+Seaweed cultivation was performed for 25 years (2025–2050), followed by a subsequent 50-year period without any cultivation (2050–2100). We ran offline biogeochemical model simulations with ocean physics derived from the ESM IPSL-CM5A-LR. The atmospheric CO2 concentration is prescribed with the Representative Concentration Pathway (RCP) 2.6 scenario, a low-emission scenario. Under this scenario, atmospheric CO2 concentration peaks at 443 ppm in 2052 and decreases to 421 ppm by 2100.
+
+Reporting summary
+
+Further information on research design is available in the Nature Portfolio Reporting Summary linked to this article.
+
+Data availability
+
+The model output presented in this study has been deposited in the Zenodo database under the accession code https://doi.org/10.5281/zenodo.17857770.
+
+Code availability
+
+All calculations, equations, and applied software are detailed and referenced in the methods and supplementary material. Modified NEMO-PISCES routines used in this study are available at https://doi.org/10.5281/zenodo.17856281.
+
+References
+
+Smith, S. M. et al. The State of Carbon Dioxide Removal 2nd edn. https://doi.org/10.17605/OSF.IO/F85QJ (Smith School of Enterprise and the Environment, Univ. Oxford, 2024).
+
+Ricart, A. M. et al. Sinking seaweed in the deep ocean for carbon neutrality is ahead of science and beyond the ethics. Environ. Res. Lett. 17, 081003 (2022).
+
+Article
+ 
+Google Scholar
+ 
+
+Levin, L. A. et al. Deep-sea impacts of climate interventions. Science 379, 978–981 (2023).
+
+Article
+ 
+ADS
+ 
+PubMed
+ 
+Google Scholar
+ 
+
+Mann, K. H. Seaweeds: their productivity and strategy for growth. Science 182, 975–981 (1973).
+
+Article
+ 
+ADS
+ 
+PubMed
+ 
+Google Scholar
+ 
+
+Cai, J. Seaweeds and Microalgae: An Overview for Unlocking Their Potential in Global Aquaculture Development. FAO Fisheries and Aquaculture Circular No. 1229 (FAO, 2021).
+
+Boyd, P. W. et al. Potential negative effects of ocean afforestation on offshore ecosystems. Nat. Ecol. Evol. 6, 675–683 (2022).
+
+Article
+ 
+PubMed
+ 
+Google Scholar
+ 
+
+Gallagher, J. B., Shelamoff, V. & Layton, C. Seaweed ecosystems may not mitigate CO2 emissions. ICES J. Mar. Sci. 79, 585–592 (2022).
+
+Paine, E. R. et al. Iron limitation of kelp growth may prevent ocean afforestation. Commun. Biol. 6, 1–9 (2023).
+
+Article
+ 
+Google Scholar
+ 
+
+Chen, B., Zou, D. & Yang, Y. Increased iron availability resulting from increased CO2 enhances carbon and nitrogen metabolism in the economical marine red macroalga Pyropia haitanensis (Rhodophyta). Chemosphere 173, 444–451 (2017).
+
+Article
+ 
+ADS
+ 
+PubMed
+ 
+Google Scholar
+ 
+
+Browning, T. J. & Moore, C. M. Global analysis of ocean phytoplankton nutrient limitation reveals high prevalence of co-limitation. Nat. Commun. 14, 5014 (2023).
+
+Article
+ 
+ADS
+ 
+PubMed
+ 
+PubMed Central
+ 
+Google Scholar
+ 
+
+Sheppard, E. J., Hurd, C. L., Britton, D. D., Reed, D. C. & Bach, L. T. Seaweed biogeochemistry: global assessment of C:N and C:P ratios and implications for ocean afforestation. J. Phycol. 59, 879–892 (2023).
+
+Article
+ 
+PubMed
+ 
+Google Scholar
+ 
+
+Berger, M., Kwiatkowski, L., Ho, D. T. & Bopp, L. Ocean dynamics and biological feedbacks limit the potential of macroalgae carbon dioxide removal. Environ. Res. Lett. 18, 024039 (2023).
+
+Article
+ 
+Google Scholar
+ 
+
+Wu, J., Keller, D. P. & Oschlies, A. Carbon dioxide removal via macroalgae open-ocean mariculture and sinking: an earth system modeling study. Earth Syst. Dyn. 14, 185–221 (2023).
+
+Article
+ 
+ADS
+ 
+Google Scholar
+ 
+
+Arzeno, I. S. et al. Large global variations in the carbon dioxide removal potential of seaweed farming due to biophysical constraints. Commun. Earth Environ. https://doi.org/10.1038/s43247-023-00833-2 (2023).
+
+Ocean Visions. Answering Critical Questions about Sinking Macroalgae for Carbon Dioxide Removal: A Research Framework to Investigate Sequestration Efficacy and Environmental Impacts, 1–34 oceanvisions.org/wp-content/uploads/2022/10/Ocean-Visions-Sinking-Seaweed-Report_FINAL.pdf (2022).
+
+Bach, L. T. et al. Testing the climate intervention potential of ocean afforestation using the Great Atlantic Sargassum Belt. Nat. Commun. 12, 2556 (2021).
+
+Article
+ 
+ADS
+ 
+PubMed
+ 
+PubMed Central
+ 
+Google Scholar
+ 
+
+Aumont, O. & Bopp, L. Globalizing results from ocean in situ iron fertilization studies. Glob. Biogeochem. Cycles. https://doi.org/10.1029/2005GB002591 (2006).
+
+Croot, P. L., Streu, P. & Baker, A. R. Short residence time for iron in surface seawater impacted by atmospheric dry deposition from Saharan dust events. Geophys. Res. Lett. https://doi.org/10.1029/2004GL020153 (2004).
+
+Tagliabue, A. et al. Ocean iron fertilization may amplify climate change pressures on marine animal biomass for limited climate benefit. Glob. Change Biol. 29, 5250–5260 (2023).
+
+Article
+ 
+ADS
+ 
+Google Scholar
+ 
+
+Oschlies, A. et al. Potential impacts of marine carbon dioxide removal on ocean oxygen. Environ. Res. Lett. 20, 073002 (2025).
+
+Article
+ 
+Google Scholar
+ 
+
+Froehlich, H. E., Afflerbach, J. C., Frazier, M. & Halpern, B. S. Blue growth potential to mitigate climate change through seaweed offsetting. Curr. Biol. 29, 3087–3093 (2019).
+
+Article
+ 
+PubMed
+ 
+Google Scholar
+ 
+
+He, J. & Tyka, M. D. Limits and CO2 equilibration of near-coast alkalinity enhancement. Biogeosciences 20, 27–43 (2023).
+
+Article
+ 
+ADS
+ 
+Google Scholar
+ 
+
+Kwiatkowski, L., Berger, M., Bopp, L., Doléac, S. & Ho, D. T. Contrasting carbon dioxide removal potential and nutrient feedbacks of simulated ocean alkalinity enhancement and macroalgae afforestation. Environ. Res. Lett. 18, 124036 (2023).
+
+Article
+ 
+Google Scholar
+ 
+
+Tollefson, J. Iron-dumping ocean experiment sparks controversy. Nature 545, 393–394 (2017).
+
+Article
+ 
+ADS
+ 
+PubMed
+ 
+Google Scholar
+ 
+
+Fichefet, T. & Maqueda, M. A. M. Sensitivity of a global sea ice model to the treatment of ice thermodynamics and dynamics. J. Geophys. Res. Oceans 102, 12609–12646 (1997).
+
+Article
+ 
+ADS
+ 
+Google Scholar
+ 
+
+Aumont, O., Ethé, C., Tagliabue, A., Bopp, L. & Gehlen, M. PISCES-v2: an ocean biogeochemical model for carbon and ecosystem studies. Geosci. Model Dev. 8, 2465–2513 (2015).
+
+Article
+ 
+ADS
+ 
+Google Scholar
+ 
+
+Parekh, P., Follows, M. J. & Boyle, E. Modeling the global ocean iron cycle. Glob. Biogeochem. Cycles 18, GB1002 (2004).
+
+Tagliabue, A. et al. How well do global ocean biogeochemistry models simulate dissolved iron distributions? Glob. Biogeochem. Cycles 30, 149–174 (2016).
+
+Article
+ 
+ADS
+ 
+Google Scholar
+ 
+
+Orr, J. C. et al. Biogeochemical protocols and diagnostics for the CMIP6 ocean model intercomparison project (OMIP). Geosci. Model Dev. 10, 2169–2199 (2017).
+
+Article
+ 
+ADS
+ 
+Google Scholar
+ 
+
+Wanninkhof, R. Relationship between wind speed and gas exchange over the ocean. J. Geophys. Res. Oceans 97, 7373–7382 (1992).
+
+Article
+ 
+ADS
+ 
+Google Scholar
+ 
+
+Ho, D. T. et al. Measurements of air-sea gas exchange at high wind speeds in the southern ocean: implications for global parameterizations. Geophys. Res. Lett. https://doi.org/10.1029/2006GL026817 (2006).
+
+Tussenbroek, B. I. V. Seasonal growth and composition of fronds of Macrocystis pyrifera in the Falkland Islands. Mar. Biol. 100, 419–430 (1989).
+
+Article
+ 
+Google Scholar
+ 
+
+Zimmerman, R. & Kremer, J. In situ growth and chemical composition of the giant kelp, Macrocystis pyrifera response to temporal changes in ambient nutrient availability. Mar. Ecol. Prog. Ser. 27, 277–285 (1986).
+
+Article
+ 
+ADS
+ 
+Google Scholar
+ 
+
+Johnson, K. S., Gordon, R. M. & Coale, K. H. What controls dissolved iron concentrations in the world ocean? Mar. Chem. 57, 137–161 (1997).
+
+Article
+ 
+Google Scholar
+ 
+
+Gevaert, F., Janquin, M.-A. & Davoult, D. Biometrics in Laminaria digitata: a useful tool to assess biomass, carbon and nitrogen contents. J. Sea Res. 60, 215–219 (2008).
+
+Article
+ 
+Google Scholar
+ 
+
+Stewart, H. et al. Differences in growth, morphology and tissue carbon and nitrogen of Macrocystis Pyrifera within and at the outer edge of a giant kelp forest in California, USA. Mar. Ecol. Prog. Ser. 375, 101–112 (2009).
+
+Article
+ 
+ADS
+ 
+Google Scholar
+ 
+
+Sharma, S. et al. Seasonal and depth variations in the chemical composition of cultivated Saccharina Latissima. Algal Res. 32, 107–112 (2018).
+
+North, W. J. Trace metals in giant kelp, Macrocystis. Am. J. Bot. 67, 1097–1101 (1980).
+
+Article
+ 
+Google Scholar
+ 
+
+Schiener, P., Black, K. D., Stanley, M. S. & Green, D. H. The seasonal variation in the chemical composition of the kelp species Laminaria digitata, Laminaria hyperborea, Saccharina latissima and Alaria esculenta. J. Appl. Phycol. 27, 363–373 (2015).
+
+Article
+ 
+Google Scholar
+ 
+
+Chapman, A. R. O., Markham, J. W. & Lüning, K. Effects of nitrate concentration on the growth and physiology of Laminaria saccharina (Phaeophyta) in culture. J. Phycol. 14, 195–198 (1978).
+
+Article
+ 
+Google Scholar
+ 
+
+Haines, K. C. & Wheeler, P. A. Ammoniun and nitrate uptake by the marine macrophytes Hypnea Musvuformis (rhodophyta) and Macrocystis pyrifera (phaeophyta). J. Phycol. 14, 319–324 (1978).
+
+Article
+ 
+Google Scholar
+ 
+
+Zhang, J., Wu, W., Ren, J. & Lin, F. A model for the growth of mariculture kelp Saccharina japonica in Sanggou Bay, China. Aquac. Environ. Interact. 8, 273–283 (2016).
+
+Article
+ 
+Google Scholar
+ 
+
+Pedersen, M., Borum, J. & Leck Fotel, F. Phosphorus dynamics and limitation of fast- and slow-growing temperate seaweeds in Oslofjord, Norway. Mar. Ecol. Prog. Ser. 399, 103–115 (2010).
+
+Article
+ 
+ADS
+ 
+Google Scholar
+ 
+
+Ozaki, A., Mizuta, H. & Yamamoto, H. Physiological differences between the nutrient uptakes of Kjellmaniella crassifolia and Laminaria japonica (Phaeophyceae). Fish. Sci. 67, 415–419 (2001).
+
+Article
+ 
+Google Scholar
+ 
+
+Manley, S. L. Iron uptake and translocation by Macrocystis pyrifera. Plant Physiol. 68, 914–918 (1981).
+
+Article
+ 
+PubMed
+ 
+PubMed Central
+ 
+Google Scholar
+ 
+
+Pedersen, M., Filbee-dexter, K., Frisk, N., Sarossy, Z. & Wernberg, T. Carbon sequestration potential increased by incomplete anaerobic decomposition of kelp detritus. Mar. Ecol. Prog. Ser. 660, 53–67 (2021).
+
+Article
+ 
+ADS
+ 
+Google Scholar
+ 
+
+Download references
+
+Acknowledgements
+
+The authors thank Olivier Torres for his help with the model and the IPSL modeling group for the software infrastructure, which facilitated model simulations and analysis. The authors would like to thank Judith Hauck, Paul Halloran, and Laure Resplandy for their feedback on an earlier version of the manuscript and insightful discussions.
+
+Funding
+
+The authors received funding from the ENS-Chanel research chair. Simulations were carried out with computational resources from TGCC through a GENCI/DARI grant (gen0040). Model output was analyzed on the IPSL Prodiguer-Ciclad cluster, a facility supported by CNRS, Sorbonne Université, and Labex L-IPSL, the latter being funded by ANR (Grant ANR-10-LABX-0018) and European FP7 IS-ENES2 project (Grant 312979).
+
+Author information
+Authors and Affiliations
+
+Department of Geosciences, LMD/ENS/IPSL, Paris, France
+
+Manon Berger & Laurent Bopp
+
+Climate and Environmental Physics, University of Bern, Bern, Switzerland
+
+Manon Berger
+
+Oeschger Centre for Climate Change Research, University of Bern, Bern, Switzerland
+
+Manon Berger
+
+LOCEAN/IPSL, Paris, France
+
+Lester Kwiatkowski
+
+Department of Oceanography, University of Hawaiʻi at Mānoa, Honolulu, HI, USA
+
+David T. Ho
+
+Contributions
+
+All authors contributed to conceiving this study. M.B. performed the literature review, the simulations, the model output analysis, and produced the figures. All authors contributed ideas and participated in discussions of the results. L.B., L.K., and D.T.H. provided supervision. M.B. wrote the initial draft, and all authors contributed to the writing and editing.
+
+Corresponding author
+
+Correspondence to Manon Berger.
+
+Ethics declarations
+Competing interests
+
+The authors declare no competing interests.
+
+Peer review
+Peer review information
+
+Nature Communications thanks Sophie Chlela, who co-reviewed with Theotime Frison, Catriona Hurd and the other anonymous reviewer(s) for their contribution to the peer review of this work. A peer review file is available.
+
+Additional information
+
+Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in published maps and institutional affiliations.
+
+Supplementary information
+Supplementary Information (download PDF )
+Reporting Summary (download PDF )
+Transparent Peer Review file (download PDF )
+Rights and permissions
+
+Open Access This article is licensed under a Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License, which permits any non-commercial use, sharing, distribution and reproduction in any medium or format, as long as you give appropriate credit to the original author(s) and the source, provide a link to the Creative Commons licence, and indicate if you modified the licensed material. You do not have permission under this licence to share adapted material derived from this article or parts of it. The images or other third party material in this article are included in the article’s Creative Commons licence, unless indicated otherwise in a credit line to the material. If material is not included in the article’s Creative Commons licence and your intended use is not permitted by statutory regulation or exceeds the permitted use, you will need to obtain permission directly from the copyright holder. To view a copy of this licence, visit http://creativecommons.org/licenses/by-nc-nd/4.0/.
+
+Reprints and permissions
+
+About this article
+Cite this article
+
+Berger, M., Kwiatkowski, L., Bopp, L. et al. Efficacy of seaweed-based carbon dioxide removal reduced by iron limitation and nutrient competition with phytoplankton. Nat Commun 17, 6923 (2026). https://doi.org/10.1038/s41467-026-73168-z
+
+Download citation
+
+Received
+26 May 2025
+
+Accepted
+30 April 2026
+
+Published
+28 May 2026
+
+Version of record
+22 July 2026
+
+DOI
+https://doi.org/10.1038/s41467-026-73168-z
+
+Share this article
+
+Anyone you share the following link with will be able to read this content:
+
+Get shareable link
+
+Provided by the Springer Nature SharedIt content-sharing initiative

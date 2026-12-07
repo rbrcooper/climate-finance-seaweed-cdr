@@ -1,0 +1,26 @@
+calc_id,calc_name,input_name,input_value,input_unit,input_source_claim,output_name,output_value,output_unit,formula_note,status,notes
+CALC001,wet_to_gross_co2_illustrative,wet_tonnes,1,t wet,CLM042,dry_tonnes,0.10,t dry,dry = wet * 0.10 using SCS wet:dry 10%,confirmed,Illustrative using SCS design factor not universal biology
+CALC002,wet_to_gross_co2_illustrative,dry_tonnes,0.10,t dry,CLM042,carbon_tonnes_if_c_fraction_0.30,0.030,t C,C = dry * 0.30 illustrative mid carbon fraction,modelled,Carbon fraction varies by species; SCS biochar path uses different factors
+CALC003,wet_to_gross_co2_illustrative,carbon_tonnes,0.030,t C,CLM042,gross_tco2_if_all_C_to_CO2,0.110,tCO2,CO2 = C * (44/12),modelled,Gross theoretical only; not net atmospheric
+CALC004,npp_to_net_atmospheric,cdr_eff_npp,0.273,fraction,CLM001,net_atmospheric_from_gross_co2_example,0.030,tCO2,net = gross_tco2 * 0.273 using example gross 0.110,modelled,Applies Anugerahanti efficiency to illustrative gross; not a verified credit
+CALC005,wet_per_net_tco2_open_ocean_illustrative,target_net_tco2,1,tCO2,CLM001,wet_tonnes_required_illustrative,33.3,t wet,"1 / (0.110 * 0.273) ≈ 33.3 using illustrative factors",modelled,Same order of magnitude as brief 15-25 and SCS biochar ~30; sensitive to dry fraction and C content
+CALC006,coleman_baseline_additionality,gross_sunk_tco2eq,628,tCO2eq / yr,CLM010,net_credits,244,tCO2eq / yr,AR = 244/628 ≈ 0.389,modelled,Direct from Coleman results
+CALC007,coleman_baseline_lcoc,net_credits,244,tCO2eq / yr,CLM010,lcoc,17048,USD / tCO2eq,Reported LCOC for baseline project,modelled,Do not rescale from gross tonnes
+CALC008,coleman_optimised_lcoc,additionality_rate,0.91,fraction,CLM011,lcoc,1257,USD / tCO2eq,Reported after 18-parameter optimisation,modelled,Still modelled TEA not realised market price
+CALC009,scs_biochar_wet_per_tco2,wet_per_tco2_biochar,30,t wet / tCO2 in biochar,CLM025,wet_per_tco2_biochar,30,t wet / tCO2,Project accounting identity,confirmed,Carbon in biochar ≠ lifecycle net removal
+CALC010,scs_lifecycle_net,emissions_to_removals_low,2,ratio,CLM024,net_negative,false,boolean,emissions 2-3x removals => not net-negative,confirmed,Current design
+CALC011,scs_lifecycle_net,emissions_to_removals_high,3,ratio,CLM024,net_negative,false,boolean,emissions 2-3x removals => not net-negative,confirmed,Current design
+CALC012,brief_cost_crosscheck_open_ocean,brief_low,710,USD / tCO2,CLM041,within_peer_reviewed_band,partial,boolean,710-1300 overlaps Coleman optimised 1257 but not validated as primary,disputed,Reject presenting brief range as confirmed
+CALC013,brief_cost_crosscheck_sargassum,brief_low,120,USD / tCO2e,CLM040,peer_reviewed_support,false,boolean,No opened peer-reviewed Sargassum-biochar LCOR found,not_located,Poster must label as unsupported / not located
+CALC014,market_delivery_gap,sold_credits_context,736000,credits sold,CLM018,delivered_share_max,0.04,fraction,<4% delivered/verified per OCP citing cdr.fyi,confirmed,Broad mCDR not seaweed-only
+CALC015,open_ocean_scale,net_tco2,1,tCO2 net illustrative,CALC005,wet_tonnes,33.3,t wet kelp,33.3 * net tonnes; dry = wet * 0.10 = 3.33 t,modelled,Design-case kelp not a named species credit; not verified removal
+CALC016,open_ocean_scale,net_tco2,1000,tCO2 net illustrative,CALC005,wet_tonnes,33300,t wet kelp,33.3 * 1000; dry about 3330 t,modelled,Same factor as CALC015
+CALC017,open_ocean_scale,net_tco2,1000000,tCO2 net illustrative,CALC005,wet_tonnes,33300000,t wet kelp,33.3 * 1e6; dry about 3.33 million t,modelled,Same factor as CALC015
+CALC018,biochar_scale,co2_in_biochar,1,tCO2 in biochar,CALC009,wet_tonnes,30,t wet sugar kelp,30 * 1; dry about 3 t at 10% dry matter,confirmed,Carbon in char not lifecycle net removal
+CALC019,biochar_scale,co2_in_biochar,1000,tCO2 in biochar,CALC009,wet_tonnes,30000,t wet sugar kelp,30 * 1000; dry about 3000 t,confirmed,Not net-negative at current SCS design
+CALC020,biochar_scale,co2_in_biochar,1000000,tCO2 in biochar,CALC009,wet_tonnes,30000000,t wet sugar kelp,30 * 1e6; dry about 3 million t,confirmed,Not net-negative at current SCS design
+CALC021,coastal_sargassum_durable_scale,net_tco2,1,tCO2 net,CLM040,wet_tonnes,not_located,t wet,no opened wet-to-net factor; do not borrow kelp,not_located,Gold Standard 436 is avoidance and displacement
+CALC022,cost_scenario_bear,coleman_baseline,17048,USD / tCO2eq,CALC007,scenario,bear,USD / tCO2eq,Published project-scale baseline,modelled,Not a market price
+CALC023,cost_scenario_base,state_of_cdr_likely,1000,USD / tCO2,CLM048,scenario,base,USD / tCO2,State of CDR says likely costs exceed 1000,confirmed,Floor of the institutional judgement not a point estimate
+CALC024,cost_scenario_bull,deangelo_optimistic,480,USD / tCO2,CLM046,scenario,bull,USD / tCO2,Optimistic 1 Gt sinking average,modelled,Requires atmospheric fraction near 1
+CALC025,payback_and_irr,sourced_price,not_located,USD / t,CLM040,payback,not_located,years,no opened pair of project cost and credit or product price,not_located,Do not compute a return from an assumed price

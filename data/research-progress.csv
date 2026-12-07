@@ -1,0 +1,13 @@
+phase_id,phase_name,status,started,completed,gate_passed,notes
+P1,Scope source map and data model,complete,2026-12-05,2026-12-05,yes,Agent prompt; data dictionary; CSV schemas created
+P2,Scientific and accounting evidence,complete,2026-12-05,2026-12-05,yes,Anugerahanti; Bach; Siegel; Coleman; DeAngelo extracted
+P3,MRV registry and governance evidence,complete,2026-12-05,2026-12-05,yes,Isometric; Puro; Gold Standard 436; LP.4(8); draft biomass framework
+P4,Commercial and financial case research,complete,2026-12-05,2026-12-05,yes,Running Tide; Seafields; Carbonwave; SINTEF SCS; MacroCarbon secondary only
+P5,Comparative underwriting and calculations,complete,2026-12-05,2026-12-05,yes,Metrics and calculations populated; classifications set
+P6,Dashboard and course outputs,complete,2026-12-05,2026-12-05,yes,Dashboard rankings poster-update report one-pager README built
+P7,Final audit,complete,2026-12-05,2026-12-05,yes,validate_calculations.py passed; dashboard regenerated from CSVs
+P8,Primary-source verification pass,complete,2026-12-05,2026-12-05,yes,Re-opened Coleman DeAngelo State of CDR ch10 Berger Bopp Bauer; 52 claims 33 sources
+P9,Drawdown governance and tabbed dashboard deepen,complete,2026-12-07,2026-12-07,yes,SoCDR exec+Ch8; WRI BBNJ; CDR.fyi via Ecostrat; tabbed dashboard rebuilt
+P10,Phase 3 MRV registry governance re-read,complete,2026-12-07,2026-12-07,yes,"EMB, Isometric, Puro BSC and MCFS, IMO page, OCP report PDF. National EEZ statutes not opened."
+P11,Phase 4 commercial cases re-read,complete,2026-12-07,2026-12-07,yes,"LinkedIn, Latitude, Canary, Maine Public, Seafields, SCF, IFC, Carbonomics, MacroCarbon. Axios 403, not re-read. Insurance and payback not located."
+P12,Phase 5 underwriting from re-read claims,complete,2026-12-07,2026-12-07,yes,"Classes unchanged. Bear/base/bull remain published sinking costs. Sub-200 USD/t is a former-executive statement, not the bull case."

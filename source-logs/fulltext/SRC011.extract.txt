@@ -1,0 +1,3021 @@
+
+--- p1 ---
+Report
+Seaweed Carbon Solutions
+Carbon Dioxide Removal (CDR) through industrialised ocean seaweed 
+(kelp) farming 
+Author(s):
+Hosen, J. T., Aldridge, D., Andrews, A. J., Bjordal, M. V., 
+Borgersen, G., Broch, O. J., Lona, E., Michalak, L., Neves, L., 
+Weber, K. & Skjermo, J.
+Report No:
+2025:01270 - Unrestricted
+Client(s):
+DNV, Equinor, Aker BP, Ocean Rainforest, Wintershall DEA 
+
+
+--- p2 ---
+1 of 52
+SINTEF Ocean AS
+Postal address:
+Postboks 4762 Torgarden
+7465 Trondheim, Norway
+Switchboard: +47 40005100
+info@sintef.no
+Enterprise /VAT No: 
+NO 937357370 MVA
+Report
+Seaweed Carbon Solutions
+Carbon Dioxide Removal (CDR) through industrialised ocean seaweed (kelp) farming 
+KEYWORDS
+Seaweed
+Kelp
+Cultivation
+Offshore
+CDR
+Mitigation
+Climate
+Biodiversity
+LCA
+Biochar
+Carbonfarming
+Biomass
+mCDR
+Bioeconomy
+VERSION
+2
+DATE
+2026-03-20
+AUTHOR(S)
+Hosen, J. T., Aldridge, D., Andrews, A. J., Bjordal, M. V., Borgersen, G., Broch, O. J., 
+Lona, E., Michalak, L., Neves, L., Weber, K. & Skjermo, J.
+CLIENT(S)
+DNV, Equinor, Aker BP, Ocean Rainforest, Wintershall 
+DEA 
+CLIENT’S REFERENCE
+Ellen Skarsgård, Hanne Greiff, Axel 
+Kelley, Ólavur Gregersen, Sebastian 
+Schuetz  
+PROJECT NO.
+302006421
+NO. OF PAGES
+52
+SUMMARY
+Since its inception in April 2022, the Seaweed Carbon Solutions joint industry 
+project has gained valuable knowledge and experience in open ocean seaweed 
+cultivation, identifying critical areas for optimisation and improvement towards a 
+negative-emission i ndustrial offshore seaweed value chain. Both active CDR 
+(biochar from cultivated seaweed) and passive CDR (organic carbon losses from 
+seaweed farming) have been investigated, whereof biochar for use as a soil 
+amendment represents the most mature carbon pathway. However, the project 
+emissions are currently estimated to be higher than the carbon removal potential 
+of the biochar. Further research and technology development is needed to mature 
+the seaweed CDR value chain, including monitoring, registration and verification 
+(MRV) for passive removals. Continued efforts can enable long- term carbon 
+storage through seaweed biomass, and verification of such, hence the possibility 
+for certified CO 2 removals through both seaweed cultivation and biomass 
+conversion in the future.
+PREPARED BY
+Johanne T. Hosen & Jorunn Skjermo 
+SIGNATURE
+CHECKED BY
+Ragnhild L. Daae
+SIGNATURE
+APPROVED BY
+Silje Forbord
+SIGNATURE
+REPORT NO.
+2025:01270
+ISBN
+978-82-14-07321-8
+CLASSIFICATION
+Unrestricted
+CLASSIFICATION THIS PAGE
+Unrestricted
+
+
+--- p3 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+2 of 52
+Table of content
+1 The Seaweed Carbon Solutions project .....................................................................................5
+1.1 Project scope............................................................................................................................ 5
+1.2 Main findings............................................................................................................................ 6
+1.2.1 Feasibility assessments of multiple carbon certification pathways for seaweed 
+farming....................................................................................................................... 7
+1.2.2 Biomass and biochar yields ....................................................................................... 7
+1.2.3 CO 2 emission hotspots in the value chain ................................................................. 8
+1.2.4 Passive CDR at large-scale and long-term ................................................................. 9
+1.2.5 Environmental interactions ..................................................................................... 10
+1.3 Maturity of Seaweed CDR pathways ..................................................................................... 11
+1.4 Recommendations for further developing Seaweed Carbon Solutions ................................ 12
+2 Highlighted CDR results from the Seaweed Carbon Solutions project .......................................13
+2.1 Quantification of the passive CDR potential from kelp cultivation ....................................... 13
+2.1.1 Long term and large-scale calculus.......................................................................... 14
+2.1.2 Blue carbon credits status ....................................................................................... 15
+2.2 The Puro.earth Standard Biochar Methodology.................................................................... 15
+2.2.1 Net removal potential of the SCS JIP biochar.......................................................... 15
+2.2.2 Seaweed biochar for soil applications ..................................................................... 16
+3 Research and technological development ...............................................................................17
+3.1 Approach................................................................................................................................ 17
+3.1.1 Sinking trial called off .............................................................................................. 18
+3.2 Site selection, licensing process and sea farm design ........................................................... 18
+3.2.1 Mooring analyses report ......................................................................................... 18
+3.2.2 Storflua Capacity - adjusted based on operational experience............................... 19
+3.3 Cultivation Trials .................................................................................................................... 19
+3.3.1 Seeding and Deployment......................................................................................... 19
+3.3.2 Recommendations for Improvement ...................................................................... 20
+3.3.3 Harvesting and Season Extension............................................................................ 20
+3.3.4 Monitoring............................................................................................................... 20
+3.3.5 Biomass yields.......................................................................................................... 20
+3.4 Biomass pre-processing and storage trials ............................................................................ 20
+3.4.1 Pre-processing for biochar production.................................................................... 21
+3.4.2 Recovery of side streams......................................................................................... 22
+3.4.3 Bench scale microbial preservation of seaweed ..................................................... 22
+3.5 Biochar made from seaweed biomass................................................................................... 22
+3.5.1 Seaweed biochar - composition .............................................................................. 23
+3.5.2 Seaweed biochar tested for soil application ........................................................... 23
+
+--- p4 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+3 of 52
+3.6 Environmental Impact and Biodiversity Monitoring.............................................................. 24
+3.6.1 Baseline Study.......................................................................................................... 25
+3.6.2 Monitoring............................................................................................................... 25
+3.6.3 Environmental interactions ..................................................................................... 26
+3.6.4 Kelp farm as temporary habitat .............................................................................. 27
+3.6.5 Ecosystem services – SINMOD................................................................................. 28
+3.7 Passive CDR during cultivation............................................................................................... 29
+3.7.1 Seaweed Farming as a Blue Carbon Project ............................................................ 30
+3.7.2 SouthPole on seaweed CDR..................................................................................... 31
+3.8 Monitoring, Reporting and Verification................................................................................. 32
+3.9 Life Cycle Assessment ............................................................................................................ 33
+3.9.1 Value chain emissions.............................................................................................. 33
+3.9.2 LCA Conclusion ........................................................................................................ 35
+3.9.3 Recommended value-chain improvements towards carbon negativity ................. 36
+4 Discussion and final outlook to seaweed CDR..........................................................................38
+4.1 Further developing seaweed CDR.......................................................................................... 38
+4.1.1 The state of CDR ...................................................................................................... 39
+4.1.2 Seaweed biomass for biochar.................................................................................. 40
+4.1.3 Emissions related to the exposed ocean cultivation and related logistics.............. 41
+4.2 Estimates for major items in a scaling scenario..................................................................... 41
+4.2.1 Cost of production of biomass................................................................................. 43
+4.2.2 Multiple challenges and barriers must be addressed ............................................. 45
+4.3 Towards 2050......................................................................................................................... 46
+4.3.1 Repurposing and integration of O&G assets for seaweed aquaculture.................. 47
+4.3.2 Co-existence and integration of ocean energy with seaweed cultures .................. 47
+4.4 Beyond Carbon Credits .......................................................................................................... 50
+4.5 Rationale and future pathways for industrial seaweed cultivation and CDR ........................ 51
+
+--- p5 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+4 of 52
+Abbreviations, acronyms, and explanations
+AIS Automatic identification system, for tracking of vessels and sea infrastructure
+BiCRS Biomass Carbon Removal and Storage. BiCRS is an umbrella term for hybrid CDR solutions which
+combine photosynthesis with technology specifically to achieve carbon removal
+CAPEX Capital expenditure
+1 carbon credit = 1 metric tonne (t) of CO2 equivalent (CO2e).
+CCS Carbon Capture and Storage
+CDR Carbon Dioxide Removal
+CORC200+ CO2 removal certificate for 200+ years (Puro.earth)
+CRCF Carbon Removals and Carbon Farming Regulation (EU action)
+DOC Dissolved organic carbon
+EU ETS EU Emission Trading System
+GHG Greenhouse gases
+ICROA International Carbon Reduction and Offset Alliance
+IPCC Intergovernmental Panel on Climate Change
+JIP Joint Industry Project
+Kelp, seaweed, macroalgae are used interchangeably throughout the report
+LCA Life cycle assessment
+Long term refers to the mid- to far-future period, often focusing on 2050 and beyond
+mCDR Marine Carbon Dioxide Removal (also referred to passive CDR in this context)
+Mitigation In the context of climate change, mitigation relates to a human intervention to reduce the sources or enhance the
+sinks of GHGs. Examples include using fossil fuels more efficiently for industrial processes or electricity 
+generation, switching to solar energy or wind power, improving the insulation of buildings, and expanding forests 
+and other “sinks” to remove greater amounts of CO2 from the atmosphere.
+MRV Monitoring, Reporting, Verification
+NBS Nature-Based Solutions
+Permanence In the voluntary carbon markets permanence refers to the long-term durability of carbon offset
+projects, ensuring that the sequestered carbon remains stored and does not re-enter the atmosphere.
+POC Particulate organic carbon
+RDOC Refractory dissolved organic carbon (carbon pool from seaweed farming) highly resistant to microbial
+SCS Seaweed Carbon Solutions
+Short term refers to the immediate to near-future period, typically covering the next 0–10 years.
+SSRs Sinks, Storage and Reservoir’s
+VCM Voluntary Carbon Market
+VERs Verified Emission Removals 
+
+--- p6 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+5 of 52
+1 The Seaweed Carbon Solutions project 
+Novel, cost-efficient Carbon Dioxide Removal (CDR) methods are urgently needed. Aligned with Oxford 
+Principal 21, the aim of the Seaweed Carbon Solutions Joint Industry Project (SCS JIP) has been to develop 
+scalable technological solutions for industrialised open ocean kelp farming and conversion of kelp biomass 
+to biochar, and to achieve negative emissions and outline possibilities to qualify “seaweed CDR” as a CO2
+offset mechanism and potential business case. In this value chain (Fig.1), the total amount of biosphere CO2
+removed and permanently stored must be significantly higher than the total amount of CO 2-equivalents 
+emitted to the atmosphere during the production process to qualify as carbon removal. By investigating CDR 
+technologies for ocean- and seaweed-based CO2-removal, including both passive marine CDR and BiCRS, and 
+conducting carbon accounting throughout the value chain, the SCS JIP has gained a deeper understanding 
+of the status quo, possibilities, and challenges of seaweed CDR. 
+The R&D&I project has been closely aligned with the European Green Deal and the European Blue Growth 
+Strategy2 and was organised as a joint industry project between SINTEF Ocean, DNV, Equinor, AkerBP, 
+Wintershall and Ocean Rainforest, with SINTEF AS, SINTEF Energi AS, NIVA and South Pole as R&D providers, 
+Seaweed Solutions and Hortimare as service suppliers, and UN Global Compact and REV Ocean as advisors.
+Figure 1 The Seaweed Carbon Solutions Joint Industry Project (SCS JIP; 2022-2026) encompasses multidisciplinary 
+scientific work areas along the entire value chain, from land-based kelp seedlings production via biomass growth in 
+the ocean sea farm to CO 2 credits. A life cycle assessment has been performed for the biomass to biochar CDR 
+pathway.
+1.1 Project scope 
+A range of experiments were carried out during 2023-2025 to build new knowledge and a better 
+understanding of the CDR potential of this concept, starting with the installation of the “Storflua” seaweed 
+farm with a theoretical production capacity of 500 tonnes sugar kelp (wet weight) in Frohavet in Trøndelag 
+in 2023, followed by two cultivation seasons. 
+Two pathways for CDR were followed: Active CDR, which involves harvesting and pyrolysis of seaweed 
+biomass to produce biochar (BiCRS), and passive, marine CDR (mCDR) which involves sinking and 
+sedimentation of particulate (POC) and dissolved (DOC) seaweed organic carbon in marine sediments and 
+the deep-sea during farming (Fig. 2).
+The quantification of the different carbon pools derived from the seaweed farm and thus the passive, marine 
+CDR potential was investigated in laboratory experiments and in situ . An environmental baseline was 
+1 Revised Oxford principles for net zero aligned carbon offsetting
+2 The EU’s strategy for sustainable marine and maritime growth: Blue Growth | EUR-Lex
+
+
+--- p7 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+6 of 52
+established, the farm’s environmental impact was monitored during and after the cultivation trials , 
+concluding that the Storflua kelp farm poses no environmental risk, but also no clear ecological benefit.
+Long-term storage of the kelp biomass is a prerequisite to enable an all-year supply from a seasonal crop 
+and facilitating continuous biochar production at an industrial scale, monitoring of the carbon content in 
+acid-preserved biomass was thus conducted. The produced seaweed biochar was tested for soil applications 
+to investigate its effects on soil and plant health, in both large-scale and small-scale plant trials, and has 
+through these preliminary experiments achieved a no harm status after adding a washing step of the biochar 
+to remove problematic components (salt and boron). These experiments are to our knowledge the first of 
+its kind, and seaweed biochar is not yet a commercial product. Still, the importance of finding good 
+substitutes for conventional raw materials for an increasing demand for biochar is critical, and this research 
+indicates that seaweed biochar should be further investigated, for several applications and end use.
+Figure 2 The SCS JIP concept and value chain with the two identified certification pathways, differing in 
+maturity and market readiness: Passive sinking (mCDR) and biomass conversion to seaweed biochar 
+(BiCRS).
+To identify the most critical emission hotspots in the value chain DNV has provided a life cycle assessment 
+(LCA). The LCA also includes a comparison of emissions from near-shore and offshore cultivation, as well as 
+an examination of material use in sea farm design (to understand the CDR potential), followed by a proposal 
+for optimisation scenarios for future development and scaling aligned with net zero requirements.
+1.2 Main findings
+The SCS JIP concept has two identified and viable certification pathways, differing in maturity and market 
+readiness: mCDR and BiCRS. Biochar's ability to convert biogenic carbon into a chemically stable form allows 
+the sequestered carbon to remain locked away for decades, centuries, or even millennia, depending on the 
+properties of the biochar and its application
+3 (Fig. 2). Biochar is considered one of the more mature solutions 
+for carbon capture and storage currently on the market. Biochar is approved as a CDR mechanism under 
+several established frameworks.
+3 Synthesis Report — IPCC
+Passive
+sinking
+Harvest
+Biochar
+Processing and
+pyrolyses
+
+--- p8 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+7 of 52
+1.2.1 Feasibility assessments of multiple carbon certification pathways for seaweed farming
+To better understand the current SCS JIP project design opportunities and risks, DNV initiated SouthPole4 to 
+conduct two carbon pathways assessments. One investigating the feasibility of multiple carbon certification 
+pathways for seaweed farming, the other one deep dived into the feasibility of seaweed farming 
+methodology development. Regarding the latter, passive sinking for oceanic storage pathways, these 
+methodologies have not yet been developed due to the immaturity of the topic and existing knowledge 
+gaps. These gaps make monitoring the fate of the carbon, and thus carbon accounting, challenging. However, 
+there has been significant recent attention on blue carbon and the ocean's role in carbon storage and there 
+are multiple new methodologies for monitoring, registration and verification (MRV) under development for 
+blue carbon projects, including for seaweed farming through, e.g. by Verra.
+Cultivated seaweed is increasingly being recognised as a marine CDR method, independent of the target use 
+of the biomass, but it is not yet an acknowledged CDR method due to early-stage development of related 
+MRV and therefore not mature nor verified with developed high-integrity carbon-credit standards. Still, we 
+know that the passive marine CDR contribution during the growth phase is of significance, and refractory 
+carbon (RDOC) will accumulate annually. More research is needed to enable and establish marine CDR from 
+seaweed cultivation. 
+Puro.earth, one of the leading certification standards for engineered carbon removals, was identified as 
+applicable for seaweed CDR. Based on the SouthPole assessments, it was found that The Puro.earth
+5 carbon 
+removal standard does allow for purpose grown aquatic biomass sourcing into biochar production, which is 
+critical for cultivated seaweed for CDR purposes. Applying this biochar methodology , today, the SCS JIP
+carbon emissions are estimated to be higher than the carbon removal potential for biochar, meaning 
+negative emissions are not achieved at this stage. Accounting for all project emissions, the current project 
+design results in emissions 2-3 times higher than the removals through biochar in the 500 tonnes wet weight 
+scenario. In this calculation the passive marine CDR is not included due to beforementioned lack of standards 
+to perform MRV.
+1.2.2 Biomass and biochar yields 
+The seaweed cultivation trials at the Storflua location showed high productivity in both cultivation seasons, 
+with 10 kg biomass per m of cultivation rope. This corresponds to about twice the yield obtained at a 
+sheltered farm used as a reference in the first cultivation trial and supports the location choice modelled for 
+optimal yields. In a 500 tonnes of seaweed harvest per year scenario, a wet-to-dry ratio for seaweed of 10%, 
+and a yield of 33% of biochar from dry seaweed, 340 tonnes of biochar can be produced yearly. Assuming a 
+carbon content of 33% of the biochar and that 100% of the biochar can be reported, around 19 tonnes CO2eq 
+can be stored in biochar produced from 500 tonnes wet weight seaweed 6. In other words, to sequester 1 
+tonne CO2 in biochar, 30 tonnes of kelp is needed (Fig. 3)
+4 SouthPole Norway
+5 s; requires third-
+party verification via a “Production Facility Audit,” lifecycle assessments (LCA), sustainable feedstock sourcing, proof of permanence, environmental 
+& social safeguards
+6 The mean soil temperature in Norway is used to define permanence over 100years.
+
+--- p9 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+8 of 52
+Figure 3 Approximate volume of seaweed needed to achieve 1 tonne of CO2 stored in biochar. The 
+calculation does not account for emissions that occur within the value chain and production process.
+1.2.3 CO2 emission hotspots in the value chain
+A complete LCA is a criterion for qualifying and registering a project under the Puro.earth Framework, and 
+the LCA carried out by DNV has identified the emission hotspots and make recommendations towards net 
+zero. The farm-to-gate system boundaries applied encompass the installation of the seaweed farm, the 
+deployment and harvesting of seaweed, pre-processing to stabilize the fresh biomass, the drying of 
+seaweed, and pyrolysis to produce biochar 7. Seedlings production is excluded from this analysis due to its 
+assumed low impact compared to other parts of seaweed farming, as indicated by findings from existing LCA 
+studies on seaweed farming 8. The final application of the biochar as an end-product is also excluded. The 
+assumed production volume in the calculation is 500 tonne wet weight (WW) yearly, corresponding to a 
+yield of 10 kg WW per metre growth line.
+The identified CO2 emission hotspots in the seaweed CDR value chain are 
+Material use in infrastructure associated with the seaweed farm.
+Diesel consumption of vessels for deploying and harvesting the seaweed. 
+Energy consumption needed for drying the seaweed. 
+The GHG emissions related to the farm infrastructure were high mainly due to the materials used, specifically 
+steel, and inclusion of seabed and mooring considerations into location choice is suggested to enable more 
+innovative low-emission sea farm designs and alternative anchoring options. Scaling offshore should 
+emphasise repurposing and integration with O&G assets and co-location with offshore wind to create 
+innovative farm deigns with lower emissions in material usage. 
+High GHG emissions related to vessel operations were adopted from the aquaculture service sector due to 
+the current status of not having sector-specific vessels for seaweed cultivation. The vessel energy usage also 
+increased due to challenging operations in this open ocean area in Frohavet, with strong currents and wave 
+exposure, taxing larger vessels and more working hours. On site solutions and low-emission vessels will be 
+even more crucial in an offshore scenario. 
+Fig.4 compares emissions at a near-shore cultivation site with the exposed in an optimised biochar scenario. 
+Increased biomass yields are not considered here, but it is clearly one way to improve the CDR. A simplified 
+energy balance indicates that the pyrolysis of seaweed can theoretically be self-sustaining if the moisture 
+content is sufficiently reduced before entering the reactor. However, real-world inefficiencies, including 
+energy losses during drying and pyrolysis, must be accounted for, also if considering residuals as zero 
+7 Life cycle environmental impacts of kelp aquaculture through harmonized recalculation of inventory data - ScienceDirect
+8 A critical review of the life cycle climate impact in seaweed value chains to support carbon accounting and blue carbon financing - ScienceDirect
+
+
+--- p10 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+9 of 52
+emission input towards biochar production. Seaweed’s high initial water content and low energy density 
+emphasise the importance of efficient drying and heat recovery if the process is to be viable at scale.
+Figure 4 CO2e sequestration and emissions per kg of biochar produced after optimisation of the emission 
+hotspots in the seaweed biochar value chain. Near shore/lower yield can become climate neutral in the 
+short term with high production due to less emissions related to operations and logistics. GHG burdens 
+and benefits from the pyrolysis process are assumed to be net zero.
+It is possible to generate negative emissions also at the exposed site if a range of optimisation strategies are 
+implemented:
+All operations with work vessels and boats are electric.
+Assuming 100% renewable power has been sourced for all electric processes. 
+The seaweed is dried using excess heat from other industries, assuming no additional energy input is 
+needed for drying, but includes a transport stage by an electric boat. 
+The current SCS project design reflects the most cost-efficient and readily available equipment and services 
+at present, with few sector-specific and low-emission technologies, low production volumes and a 
+fragmented value chain, and the current project design and activities are expected to result in net negative 
+emissions. From a LCA and value chain perspective, to be able to achieve carbon negativity, which is a 
+requirement under the Puro.earth methodology, industrial scale regional low emission value chain 
+components like drying facilities (preferably excess heating) and a pyrolysis plant must also be in place.
+Before registering the project under the Puro.earth biochar methodology, the SCS JIP needs to meet several 
+project design criteria and demonstrate compliance. Therefore, there is a strong need for establishing 
+regional infrastructure and optimisation throughout the value chain to design for minimised CO
+2 emissions, 
+thereby improving the potential for negative emissions, to qualify for CDR. This will take time and requires 
+significant investment in technology development, including processing capacity, that will enable scaling and 
+facilitate greater yields, that furthermore contributes to reduce overall production costs. 
+1.2.4 Passive CDR at large-scale and long-term 
+Macroalgae farming can contribute to natural carbon sequestration processes during the grow-out phase at 
+sea through the erosional production of particulate (POC) and dissolved organic carbon (DOC). New data is 
+provided for carbon release from cultivated sugar kelp
+9. In Table 1 these results are used to calculate the 
+CDR potentials in a 1 million tonnes wet weight seaweed production scenario, showing that 46 000 tonnes 
+9 Neves et al., 2025. Particulate and dissolved organic carbon losses in high-latitude seaweed farms. Science of the Total Environment Vol.982
+-1,5 -1 -0,5 0 0,5 1 1,5
+Exposed 10kg/m
+Near-shore 5kg/m
+Kg CO2e
+CO2e sequestration and emissions per kg biochar with optimized value-chains: 
+Comparing seaweed sourced from the exposed and the near-shore farm
+Carbon sequestration Farming Pre-processing Drying Pyrolysis
+
+--- p11 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+10 of 52
+CO2e is passively lost to the ocean every year. Especially the recalcitrant fraction (RDOC) of these carbon 
+compounds contributes to CDR through long-term storage in sediments and in the deep-sea. These findings 
+encourage further investigation into the dynamics and characterization of POC and DOC in marine 
+environments to assess their contribution to marine biogeochemical cycles and long-term impacts on carbon 
+sequestration and possibly towards blue carbon credits (mCDR). There are uncertainties regarding the 
+quantities and long-term storage of RDOC in the ocean and methods for monitoring, registration and 
+verification (MRV) of marine CDR is crucial. Methodologies are being developed for marine sediment storage
+to quantify the natural flux of seaweed debris to the seafloor that is contributing to long-term geological 
+carbon storage. Tracking the long-term fate of carbon and ensuring accuracy in ocean environments, will 
+require sophisticated, often automated, monitoring technologies. Until we have these technologies, models 
+can be used to calculate the passive contribution.
+Table 1 
+Annual production of 1 million tonnes (t) wet weight (WW) for active and passive CDR purposes. The 
+RDOC fraction of the total “passives” and thus potentially sequestered CO 2 is not calculated.
+Wet weight biomass cultivation potential (harvested/harvestable) 1,000,000 t WW
+Dry weight biomass (assuming 10 % dry matter content) 100,000 t DW
+Carbon in biomass at harvest (assuming 30 % C in dry matter) 30,000 t C
+CO2 equivalents in biomass at harvest 110,000 t CO2
+Particulate Organic Carbon (POC) released to the ocean 
+during cultivation “passives”*
+7,800 t C
+Dissolved Organic Carbon (DOC) released to the ocean 
+during cultivation, “passives”* 
+5,000 t C
+Total carbon released to the ocean during cultivation 12,800 t C
+Total CO2 equivalents released to the ocean during 
+cultivation, potentially sequestered 
+46,000 t CO2
+*The calculations for “passives” release of C to the ocean are based on Neves et al (2025).
+1.2.5 Environmental interactions
+The project focused on three main environmental interactions: the release of particulate organic matter 
+(POM), nutrient uptake by cultivated kelp, and the role of the kelp farm as a temporary habitat. The 
+monitoring program included ROV surveys of the seafloor, sediment, and benthic fauna sampling, eDNA 
+analysis from water and lumpfish stomach contents, and traditional fish and invertebrate sampling: 
+Sediment and benthic fauna sampling showed high species diversity and very good ecological status 
+both before and after kelp cultivation. After two cultivation trials, the benthic fauna remained stable. 
+Fish diversity and abundance were lower at the kelp farm compared to natural kelp forests, with 
+lumpfish being the only species consistently observed. eDNA results are pending but are expected to 
+show limited biodiversity differences based on experience from other kelp farms. Invertebrate 
+richness was higher on long-term structures such as buoys and ropes than on cultivated kelp, 
+suggesting that early harvesting limits habitat complexity. 
+The presence of the alien amphipod species Caprella mutica was noted, highlighting the potential for 
+artificial structures to facilitate the spread of non-native species. 
+Nutrient uptake by cultivated kelp was assessed through literature review and concluded that 
+nutrient uptake will most likely not affect the local phytoplankton negatively.
+
+--- p12 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+11 of 52
+Based on the two cultivation trials, with low volumes, it is not possible to determine how larger-scale, 
+longer-term production at Storflua would have affected the surrounding environment, nor how long 
+traces of the activity might remain visible after the farm is eventually shut down.
+Environmental impact of kelp cultivation is site-specific and depends on scale, hydrodynamics, and 
+local conditions. The indication of limited negative impacts from kelp cultivation aligns with 
+sustainability goals and support development of low-impact aquaculture. 
+The results call for further research and policy development to enhance the environmental contributions 
+of industrial scale kelp farming, particularly in relation to biodiversity, nutrient cycling, and alien species 
+management.
+1.3 Maturity of Seaweed CDR pathways
+Based on the project results, continuing to work towards establishing seaweed CDR in the short term by 
+developing and optimising the biomass-to-biochar value chain is the most mature CDR pathway due to 
+existing methodologies and an established CDR market. The seaweed biomass waste-to-biochar pathway 
+presents another opportunity, for a zero-emission starting point for biochar production, eliminating 
+emissions from cultivation activities and infrastructure, thereby an opportunity in qualifying the BiCRS 
+removals for certification in the short term. 
+Developing a passive/mCDR methodology, i.e. the loss of dissolved and particulate organic carbon from the 
+seaweed farm, requires a thorough and well-documented quantification of carbon removals from key pools 
+and the associated carbon fluxes from seaweed cultivation, particularly focusing on refractory dissolved 
+organic carbon (RDOC) and carbon storage in ocean floor sediments. Although the literature has reached a 
+consensus that seaweed farming has potential for climate change mitigation through passive carbon 
+pathways, for it to be recognised as a viable carbon project type that properly values these passive 
+sequestration pathways there are still some gaps to address. However, significant progress has been made 
+through SCS JIP research by Neves et al. (2025).Feil! Bokmerke er ikke definert.
+A continued focus on providing critical research and data on monitoring, reporting and verification (MRV) 
+towards a longer-term possibility of implementing the passive marine CDR as a blue carbon credit 
+certification pathway could benefit the CDR business case - and development of such, due to an add-on to 
+the total carbon removal budget for seaweed biomass cultivation activities. The passive carbon sinks are 
+well-identified, but uncertainties remain regarding carbon pool amounts, fractions of recalcitrant carbon, 
+degradation rates, and long-term storage, particularly in the context of location-dependent environmental 
+conditions and variability in species and farming practices.
+In the short term, carbon avoidance opportunities are a perspective worth exploring for seaweed biomass 
+and its derived components. While maturing and developing low-emission offshore cultivation and passive 
+CDR technologies, applying cascading principles in processing can facilitate the full utilisation of biomass, 
+also for new products and markets. These new products could be used as inputs in other value chains, 
+providing carbon avoidance opportunities from the replacement effect of fossil inputs. This will potentially 
+have a greater overall climate impact, and new product development will also enable a return on investment 
+from the first harvest by serving already existing biobased markets. The residuals from processing these 
+products should then be converted to biochar for carbon sequestration purposes.
+
+--- p13 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+12 of 52
+1.4 Recommendations for further developing Seaweed Carbon Solutions
+Based on the findings in this 3-year R&D project it is recommended to focus further work on the following 
+topics:
+To optimise value chain emissions to qualify for biochar carbon credit methodologies ( e.g., 
+Puro.earth).
+To enhance kelp biomass and biochar production to eventually demonstrate negative emissions at 
+the industrial level.
+To advance R&D into MRV (Monitoring, Reporting, Verification) needed to verify mCDR.
+To explore cascading biomass processing for improved business cases.
+To explore synergies, i.e., multi-use and co-existence, with offshore industries 10, for improved 
+business cases.
+To establish an economic model to explore how key low emission value chain components can 
+generate regional value creation. 
+To engage with regional and national authorities and decision makers to maintain the momentum 
+and remain focused on local value creation and improved social impact related to developing new 
+sustainable value chains “at home”.
+To engage with certification bodies to tailor frameworks for marine biomass cultivation and biochar 
+production.
+To investigate other complementing crediting opportunities, e.g. EU nature credits
+10 WEF_Nature_Positive_Role_of_the_Offshore_Wind_Sector.pdf
+Photo: SINTEF
+
+--- p14 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+13 of 52
+2 Highlighted CDR results from the Seaweed Carbon Solutions project
+In chapter 2 the highlighted CDR results are presented, followed by a more in-depth presentation of the 
+overall project results, looking at the value chain and outlook for seaweed CDR, in chapter 3. The referred 
+to results in chapter 2 and 3 are extracted and sourced from the technical work package reports. 
+2.1 Quantification of the passive CDR potential from kelp cultivation 
+Cultivating kelp in a farm that is dimensioned for harvesting of 500 tonnes biomass per year, like the Storflua 
+farm, correspond to a total capture of 57-77 tonnes CO
+2 capture per year, depending on the timing of the 
+harvest (Figure 5). 
+Figure 5 Particulate and dissolved organic carbon losses in a high- latitude (63°N) seaweed farm with a 
+harvestable yield capacity of 500 tonne per year. Values represent averages for two cultivation cycles in 
+2022 and 2023, relative to C-NPP (%) and biomass volumes at different harvest times, targeting various 
+markets. X tonnes C in cultivated biomass is the carbon remaining in kelp tissue after losses are accounted 
+for in one cultivation cycle (Illustration from Neves et al. 2025).
+In general, young kelp has a lower carbon content than more mature ones. The later the biomass is harvested 
+the larger is the loss of carbon to the surrounding water masses and eventually sea floor sediments due to 
+increasing leakage of exudates and increasing biofouling and breakage of tissue fragments as the kelp grow 
+older during the summer. Sugar kelp, the species cultivated in this project, is normally harvested in April-
+May at these latitudes (63°N) to ensure high food quality, but to reach larger bio mass and thus target the 
+carbon capture potential better the biomass should be kept in the farm until June-July. For industrial 
+purposes a combination could be envisaged. Figure 5 indicates the CO 2-capture potentials for different 
+target applications. 
+
+
+--- p15 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+14 of 52
+The 57-77 tonnes of captured CO2 corresponds to 16-21 tonnes of carbon in the harvested kelp biomass. In 
+addition, 4-14 tonnes of carbon are passively lost to the environment as POC and DOC. Depending on 
+seedlings deployment and biomass harvest times this loss correspond to 28-65% of the carbon that has been 
+captured during the cultivation phase. As DOC eventually is microbially degraded to RDOC with a strong
+potential for long-term storage in marine sediments and deep ocean, the dynamics and characterisation of 
+POC, DOC and RDOC in marine environments is under investigation to assess their contribution to marine 
+biogeochemical cycles and long-term impacts on carbon sequestration. 
+2.1.1 Long term and large-scale calculus
+The long-term net carbon storage of a 500 tonnes capacity kelp cultivation module was calculated using a 
+simple model (Figure 6). Both the total bound (passive and active) and released carbon (all project emissions) 
+is accounted for. The passive carbon storage includes annual releases of DOC and POC, transport to 
+sediments (permanent) and breakdown of DOC and RDOC over time - in addition to the assumed permanent. 
+The emissions of CO 2 through offshore cultivation (following the LCA and Puro.earth methodology) have 
+been taken into account.
+  
+We have considered four scenarios as seen in Figure 6:
+Scenario 1 - Near-shore cultivation with low yields (5 kg biomass per m rope substrate) and high GHG
+emissions (present technology).
+Scenario 2 - Offshore cultivation with high yields (10 kg biomass per m rope substrate) and high GHG 
+emissions.
+Scenario 3 - Near-shore cultivation with high yields and low GHG emissions (improved technology).
+Scenario 4 - Offshore cultivation with high yields and low GHG emissions. Optimisation has thus been 
+assumed in scenarios 3 and 4. 
+Figure 6 Carbon calculus scaling the current research farm with a 500 tonnes capacity in a longer- term 
+perspective, the total bound (passive and active) and released carbon (all project emissions) is accounted. Any 
+position above the time-axis indicates a net removal of CO 2 up to that point, while any point below indicates a 
+net release of CO 2. The shaded regions indicate the total range of results from varying cultivation site 
+(near/offshore), harvest time, yield per unit cultivation substrate, present and future technologies etc. The solid 
+green lines indicate scenarios 1 to 4 described in the text. The pink dashed lines indicate the same scenarios 
+without stabilization (biochar production) of the harvested biomass. Cases are for the current and early stages 
+of farm development (left) and for optimised scenarios (right).
+
+--- p16 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+15 of 52
+The «stable» situation arises because some of the passive carbon (three C pools) breaks down continuously. 
+Thus, a balance/steady state is achieved at the assumed stable annual production of 500 tonnes.
+Scenarios 1 and 2 are based on the knowledge and experimental data from the SCS JIP project, hence 
+reflecting the current and early stages of development (Fig. 6, left). Emissions through the current project 
+design, value chain and operations at sea, are expected to be optimised and minimised as the seaweed 
+industry develops alongside the overall energy transition in the marine sector. Optimisation includes low 
+emission sea farm design and vessels, with a focus on increasing yields and optimising capacity on land and 
+at sea. Such considerations are taken into account in scenarios 3 and 4 (Fig. 6, right), with a 50 % reduction 
+in emissions during biomass production, deployment and harvest, and a 70 % reduction in emissions during 
+farm design and deployment. Considering the farm area use of 7.5 ha per 500 tonnes module, the green 
+scenario 3 in Fig. 6 leads to a sequestration of more than 1.8 kg C -2 over 75 years, or on average a removal 
+of more than 24 g C m -2 year-1.  This is significant compared to the average global annual net primary 
+production of the oceans at ca 110 g C m-2 year-1 11 .
+2.1.2 Blue carbon credits status
+Blue carbon credits are highly sought after and constitute a growing market segment (VCM). Although the 
+uncertainties still related to MRV, Japan has certified mCDR from wild and farmed seaweed as part of the 
+so-called J-Blue Credits, Japan’s official certification system for blue carbon projects, from January 2025.
+Seaweed Cultivation included. Blue carbon has the largest annual issuance (conventional methods) with 
+above average prices. There are several initiatives to develop carbon credits from seaweed farming and 
+other related activities, however, there are no existing methodologies yet due to knowledge gaps. According 
+to the Southpole assessment 12, globally, blue carbon credits sell for €15 -40 per tonne. Other European 
+nature-based solutions projects have been shown to have a premium compared to other regions, selling for 
+as high as €30-70 per tonne.
+2.2 The Puro.earth Standard Biochar Methodology
+Puro.earth, one of the leading certification standards for engineered carbon removals, has developed a 
+methodology specifically for biochar. It sets strict quantification, permanence, and additionality 
+requirements and mandates third-party verification to ensure environmental integrity. Puro.e arth’s 
+approach is focused exclusively on net-negative emissions (not avoidance, nor reductions) and is designed 
+to foster transparency and trust in carbon credit issuance. This methodology has been applied to calculate 
+the SCS JIP net removal potential for biochar.
+2.2.1 Net removal potential of the SCS JIP biochar
+In order to yield a net removal, the SCS project emissions plus leakage need to be lower than the carbon that 
+can be stored within the biochar. As around 38 kg of CO 2eq can be stored per tonne of fresh seaweed, the 
+maximum project emissions plus leakage should not exceed this number. With the current value chain, 
+technologies, and emission factors for seaweed production, harvesting and drying, the project emissions are 
+currently estimated to be between twice and three times higher than carbon storage in biochar. Hence, the 
+project activity would result in net carbon emissions with the current project design.
+11 Woodward FI (2007) Global primary production. Current Biology 17:R269-R273. https://doi.org/10.1016/j.cub.2007.01.054
+12 Southpole Feasibility assessment of multiple carbon certification pathways for seaweed farming
+
+--- p17 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+16 of 52
+2.2.2 Seaweed biochar for soil applications
+SCS JIP provides an assessment of seaweed biochar production, properties, and potential for soil-based 
+applications. The results highlight that while untreated seaweed biochar presents significant challenges for
+soil use due to phytotoxicity, it also offers clear opportunities for carbon removal and other material-based 
+applications, especially if production and post-treatment steps are carefully managed.
+The biochar produced from seaweed in this study may be considered chemically stable, based on its low H/C 
+and O/C molar ratios, qualifying it as a durable carbon sink under leading CDR certification frameworks.
+However, its low carbon content and very high ash, chlorine, and bromine levels pose constraints for soil 
+application and raise environmental concerns. Phytotoxic effects observed in greenhouse trials could be 
+mitigated after washing the biochar post-pyrolysis. After adequate pretreatment, seaweed biochar could be 
+added to soil and performed well in comparison to woody biochar.
+From an energy perspective, seaweed pyrolysis could be self-sustaining if feedstock moisture is reduced to 
+an acceptable value, but this requires efficient drying systems and ideally integration with waste heat 
+sources. Seaweed’s high initial water content and low energy density emphasise the importance of efficient 
+drying and heat recovery if the process is to be viable at scale for biochar production. 
+The Puro.earth Biochar methodology
+13 also establishes that the point of creation of the CO 2 removal 
+certificate is the production process of biochar. Therefore, the producer of the biochar is also the supplier 
+of CO2 removal (see also the Puro.earth General Rules Cover14). 
+Biochar is increasingly recognised as an effective carbon dioxide removal (CDR) strategy with significant 
+mitigation potential15. The IPCC’s 2019 Special Report also estimates that, under conservative assumptions, 
+biochar could facilitate The Puro.earth price index 
+shows that biochar carbon credits registered with the standard have been sold at prices between €100-180 
+over the past two years.
+13 Biochar Report - Final.pdf
+14 General Rules Cover
+15 AR6 Synthesis Report: Climate Change 2023 — IPCC
+Photo: SINTEF
+
+--- p18 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+17 of 52
+3 Research and technological development 
+Seaweed cultivation offers significant potential for scalable renewable biomass production and ocean-based 
+these technologies could possibly remove 1 million tonnes of CO2 by 2050.
+The Intergovernmental Panel on Climate Change (IPCC), again, highlighted the planetary crisis in their 2023 
+Climate Change Synthesis report: “Climate change has caused substantial damages, and increasingly 
+irreversible losses, in terrestrial, freshwater, cryosphere and coastal and open ocean ecosystems (high 
+confidence). The extent and magnitude of climate change impacts are larger than estimated in previous 
+assessments (high confidence)”16. In this context, due to the transboundary nature of many climate change 
+risks, SINTEF, DNV, Equinor and Aker BP initiated and funded the Seaweed Carbon Solutions joint industry
+project (JIP) to address the urgent need for climate action. After its start Ocean Rainforest and Wintershall 
+joined the project as adequate partners. The main goal of the project was to pilot a scalable technology for 
+open-ocean seaweed CDR, with a focus on the seaweed-to-biochar for soil amendment, which supports 
+carbon removal and storage (BiCRS) credits in the short term, and passive marine CDR through loss of organic 
+carbon from the seaweed farm during the cultivation phase.
+3.1 Approach 
+To adequately address the challenges and research tasks at hand, including value chain complexity, towards 
+establishing Seaweed CDR as a climate mitigation method, a multidisciplinary approach was applied (Table 
+2). Although the overall focus in this project is on CDR outcomes, the SCS concept and dedicated work areas 
+are interconnected and will be assessed holistically hereafter , maintaining the focus on establishing the 
+seaweed cultivation value chain as a sustainable new low-emission industry in Norway with several potential 
+future applications for the biomass, thereby generating new business opportunities and greater social 
+impact while contributing to the green shift.
+Table 2  Overview of the research activities in the SCS JIP project.
+16 IPCC_AR6_SYR_SPM.pdf
+Work
+Package
+Activity Responsible partner
+0 Establish JIP: Partners, work plan, contracts SINTEF Ocean and DNV
+1 Scaling, site selection and licensing SINTEF Ocean and DNV
+2 Offshore pilot farm design and construction, installation and 
+operations
+SINTEF Ocean
+3 Start offshore pilot farming: Seeding, deployment, harvest, field 
+surveys
+SINTEF Ocean
+4 Monitoring – environmental data, growth and biofouling, carbon 
+capture
+SINTEF Ocean
+5 Environmental impact and biodiversity monitoring NIVA
+6 Deep sea deposition of seaweed (passive and active), lab and field 
+trials
+SINTEF Ocean
+7 Pre-processing and long-term storage of seaweed SINTEF Industry
+8 CDR products – biochar. Processing and quality assessment SINTEF Energy
+9 Biochar for soil improvement - testing SINTEF Energy
+10 Verification of effect, LCA and certification of Seaweed CDR DNV
+11 Mid-way evaluation SINTEF Ocean and DNV
+12 Project management and communication SINTEF Ocean and DNV
+
+--- p19 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+18 of 52
+3.1.1 Sinking trial called off
+In 2023, the project decided not to conduct a biomass sinking trial due to insufficient scientific data on the 
+effects of depositing larger volumes of biomass at depth as a CDR method, as initially planned in the original 
+project scope (Table 2). As this CDR mechanism was not performed nor investigated in the SCS project, it 
+significantly reduced the planned production volumes and potential CDR from this method. Hence, the SCS 
+had the two identified CDR pathways to further research and develop.
+3.2 Site selection, licensing process and sea farm design 
+The SCS project commenced with site selection for a highly productive location in offshore conditions, taking 
+into account the CO
+2 uptake potential and the availability of nutrients to support the kelp, which is crucial 
+for CDR purposes. Simultaneously, the ocean cultivation rig concept was selected from an external supplier, 
+a feasibility study was conducted, concluding that the cultivation rig design (also referred to as the sea farm) 
+was feasible for the selected site. 
+Today, commercial sea farms for large-scale industrial seaweed cultivation in offshore conditions do not 
+exist in Norway. Cultivation in open sea areas requires the development and testing of new, robust, and 
+cost-effective seaweed farm concepts, both in terms of the structural integrity of the facilities and in 
+performing cost-efficient operations under demanding weather conditions . The exposed farm at Storflua 
+provides a state of the art infrastructure, for testing and improving the technology, with production and 
+survivability demonstrated in Norway, the Faroe Islands and California.
+The aquaculture license process to obtain permission to install the sea farm and initiate kelp cultivation was 
+not without complications. A change of location from Grip in Møre og Romsdal to Storflua in Trøndelag was 
+made early on, followed by a year of approval process and stakeholder management, including negotiations 
+with local fisheries that ended in a 50% reduction of planned farm size, a compromise for co-existence, 
+reflecting the competition for space and many interests in the Norwegian coastal areas. Because of non-
+existing standards for offshore seaweed farm design, the overall approach considered several technical and 
+HSE requirements for local adaptation, including the mooring system, positioning of the farm, line load 
+(hydrodynamic) and capacity calculations (and adjustments), and vessel requirements for all operations.
+During the prolonged licensing process, several changes were made to the sea farm design to accommodate 
+the changing and in the end reduced location requirements, customising the sea farm to fit the actual area, 
+which incurred additional costs in reengineering the infrastructure. Affecting both the CAPEX, LCA, cost of 
+operations and overall productivity.
+3.2.1 Mooring analyses report
+The initial mooring analyses report resulted in extremely large mooring line components. In addition, it was 
+necessary to investigate ways to reduce the loading, to achieve dimensioning anchor line loads that resulted 
+in anchor, chain, and rope sizes that were manageable with a typical aquaculture service vessel. 
+Several iterations of the mooring analyses were conducted to achieve acceptable loads and compliance with 
+nationally recognised design standards and industry practice. There is no specific standard that sets 
+requirements for the design of seaweed farms. In the absence of a specific standard for seaweed farms, the 
+common practice in Norway is to adopt relevant requirements from the governing standard for fish farms, 
+NS9415:2021, "Floating aquaculture farms - Site survey, design, execution and use" (NS9415:2021)”.
+The following adaptations were used as the basis for the revised mooring analyses: 
+
+--- p20 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+19 of 52
+Maximum allowable anchor load limited to 30 tonnes – to ensure reasonable size of anchors and to 
+allow for proof load testing of anchors according to NS9415 standard (50% of design load). 
+Increased size of corner buoys (equipped with AIS) to ensure positive freeboard in storm conditions. 
+Seasonal growth data combined with seasonal wave statistics are implemented to reduce design 
+loads
+3.2.2 Storflua Capacity - adjusted based on operational experience
+The maximum cultivation capacity of the OCU was reduced from 55 km of seeded lines to 30 km of seeded 
+lines to reduce the hydrodynamic loads on the OCU and the corresponding mooring line loads. I.e. spacing 
+between each vertical cultivation rope increased from 1m to 1.8m.  
+Furthermore, during deployment, harvesting and maintenance operations the vessels need to operate
+between the lines, so based on experience, for the 2024/2025 cultivation season we decided to remove 
+every second support line, meaning that the separation between the lines is currently 30m, to operate 
+vessels more safely, especially in challenging weather. With five of the eleven mainlines removed from the 
+cultivation unit, the cultivation capacity is correspondingly reduced.
+Due to the increase in capital costs related to the sea farm redesign and reengineering, it was decided that 
+the SCS project should limit its ownership in the sea farm to renting these facilities from SINTEF Ocean
+through the national research infrastructure RI Seaweed - SINTEF
+When the aquaculture license was approved, an environmental baseline survey was conducted to assess the 
+site's existing biodiversity and environmental state before the commencement of any project activities.
+3.3 Cultivation Trials 
+Two cultivation seasons have been conducted at Storflua, accompanied by related value chain activities, 
+including land-based upscaling of cultures and seeding of cultivation ropes for deployment at sea. Logistics 
+and transport of biological material from labs were coordinated with other suppliers to execute both 
+deployments and harvests. During the growth phase, biomass monitoring and data on environmental 
+parameters have been collected as part of a yield-optimising strategy for increased CDR.
+3.3.1 Seeding and Deployment
+Coordinated with the installation of the sea farm, the first batch of cultures and seedlings was produced on 
+land in hatcheries, from wild “motherplants” from local kelp populations to safeguard biological 
+requirements, and the first deployment of seeded lines was executed in December 2023 and then in 
+February 2024. For the second cultivation season (2024/2025) the seedlings were deployed in October 2024
+and february 2025. The different deployment methods (twine and direct seeding) and deployment times are 
+designed to learn more about the new site and its growth potential. During the growth phase, monitoring 
+and testing of various remote monitoring technologies were conducted to investigate and help develop new 
+methods that will reduce the need for physical inspections and labour, thereby also reducing logistics 
+emissions, and implement more automated processes for large-scale farming. 
+A critical trade-off exists between high-yield, reliable twine seeding and the “newer”, more cost-effective, 
+scalable direct seeding method. Twine seeding and high-density direct seeding delivered the best results, 
+however, direct seeding's success is more variable and requires further optimization. The SCS JIP project 
+highlighted significant logistical challenges related to deployment in exposed offshore conditions. If adverse 
+weather conditions delay deployment, then the optimal deployment time will be missed, and yields will be 
+
+--- p21 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+20 of 52
+reduced. Using local seedling suppliers is recommended to simplify logistics and better align with narrow 
+weather windows. Further improvements for deploying in adverse weather conditions are required.
+3.3.2 Recommendations for Improvement 
+The current method of deploying a large number of individual 10-meter vertically positioned ropes (sea farm 
+design) is a major bottleneck as it restricts attempts to implement continuous operations and reuse rope. It 
+is recommended to shift to a continuous line system (e.g., in a zig-zag pattern) to improve operational speed, 
+reduce vessel dependency, and facilitate the reuse of materials, thereby lowering costs and environmental 
+impact.
+3.3.3 Harvesting and Season Extension
+A full harvesting and processing pipeline was successfully tested, although the processing operations (acid 
+preservation) was identified as the primary bottleneck. A custom-developed rope cutter allowed harvesting 
+to proceed without a large crane vessel. With a larger boat and optimized processing (e.g., larger mixers), 
+harvest rates could be significantly increased.
+The offshore farm site showed less severe biofouling, suggesting a potentially longer harvest season 
+compared to inshore locations, likely due to higher nitrate concentrations and lower temperatures. 
+However, attempts to achieve a second-year crop (cropping) failed due to the seaweed dying off during the 
+end of summer, suggesting nutrient-limitation in these months. One way around this would be to explore 
+possibility of submerging the farm into deeper, colder water during summer to mitigate environmental (high 
+light, low nutrient) stress and potentially enable a second-year crop. Despite being unable to obtain a 
+second-year crop under current practice, the cropping test showed extremely fast recovery in biomass 
+growth, meaning there is a possibility to obtain 2-3 crops per year, for different target markets if 
+needed/wished, knowing that the biomass recovers fully in 3-4 weeks after cropping. It is necessary to leave 
+behind ca. 20 cm of the meristem for re-growth to occur. A scientific paper on this work is being prepared 
+for publication. 
+3.3.4 Monitoring
+Environmental: While satellite data is useful for observing broad seasonal trends, in-situ monitoring is 
+essential to capture critical differences between farm sites. In-situ data revealed that the offshore site likely 
+benefits from higher stability, with warmer seawater during winter, colder temperatures in summer, and 
+increased nutrient entrainment into surface waters17, likely contributing to the higher yields.
+Biomass: The use of an Unmanned Surface Vehicle (USV) for remote monitoring was successfully 
+demonstrated, proving its capability to navigate the farm and generate qualitative biomass maps from 
+underwater imagery.
+3.3.5 Biomass yields
+The offshore Storflua site consistently produced significantly higher biomass yields than the inshore 
+Skarvøya site across both seasons (2 3/24 and 24/25). This advantage is attributed to factors like higher 
+seaweed density in the first season and a greater abundance of large seaweeds in the second, likely driven 
+by superior environmental conditions such as improved light distribution and nutrient availability resulting 
+from a more dynamic offshore location.
+3.4 Biomass pre-processing and storage trials
+17 Phytoplankton community succession and dynamics using optical approaches - ScienceDirect
+
+--- p22 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+21 of 52
+Seaweed biomass is commonly preserved by lowering the pH with the addition of acids, which is the 
+established methodology for preserving seaweed for applications in the food industry or as a raw material 
+for biorefining. The project has examined chemical (adding acids) and biological (adding microbes) 
+preservation methods for cultivated sugar kelp to extend the processing window and maintain carbon 
+content for downstream use. Key tasks include pre-treatment and stabilisation of seaweed biomass for 
+transportation and storage, long-term storage (weeks to months) to extend the processing window, and 
+recovery of valuable side streams from dripping losses. A long-term storage and carbon content preservation 
+was conducted using sulphuric, formic, and acetic acid. They all effectively prevented microbial degradation 
+over nine months, with sulphuric acid at pH 2.9 giving the best results. This treatment reduced ash content 
+and increased theoretical carbon availability by up to 10% per tonne of wet biomass as compared with other 
+types of acid. Biological preservation using the organic acid –producing inoculum achieved stable storage 
+under mild, non-sterile conditions. Effective acidification occurred only when mannitol was added, indicating 
+that fermentation depended on available carbon substrates. Carbon retention remained high but was 
+slightly lower than in chemically preserved samples. Together, the results show that both preservation 
+methods can stabilise seaweed biomass, with chemical acidification offering higher efficiency and biological 
+fermentation representing a sustainable alternative.
+3.4.1 Pre-processing for biochar production 
+Acid preservation reliably inhibits microbial growth, which is the primary source of quality loss, but will affect 
+many of the quality parameters of the biomass. Targeting biochar production rather than food application 
+changes the desired quality parameters. This means that optimum storage conditions for biomass intended 
+for biochar production can’t be inferred from existing literature, and new experiments had to be designed 
+and performed. In preparation of biomass for biochar production, the main quality parameter desired is the 
+dry matter content of the biomass, as well as carbon and ash contents of the solid fraction. Preservation in 
+SCS JIP is therefore an adaptation of established method to a new application. In this project, we tested a 
+three acid types and pH levels commonly applied to preserving the seaweed as means to stabilize and 
+improve the qualities of seaweed as a raw material for biochar production.
+Figure 7 Carbon content of stored biomass as kg of elemental carbon per tonne of wet weight of starting 
+biomass. Sulfuric, formic and acetic acid were selected as preservatives.
+Of the three preservation conditions, the lowest pH (2.9) preservation with sulfuric acid appeared to be the 
+most promising. The drop in ash content was the fastest and most pronounced for storage in sulfuric acid, 
+resulting in biomass with a higher theoretical maximum of available carbon per tonne. Sulfuric acid 
+treatment, especially in the 1 –3-month window, is the best treatment, as it’s the cheapest, increases the 
+
+
+--- p23 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+22 of 52
+relative carbon content, reduces the ash content, and results in a biomass with up to 10% more carbon 
+content per tonne wet weight. In conclusion, acid preservation was shown to be a reliable method for 
+extending the processing window for cultivated seaweed biomass at the bench scale. All three acids showed
+good antimicrobial effects and protected the biomass from undesired fermentation. 
+3.4.2 Recovery of side streams 
+Recovery of compounds such as laminarin, fucoidan, polyphenols, and mannitol could improve overall 
+process economics and generate valuable products from what is considered a waste stream. To obtain an 
+estimate of the potential content of key value streams (proteins, laminarin, fucoidan, and polyphenols) the 
+liquid fractions from samples stored for six months under each acid treatment were fractionated by 
+ultrafiltration. Bench scale experiments on recovery of side streams have shown that the exudate carries
+significant amounts of valuable biochemical components. The study was very preliminary and warrants 
+extensive further research on method development and quality of recovered protein and polysaccharides.
+The calculated potential yields indicate that recovery of polysaccharides and protein from exudate can be a 
+factor in determining the process economics. 
+3.4.3 Bench scale microbial preservation of seaweed
+The microbial preservation tests using PIG 400 showed that microbial acidification is highly dependent on 
+upstream processes and the available fermentable carbon sources. Biomass was stored in conditions that 
+left too little mannitol to sustain efficient acid production, resulting in only minor pH reduction. When 
+mannitol was added, rapid acidification to pH 3.8 was achieved and maintained, demonstrating that the 
+bacteria in the inoculum were active and capable of driving fermentation under mild, non-sterile conditions. 
+Overall, carbon preservation in the biologically acidified biomass remained good, but slightly lower than in 
+the acid-preserved treatments, likely due to partial transfer of soluble carbon compounds to the liquid 
+phase. Based on the samples of biomass treated with the ensilaging agent in the presence of additional 
+mannitol, the microbial preservation route holds promise as the microbial activity dropped the pH to 
+relevant levels and within a relatively short time. Unfortunately, due to the low mannitol content we were 
+not able to obtain data on the carbon balance associated with microbial metabolism and its impact on the 
+biomass.
+3.5 Biochar made from seaweed biomass 
+Biochar is an efficient and comparably cheap option for carbon storage, which has gained increasing 
+popularity in recent years due to the possibility of carbon sink certification. The classic feedstock for biochar 
+production is wood, which yields beneficial properties such as a high carbon content and a high surface area. 
+However, a fast-developing biochar market and large-scale consumers of woody biochar (metal industry) 
+necessitate alternative feedstocks in biochar production. Aquatic feedstocks, such as seaweed, have a high 
+potential, as they, to a much lesser extent, compete with food and feed production as well as with alternative 
+area use. On the European Biochar Certificate (EBC) positive list of permissible biomasses for the production 
+of biochar18, feedstock from vegetal marine biomass is listed (ID: W-02 Aquatic plants and algae), meaning 
+that it is eligible for a variety of applications.
+18 positivlist_en_2022_1_V10_1
+
+--- p24 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+23 of 52
+3.5.1 Seaweed biochar - composition
+Due to the high ash content of the feedstock, an increase in production temperature does not lead to a 
+relative increase in carbon content, as is the case for woody feedstocks. Hence, a lower pyrolysis 
+temperature was selected as it is more economical. Its high moisture and ash content result in lower biochar 
+yields and higher energy demands for drying and handling. 
+The main characteristics of seaweed biochar are:
+Seaweed biochar has a comparably high mass yield, which is due to the high ash content.
+The carbon content and fixed carbon are considerably lower than in woody biochar, reflecting the 
+mineral-rich nature of the feedstock.
+Nonetheless, the low H/C and O/C molar ratios indicate high chemical stability, which meets the 
+threshold for carbon dioxide removal (CDR) certification.
+Elemental analysis revealed a very high content of Cl and elevated Br, which are typical of marine 
+biomass but may limit the biochar's suitability for soil applications due to potential phytotoxicity or 
+salinity issues.
+3.5.2 Seaweed biochar tested for soil application
+To create carbon sinks from seaweed biochar, a permanent storage option is desired. There are several 
+approved biochar carbon sinks, such as soil amendment or concrete. Whereas adding biochar to concrete 
+only serves the purpose of carbon sequestration (without expected improvement of concrete properties), 
+adding biochar (or biochar-based substrates) to the soil may have other benefits, such as improved soil 
+fertility and plant growth. However, these effects have been shown for woody biochar with its large surface 
+area and high carbon content. There is little experience using seaweed biochar in planting experiments.
+Two sets of planting trials were executed as part of this project: a large- scale greenhouse trial at Mære 
+landbruksskole and a smaller climate chamber trial at SINTEF Energy, comparing plant growth and crop yield 
+to a reference. The climate chamber trial was conducted to investigate further the reasons for the poor plant 
+performance observed in the greenhouse tests, with a particular focus on the role of salinity. 
+The following conclusions are drawn from these tests:
+The addition of unwashed seaweed biochar had a strong phytotoxic effect on radish, with severely 
+reduced leaf biomass and nearly complete inhibition of root development.
+Artificial salt addition (at levels corresponding to estimated salt content in biochar) reduced plant 
+growth only moderately and did not reproduce the strong negative effect of seaweed biochar.
+Woody biochar (EBC-certified), with and without added salt, did not significantly impact plant growth 
+compared to the control.
+Washing the seaweed biochar after pyrolysis fully mitigated the phytotoxic effect and resulted in the 
+highest radish yield across all treatments.
+The results indicate that the negative impact of seaweed biochar cannot be explained by salinity 
+alone. Other factors, such as organic residues or unknown inhibitory compounds in the unwashed 
+material, may contribute to phytotoxicity.
+The root biomass was generally low compared to the leaf biomass in all treatments, likely due to the 
+high plant density per pot. This does not affect the relative comparison of treatments, which was the 
+primary objective of the trial.
+
+--- p25 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+24 of 52
+Based on these results, post-treatment of seaweed biochar (e.g. washing) is essential to reduce phytotoxic 
+effects and unlock its potential for soil application. Further research is needed to identify the exact causes 
+of growth inhibition and optimise biochar treatment protocols.
+Recommendations for further research and development into seaweed biochar and potential 
+applications:
+Explore non-agronomic applications for seaweed biochar: Due to its chemical stability and mineral-
+rich profile, use in concrete, asphalt, or bricks may be more viable than soil application. These 
+applications unlock carbon credit potential while avoiding phytotoxicity issues. To work with partners 
+in the construction and materials sector to assess performance and acceptance criteria for biochar 
+integration is thus recommended.
+Utilise residues instead of fresh seaweed for biochar production: To improve environmental 
+performance and reduce emissions associated with harvest, logistics, and drying, it is recommended 
+to source seaweed side streams such as processing residues from other seaweed products. This 
+supports cascading use principles and improves allocation of environmental impacts across product 
+systems.
+Implement efficient drying strategies: Drying is a major energy bottleneck in seaweed biochar 
+production. Future systems should prioritise low temperature drying using waste heat and 
+integration with industrial processes that produce surplus thermal energy.
+Investigate targeted washing or purification methods: Simple rinsing before pyrolysis is insufficient. 
+Post-pyrolysis washing shows clear benefits and should be developed into a scalable, resource-
+efficient treatment step.
+Conduct techno-economic and lifecycle assessments: To support decision-making and 
+commercialisation, detailed LCA and TEA models should be developed, reflecting realistic processing 
+steps, transport logistics, and multiple use cases (e.g., soil vs. materials).
+3.6 Environmental Impact and Biodiversity Monitoring
+Seaweed farms placed in the open sea will interact with the environment, and it is essential to monitor 
+both the positive and potential negative impacts. The Aquaculture Act regulates macroalgae cultivation in 
+Norway (Akvakulturloven), which mandates “environmentally sound practices.” In the aquaculture 
+licensing process, the Storflua kelp farm was granted “Permit for activities under the Pollution Control Act” 
+by the County Governor of Trøndelag in 2023. 
+Table 3 Overview of potential environmental impacts (both positive and negative) of macroalgae 
+cultivation. 
+Nutrient uptake
+Macroalgae absorbs 
+nutrients from surrounding 
+reducing nutrient load in 
+eutrophic coastal areas and 
+lead to reduced 
+phytoplankton growth
+Release of 
+POC/DOC carbon sink, taking up 
+carbon dioxide from the organic overload on sea 
+
+--- p26 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+25 of 52
+water and permanently 
+removing some carbon from 
+the cycle by natural 
+processes 
+fauna and sediment chemistry
+local biodiversity, aiding 
+species dispersal, and 
+have lost their natural 
+habitats.
+facilitate the spread of alien 
+species, spread of 
+disease/parasites, causing 
+-scale impacts 
+on marine ecosystems
+Regional and irreversible 
+material macroalgae
+Regional and irreversible 
+pH increase
+Kelp photosynthesis 
+increases seawater pH, 
+(phytoplankton, eelgrass beds) 
+SCS JIP has investigated effects associated with the release of particulate organic matter, nutrient uptake 
+and a limited study on the role of the Storflua cultivation rig as a temporary habitat. The focus has been on 
+local effects associated to above mentioned.
+3.6.1 Baseline Study
+A baseline study was conducted September 2023 before installing the sea farm and initiating seaweed 
+cultivation to document the biodiversity and overall environmental status before intervention. Results from 
+the baseline study of benthic fauna gave ‘very good’ quality status according to the WFD classification 
+system19, and the benthic biodiversity was very high at all test sites. 
+These results were as expected, since Storflua is in a region of Norway with high species diversity for benthic 
+infauna. The coarse sediment type, mainly consisting of sand and shell fragments, also supports species-rich 
+benthic communities. The high permeability of larger sediment grains and coarse shell sand can enhance 
+water flow and oxygen penetration, which benefits most benthic species. 
+3.6.2 Monitoring
+The monitoring program used at Storflua is summarised in Table 4. The environmental impact of kelp 
+cultivation depends on farm size and production volumes; however, Norway has no standardised monitoring 
+program for macroalgae cultivation.
+19 The WFD classification system refers to the Water Framework Directive (WFD) of the European Union, which establishes a 
+framework for the assessment and classification of surface and groundwater bodies in terms of their ecological and chemical status. 
+It is a core part of environmental monitoring and water management across Europe.
+
+--- p27 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+26 of 52
+Table 4 Monitoring program at Storflua Kelp Farm, designed by NIVA and SINTEF Ocean. The baseline 
+study (benthic fauna and sediment, and water samples for eDNA) was conducted in September 2023, 
+and the follow-up survey in May and June 2025.
+Habitat Survey type Prior to 
+deployment
+ROV survey of the 
+Around anchor 
+point (Åkerblå 
+2023) 
+Below the kelp 
+farm (NIVA, Sept. 
+2023)
+Benthic survey
+Sampling for 
+sediment and 
+benthic fauna near 
+kelp farm
+Sampling for 
+sediment and 
+benthic fauna near 
+kelp farm
+Kelp farm as 
+temporary habitat Biodiversity study
+eDNA sampling 
+(water) near kelp 
+farm and near 
+natural kelp forest
+eDNA sampling 
+(water) near kelp 
+farm and near 
+natural kelp forest
+epifauna
+eDNA sampling (water) 
+near kelp farm and near 
+natural kelp forest
+underwater cameras, 
+Water masses
+Desk top study:
+uptake
+Please note that the monitoring scheme initially designed for scaling Storflua assuming the sea farm would 
+produce biomass on a much larger scale, categorizing it as a ‘large’ kelp farm (10,000 to 30,000t/year). Due 
+to reasons explained in this report, volumes were not scaled, and the biomass production for R&D purposes 
+was in the range of 15 – 30t in 2024, therefor the Storflua kelp farm is in the category of a ‘small’ kelp farm 
+(30 – 300t/year).
+If the farm eventually increases production and moves into the category of ‘medium’ or ‘large,’ the results 
+from the second benthic survey would be very interesting for comparing the ecological status of benthic 
+fauna at a reference point (baseline), at small-scale production, and at large-scale production. 
+3.6.3 Environmental interactions 
+Nutrient uptake
+At present, the Storflua kelp farm covers about 20 hectares and has a permit for growing 800t kelp (wet 
+weight) per year (40t per hectare), corresponding to 80-20t dry weight (4-6t per hectar) assuming that dry 
+weight is approximately 10-15 % of wet weight20. Assuming that macroalgae tissue typically contains 1-4 % 
+20 Modelling seasonal growth and composition of the kelp Saccharina latissima | Journal of Applied Phycology
+
+--- p28 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+27 of 52
+N and 0.2-0.6 % P of dry weight21, every 1t of dry weight seaweed harvested will remove about 20-40 kg of 
+N and 2-6 kg of P permanently from the water column. Harvesting 800t of kelp wet weight at Storflua would 
+consequently theoretically remove 1600-4800 kg nitrogen and 160-720 kg phosphorus (per hectare: 80-240 
+kg N, 8-36 kg P). 
+Regarding competition with microalgae the overall conclusion from NIVAs desktop study was that kelp 
+farming does not negatively affect phytoplankton because kelp is outcompeted for nutrients, regardless of 
+farm sizes. The conclusion applied to sugar kelp, and likely also to other large brown algae, but the authors 
+emphasize that further studies are needed for other algal groups. In a risk assessment of macroalgae 
+cultivation and environmental impact, Norderhaug et al. concluded that the risk associated with uptake of 
+nutrients (competition with microalgae), shading effect and effect of particulate organic matter on the 
+seafloor was small, because the potential effect is both local and reversible22
+3.6.4 Kelp farm as temporary habitat
+Through traditional sampling, NIVA find that fish species diversity and abundance is lower at kelp farm sites 
+compared to natural kelp forest control sites, instead it is more similar to pelagic control sites. The lumpfish 
+was the only fish species present at the Storflua kelp farm. Previous studies and current studies show that 
+this may be the only relevant fish species present in Norwegian kelp farms from a nature-positive 
+perspective. This aligns with previous findings that kelp farms may not replicate the ecological complexity of 
+natural blue forest habitats23 24
+It should be recognized that the Storflua site was very limited in extent, biomass of kelp and that its 
+cultivation set up is vertical (compared to previous studies on near coastal horizontal sea farms) which may 
+have contributed to poor shelter for fishes and insufficient prey. In addition, its exposed location far from 
+coast probably hinders the migration of many benthic fish species. Moreover, caution should be taken in 
+the interpretation of the results due to them only representing a pre-harvest time without representing a 
+late-summer or post-harvest period.
+The presence of alien species requires action to define guidelines (like Wilding et al., 202125) that identify 
+their impacts to limit their colonisation and spread. Regular cleaning of structures may be effective in 
+controlling marine alien species at kelp farms, although this was not tested herein. Actions such as these 
+could be deemed as a nature positive action that if applied broadly enough to multiple industries and 
+species, might aid the achievement of international biodiversity targets under the Kunming–Montreal 
+Global Biodiversity Framework or national ones e.g. Norway’s ‘Ocean Management Plan’26.
+3.6.4.1 Environmental impacts – main conclusions
+The Storflua kelp farm was found to pose no environmental risk, but also no clear ecological benefit, for the 
+ecosystems investigated. It is not likely that the nutrient uptake from kelp cultivation at Storflua will 
+outcompete the local phytoplankton. The benthic fauna remained stable and habitat provisioning was 
+limited; however, the presence of a marine alien species can be considered a serious concern and future 
+monitoring and research at Storflua is recommended to focus on the knowledge gap related to the spread 
+of species, including alien species, microorganisms and diseases, and genes. These findings also underscore 
+21 The nitrogen bioextraction potential of nearshore Saccharina latissima cultivation and harvest in the Western Gulf of Maine | Journal of Applied 
+Phycology
+22 Miljøpåvirkning fra dyrking av makroalger | Institute of Marine Research
+23 Environmental impact of kelp (Saccharina latissima) aquaculture - ScienceDirect
+24 Species distribution and habitat exploitation of fauna associated with kelp (Laminaria Hyperborea) along the Norwegian Coast | Journal of the 
+Marine Biological Association of the United Kingdom | Cambridge Core
+25 Wilding_et_al_2021_-NE_Seaweed-aquaculture-and-mechanical-harvesting.pdf
+26 Meld. St. 21 (2023–2024) - regjeringen.no
+
+--- p29 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+28 of 52
+the importance of site-specific assessments and the need for continued monitoring and research to guide 
+sustainable macroalgae cultivation in Norway. 
+3.6.5 Ecosystem services – SINMOD
+atmosphere, contributing to climate change models. When cultivating in the ocean, conditions shift very 
+quickly, like currents, light, temperature, and phytoplankton blooms that absorb all the nutrients. It is 
+impossible to measure all these variables, but we need to quantify these data to assess CO 2 removal. We 
+thus use a dynamic ocean model, the SINMOD framework, that can inform us about the amount of CO 2
+removed, biomass produced, the increase in pH, and environmental interactions, among other factors.
+Furthermore, the complete carbon uptake and sequestration, as well as the large-scale environmental 
+interactions, of the farm can only be quantified appropriately by upscaling calculations. SINMOD couples the 
+most important processes shown in the in addition to the physical environment (currents, S, T); nutrients, 
+light and ecosystem interactions through a basic food web model; kelp growth, composition, and biomass 
+through a kelp growth model; the ocean carbon and oxygen system through a carbon module, including 
+ocean-atmosphere CO
+2 exchange.
+pH of the water.
+When seaweed grows through photosynthesis, removing CO 2, it leads to an increased pH, thus having a 
+positive impact on ocean acidification. However, this effect seems to be mainly local (Fig. 8, image to the 
+left) for a farm the size of the one a Storflua, though local depends on one’s point of view: each pixel in Fig. 
+8 left represents an area of 160x160 m. Moreover, pH increases with production volumes (Fig. 8, to the 
+right). These changes in alkalinityare counteracting “ocean acidification".Larger scale simulations have been 
+made, indicating that production of a 1 million t per year magnitude might have regional impacts. 
+     
+Figure 8  Effects of seaweed cultivation on the pCO 2 in and around the farm at Storflua (left) and on the 
+pH in three different biomass production scenarios of 150, 500 and 1,500 tonnes biomass per year (right).
+
+
+--- p30 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+29 of 52
+Simultaneously, field and laboratory trials have been conducted as part of a PhD on the quantification of 
+marine CDR from cultivation. A possible low-cost, low-emission solution to store the seaweed carbon is to 
+deposit freshly harvested, fully grown seaweed in deep-sea trenches outside the continental shelf. Initially, 
+the project was planned to study the technological challenges associated with sinking as a solution, including 
+the technologies that needed to be developed and tested in situ, as well as measures to mitigate possible 
+risks of harmful effects on the ecosystem. Due to the highly unknown effects on deep-sea ecosystems, the 
+active sinking of kelp biomass was precluded from the project, and the focus shifted to quantifying only the 
+passive CDR. The project thus includes the evaluation of the fate of seaweed released and deposited 
+naturally during farming (DOC, POC, DIC and RDOC).
+3.7 Passive CDR during cultivation 
+The role of macroalgae as natural sinks for carbon dioxide (CO 2) has long been recognised, and interest in 
+climate-mitigating solutions from seaweed cultivation is quickly rising. Kelp forests, seaweed, seagrass 
+meadows, and tidal marshes and swamps are marine ecosystems in Norway that absorb and store carbon. 
+The sediments on the seafloor represent the largest marine reservoir of organic carbon. The Norwegian 
+Institute for Water Research (NIVA) estimates that coastal areas within 12 nautical miles from the baseline 
+store approximately 137 million tonnes of carbon in the top 25 centimetres of the seafloor27. 
+Erosion of biomass provides natural avenues for carbon sequestration at sea (Figure 9). POC and DOC losses 
+provide a continuous source for carbon deposition, burial, or further breakdown into the recalcitrant RDOC, 
+which is crucial for environmental impact assessments and carbon accounting methodologies. Neves et al. 
+(2025)28 provides valuable data for future research on macroalgae cultivation and its contribution to global 
+carbon mitigation efforts. 
+Figure 9 Simplified schematic of the ocean carbon(ate) system and how seaweed cultures interact with it.
+27 https://www.regjeringen.no/contentassets/20944f0c5bf14bd5b5112ae8aa08e853/no/sved/12.pdf
+28 Neves L., Broch O.J., Smeby K., Johnsen G, Ardelan M.V., Skjermo J. 2025. Carbon uptake and losses to particulate and dissolved organic pools in 
+cultivated Saccharina latissima from two deployment times. Science of The Total Environment, Volume 982
+
+
+--- p31 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+30 of 52
+While the harvested seaweed biomass accounts for the largest share of CO2 uptake, RDOC and sedimentary 
+carbon still remain relevant pools to consider for carbon project pathways. There are different methodology 
+options for the use of harvested biomass, but no published methodology for certifying the activities of the 
+seaweed farm itself (i.e., passive carbon pathways). 
+3.7.1 Seaweed Farming as a Blue Carbon Project
+With the growing momentum for Blue Carbon projects, which are highly sought after in the voluntary carbon 
+market, several organisations have collaborated with major standards, such as the Verified Carbon Standard 
+(VCS) and the Gold Standard, to develop seaweed farming methodologies in recent years. As of now (2026), 
+there is no published full methodology. However, standards are increasingly establishing the necessary 
+infrastructure to publish methodologies, including working groups and industry initiatives (see Verified 
+Carbon Standard - Verra). Furthermore, newer standards like Social Carbon, which specialise in nature-based 
+methodologies, could become significant players due to their more agile processes. 
+When that’s said, there are currently two VERRA methodologies under development for seaweed 
+cultivation, including passive marine CDR:
+Methodology for Carbon Removals Through Seaweed Aquaculture 
+Methodology Framework for Seaweed Carbon Projects 
+Developing a methodology requires a thorough quantification of carbon removals from key pools and the 
+associated fluxes with seaweed cultivation, particularly focusing on dissolved organic carbon and carbon 
+storage in ocean floor sediments. Although the literature has reached a consensus that seaweed farming 
+has potential for climate change mitigation through passive carbon pathways, for it to be recognised as a 
+viable carbon project type that properly values these passive sequestration pathways, there are still some 
+gaps to address, despite significant progress made through SCS JIP research.
+The passive CDR has been thoroughly investigated in a PhD-project within the SCS JIP, delivering three 
+papers:
+1. Neves L., Broch O.J., Smeby K., Johnsen G, Ardelan M.V., Skjermo J. 2025. Carbon uptake and losses 
+to particulate and dissolved organic pools in cultivated Saccharina latissima from two deployment 
+times. Science of The Total Environment, Volume 982.
+2. Neves L., Aker S., Skjermo J. and Ardelan M.V.: New insights on the production, biodegradation and 
+characterization of organic carbon from cultivated Saccharina latissima in Norway (manuscript)  
+3. Neves L., Brunsvik A., Skjermo J. and Ardelan M.V.: Production of recalcitrant dissolved organic 
+carbon (RDOC) in a seaweed farm in Norway, with implications for carbon sequestration 
+(manuscript)
+The main conclusions from this workFeil! Bokmerke er ikke definert. are
+Macroalgae farming can contribute to natural carbon sequestration processes during the grow-out 
+phase at sea through the erosional production of particulate (POC) and dissolved organic carbon 
+(DOC). Both POC and DOC may be broken down and converted to recalcitrant dissolved organic 
+carbon (RDOC), contributing to long-term sequestration, yet further research is needed to assess its 
+permanence in the marine ecosystem. New data is provided for DOC release from cultivated 
+Saccharina latissima, with 29% of fixed carbon being released from kelp deployed in the autumn and 
+12% from kelp deployed in the winter, before the progression of bryozoan biofouling. The effect of 
+bryozoan biofouling on DOC release needs further study, along with more seasonal DOC release data. 
+POC and DOC losses depend on seedlings deployment and biomass harvest times. For each tonne of 
+kelp harvested in April, June and July, 8, 18 and 28 kg C have been lost to the environment, 
+
+--- p32 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+31 of 52
+respectively. These findings encourage further investigation into the dynamics and 
+characterization of POC, DOC and RDOC in marine environments, to assess their contribution to 
+marine biogeochemical cycles and long-term impacts on carbon sequestration. 
+Future research should focus on quantifying the contribution of macroalgae farming to natural 
+carbon capture, utilisation and storage (CCUS) processes and optimising farming practices to enhance 
+carbon capture efficiency. A multi-purpose approach to macroalgae farming is recommended to 
+make use of opportunities in multiple target markets, where techniques such as partial harvesting of 
+the farm or coppicing (i.e. cutting the sporophytes above the meristem) of the kelp in April - May for 
+e.g. food use may be applied, leaving the remining kelp for further growth into larger amounts of 
+biomass for harvest in June-July for use in production of feed, bio-stimulants, chemicals or CDR 
+products. 
+For seaweed farming as a viable blue carbon project type that puts a value on passive marine sequestration 
+pathways, some gaps remain despite valuable advancements through ongoing SCS JIP research on DOC/ 
+RDOC measurements and modelling. Establishing seaweed cultivation as a high-quality, reliable means for 
+permanent carbon sequestration will require further research into marine CDR and related MRV – and it is 
+critical quantifying the passive CDR and its permanence in a scientifically robust manner to enable 
+methodology development.
+3.7.2 SouthPole on seaweed CDR
+In a feasibility assessment provided by SouthPole29 it was estimated that a sea farm of 10,000 ha could add 
+a gross carbon sequestration of 10,600 tonnes CO2e/year if including sedimentary carbon to the total carbon 
+budget. None of the SouthPole assessments indicated that dissolved organic carbon (DOC) and sedimentary 
+carbon are sufficient to create net sequestration on their own but would need to be combined with other 
+pathways, such as the use of seaweed as biochar. However, continued research will contribute to the 
+understanding of the passive CDR pathway, which has the potential to add to the total carbon budget of 
+seaweed CDR projects when documented and verified.
+SouthPole also calculated a scenario of 1 million tonnes of biomass, if included in a project that is already a 
+net carbon sink, the additional carbon stored in sediments could add to the value of a carbon asset as much 
+as €318,000 to €742,000 per year if sold as European blue carbon credits. However, the current SCS JIP Scope 
+does not cover a detailed assessment of burial into sediments, nor is there existing methodologies to certify
+this CDR contribution.
+Some ICROA-endorsed Standards (e.g., Puro.earth, Isometric) are moving towards an LCA quantification 
+approach for carbon, which may facilitate a more holistic approach to quantifying carbon in the full seaweed 
+value chain. E.g. accounting for the carbon benefits from RDOC and sediment burial within a biochar or 
+bioplastics accounting approach). Note that this is in line with mentions in the reviewed literature by 
+Hasselström & Thomas
+30  who suggest integrated conceptual expressions, yet, subject to further evaluation 
+of e.g. allocation details. 
+In order to quantify the full net carbon sequestration potential of the seaweed value chain through 
+integration of both pathways (passive and active CDR) it would currently necessitate separate application of 
+methodologies under separate (or potentially combined) projects, as long as processes for ensuring that no 
+double counting takes place are established. 
+29 https://www.southpole.com/about-us
+30 A Critical Review of The Life Cycle Climate Impact in Seaweed Value Chains To Support Carbon Accounting and Blue Carbon Financing | PDF | Life 
+Cycle Assessment | Carbon Sequestration
+
+--- p33 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+32 of 52
+3.8 Monitoring, Reporting and Verification
+SouthPole also provided an assessment of the monitoring, reporting, and verification (MRV) of seaweed 
+CDR. All carbon dioxide (CO 2) removals need to be stored but different storage methods vary in their 
+susceptibility to releasing GHGs back into the atmosphere. When verifying and issuing carbon credits, 
+permanence is crucial, especially for nature-based projects, as a fundamental requirement of the ICVCM 
+Core Carbon Principles, which represent industry best practices. MRV is therefore essential to demonstrate 
+that the project design functions as intended and that all claims made by the project can be substantiated 
+and verified. Moreover, MRV is a key component of any methodology and is essential for determining the 
+quantification approach of carbon removals and appropriate and adequate data sources. 
+While the permanence of recalcitrant and ultra-recalcitrant categories of DOC is considered reliable, risks of 
+reversal of different organic and inorganic carbon sinks, as well as their interaction with microbial processes, 
+are location-specific and changes in different ocean temperatures and chemistry and needs to be addressed 
+sufficiently in a subsequent project phase.
+SouthPole Conclusion
+Generally, RDOC and sedimentary carbon can be considered long-lasting sequestration by seaweed.
+MRV processes for both RDOC and sediment burial are currently resource-intensive and lack 
+sufficient consensus on widely applicable protocols, necessitating further investigation into proxies, 
+models, and approaches to minimum viable representation of parameters that influence the 
+amounts in SSRs 
+RDOC and sedimentary carbon can be considered long-lasting, but robust methods for traceability 
+and risk assessment are lacking. 
+Complexity in marine environments: transboundary movement of carbon presents substantial 
+challenges for carbon accounting, necessitating new guidelines and governance frameworks to 
+manage these carbon stocks effectively 
+While the significance of each carbon pool will depend on location and farm specifics, all pools will 
+still need to be quantified as part of the methodology development process for seaweed farming.
+The current SCS project scope does not include a detailed assessment of burial into sediments,
+approximations are made only via fallout. 
+Moderate confidence that some of this particulate carbon ends up in long-term storage in the ocean 
+and seabed.
+Yet, low confidence about the final destination of seaweed-derived dissolved carbon and its 
+longevity.
+Emerging databases and models for sedimentary carbon (see e.g. MAREANO map) and scientific 
+advancements using eDNA sequencing offer potential solutions for the identified gaps.
+Key recommendations for enabling seaweed farming carbon projects in the voluntary market:
+To address the highlighted gaps in the current scope of SCS (mCDR) work, in particular around sediment 
+burial, minimum viable options for MRV (RDOC and burial) and thresholds or ranges for permanence claims 
+for different marine conditions and farm types (scalability of methodology application in mind). Incl. The 
+development of risk assessment tools, and exploration of the feasibility of ‘shortcuts’, considering scientific 
+advancements for sampling and modelling (eDNA and/or isotope data, etc.).
+
+--- p34 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+33 of 52
+3.9 Life Cycle Assessment
+A complete Life Cycle Assessment (LCA) is a criterion for qualifying and registering a project under the 
+Puro.earth Framework and Biochar Methodology. Based on the project activities performed in the SCS value 
+chain, all emissions have been accounted for, and an overall Life Cycle Assessment (LCA) was conducted to 
+evaluate the potential for carbon removal with the current project design. Certification pathways for 
+certified carbon removals have been identified. Currently, the SCS project activity is conditionally eligible 
+under the biochar methodology. The SouthPole assessment concludes that the SCS project design can be 
+fully eligible under the Puro.earth Biochar methodology if all the eligibility criteria are met in the project 
+design. 
+Although there are several benefits to farming biomass in the sea, there are also some drawbacks with 
+today’s methods, which are evident in the resource-intensive operations required to farm in exposed 
+conditions and process the seaweed. The SCS project LCA has identified value chain emission hotspots and 
+offers concrete recommendations for improvements. 
+3.9.1 Value chain emissions
+The SCS project LCA examined the potential for carbon dioxide removal (CDR) using biochar produced from 
+cultivated seaweed biomass harvested from a seaweed farm in Frohavet, outside Frøya, Norway. 
+Please note that these figures are based on estimates provided by the data providers. The production 
+volumes of 500 tonnes of seaweed (fresh weight) per year at the respective farms which is assumed in this 
+study, as well as the subsequent large-scale production of seaweed biochar, have not yet been 
+demonstrated.
+Zooming in on the biomass to biochar production, Figure 10 shows the CO 2 sequestered in 1kg of biochar 
+compared to the emissions of producing it:
+Figure 10  Net CO2 uptake and emissions from the different parts of the seaweed biochar value chain. See 
+section 3.10.1.2 for the LCA breakdown of annual emissions from the farm and operations at Storflua 
+(farming).
+
+
+--- p35 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+34 of 52
+A simplified energy balance indicates that the pyrolysis of seaweed can theoretically be self-sustaining if the 
+moisture content is sufficiently reduced before entering the reactor. Pyrolysis is therefore not included in 
+the LCA. However, real-world inefficiencies, including energy losses during drying and pyrolysis, must be 
+assessed and accounted for before industrial scaling.
+Since there is no established methodology for passive CDR from seaweed cultivation it is challenging to 
+accurately estimate the total carbon potential of a seaweed farm project and the mCDR contribution is 
+therefore excluded in the LCA. Still, we have provided new data on this contribution in this project. 
+Therefore, there is a need for updated LCA’s in the future, when this contribution is acknowledged.
+3.9.1.1 Farming: Seafarm design, operations and logistics for offshore cultivation 
+The seaweed farm at Storflua (locality number 45189) is a state-of-the-art facility designed for farming in 
+offshore conditions. Offshore farming can enhance seaweed yield and scalability, but it also necessitates 
+robust infrastructure to withstand the challenging offshore environment. For a project with carbon 
+sequestration as the main objective, SCS now has data showing that sea farm design and logistics 
+significantly impact the LCA, which is hard to mitigate in the short term, even with high-volume production 
+and increased CDR, especially without available vessels operating on alternative energy sources other than 
+diesel. Still, there is a potential for scaling up the seaweed industry in Norway if cost-efficient sea farms, 
+more mechanised and automated methods for operating the seaweed farms are developed, and, from a 
+CDR perspective, emissions related to the design and materials are considered.
+The LCA analysis reveals that the GHG impact of the Storflua farm infrastructure amounts to 14,920 kg CO2e 
+per year. Components made from steel accounted for 70% of these emissions, while lines and buoys 
+contributed 30% of the emissions from the farm infrastructure. Note that some of the buoys also contain 
+steel parts, which are the main contributor to their associated emissions.
+3.9.1.2 LCA breakdown of annual emissions from the farm and operations at Storflua
+The LCA breakdown of annual emissions from the farm and operations at Storflua highlights the emissions 
+of the sea farm itself (material use) (Figure 11). It includes the emissions from the installation of the 
+infrastructure, as well as related vessel use. The equipment and diesel consumption for installing the farm 
+have been spread over the respective lifetime of the equipment (according to certification). Whereas 
+logistics related to the deployment and harvest of seaweed are an annual event.
+The overview of the yearly emissions from infrastructure at the Storflua farm, measured in kg CO 2
+equivalents, highlights the need to rethink seafarm design, material use, and logistics. Here, the burden from 
+the installation phase is distributed over 10 years, aligning with the expected lifetime of most farm 
+equipment (excluding anchors and chains) and the anticipated replacement of these components. The 
+remaining vessel operations occur for each farming cycle, which is assumed to be once a year, and are 
+accounted for accordingly.
+
+--- p36 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+35 of 52
+Figure 11  Annual emissions from Storflua infrastructure and operations.
+3.9.2 LCA Conclusion
+Based on the SCS project LCA, the value chain must optimise and demonstrate carbon-negativity to generate 
+carbon credits from farmed seaweed. There is potential for optimisation throughout the value chain to 
+design for minimised CO2 emissions, thereby improving the potential for negative emissions.
+Regarding CO2 emissions, apparent hotspots in the seaweed CDR value chain are: 
+1) Material use in infrastructure associated with the seaweed farm
+2) Diesel consumption of vessels for deploying and harvesting the seaweed and 
+3) Energy consumption needed for drying the seaweed.
+Zero and low-emission vessels should be used to reduce the carbon footprint of future seaweed cultivation 
+operations. Diesel consumption from vessel operations is currently the most significant hotspot in the 
+seaweed biochar value chain. Switching from diesel-fuelled to electric work vessels for all operations can 
+reduce emissions by 63% at Storflua. The transition to electric work vessels in the aquaculture sector is 
+expected to occur in the short term, as the aquaculture industry in Norway is already transitioning to electric 
+and hybrid-electric vessels.
+Furthermore, anchors, mooring lines and other structural components constitute a significant share of the 
+total construction cost for a seaweed farm, by further developing the hydrodynamic models for seaweeds 
+cultivated on ropes or other substrates, more accurate and reliable estimates can be achieved, reducing 
+conservatism and contributing to more cost-efficient and less carbon-intensive design. The project has 
+addressed the latter steadily throughout its duration.
+The drying of seaweed biomass is currently a significant contributor to emissions in the value chain. The 
+drying process can be optimised through either sourcing energy from 100% renewable sources for drying or 
+
+
+--- p37 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+36 of 52
+by utilising excess heat from waste incineration plants, gas refineries, or other local industries. However, 
+new technical solutions and facilities for large-scale drying will require investments and time to develop.
+It is possible to generate negative emissions if a range of optimisation strategies is implemented (Figure 12). 
+The optimisation scenario for the biomass to biochar pathway is based on the following assumptions:
+All operations with work vessels and boats are electric (including stress-testing of the farm). 
+Assuming 100% renewable power has been sourced for all electric processes. 
+The seaweed is dried using excess heat from other industries, assuming no additional energy input is 
+needed for drying, but includes a transport stage by an electric boat. 
+GHG burdens and benefits from the pyrolysis process are assumed to be net zero.  
+We see that exposed cultivation has higher farming emissions, but if all the abovementioned optimisations 
+are implemented, biochar production has the potential to become carbon negative with the current farm 
+design at the near-shore farm. The exposed Storflua farm has the potential to become close to carbon 
+neutral. 
+Figure 12  The CO 2 uptake and emissions per kg biochar based on seaweed from exposed (offshore) and 
+near-shore farms when a scenario for optimisation is included. 
+Increasing production volumes and yield
+The focus should not only be on reducing emissions but also on increasing the yield of seaweed. Higher yields 
+will significantly impact the carbon balance, as the increased output of carbon capture and storage will help 
+shift the equation towards carbon negativity. Although no methodology currently exists for passive CDR 
+from seaweed cultivation, marine carbon removals (mCDR) are also expected to qualify as blue carbon 
+removals in the long term. 
+3.9.3 Recommended value-chain improvements towards carbon negativity
+The current value chain for offshore seaweed production and processing needs major changes to reduce 
+CO2 emissions. 
+-1,5 -1 -0,5 0 0,5 1 1,5
+Exposed 10kg/m
+Near-shore 5kg/m
+Kg CO2e
+CO2e uptake and emissions per kg biochar with optimized value-
+chains: Comparing seaweed sourced from the exposed and the near-
+shore farm
+Carbon sequestration Farming Pre-processing Drying Pyrolysis
+
+--- p38 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+37 of 52
+Five recommendations for optimising the value chain: 
+1) Using electric work vessels instead of diesel or petrol-fuelled ones will have the most considerable impact 
+on reducing value chain GHG emissions.
+2) Reducing the use of steel components can significantly reduce emissions related to the seafarm.
+a) Locating new seaweed farms in more sheltered areas could be a short-term solution to reducing the 
+carbon footprint of farming operations. 
+b) In the longer term, exploring alternative materials and sea farm designs that lower GHG emissions 
+and can withstand offshore conditions is essential. Additionally, there is an advantage to situating 
+farms in areas with hard bottom substrates, where mooring with bolts instead of anchors is possible. 
+However, it is important to acknowledge that obtaining a license for seaweed farming can be 
+challenging, and farmers often do not have the luxury of selecting their ideal locations.
+3) Ensure that the electricity mix used in energy-intensive processes, such as operating work vessels and 
+drying, is based on renewable energy sources, both in practice and on paper. 
+4) Although it is not one of the major contributors to the GHG-impact of seaweed biochar, the pre-
+processing by use of sulfuric acid to ensile seaweed biomass is still at an early stage, and one can assume 
+that there is room for improving the procedure
+5) Drying seaweed with a high-water content is energy intensive. 
+a) The best option would be to utilise excess energy from other industries. 
+b) The second-best option is to ensure the energy used for drying is entirely renewable. 
+c) To reduce energy use and transport costs, further work should also investigate possibilities for de-
+watering before the drying process. 
+Photo: SINTEF
+
+--- p39 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+38 of 52
+4 Discussion and final outlook to seaweed CDR
+The SCS JIP was initiated to investigate the technology development needed for CDR through seaweed 
+farming, oriented to offshore farming and opportunities for CO 2-offsetting. The project encompassed a 
+comprehensive range of activities to advance seaweed cultivation for CDR purposes. The project’s approach 
+has been methodical and multifaceted, focusing on several key aspects outlined below:
+1) Location Siting and Licensing: The project identified and secured a productive, accessible, and exposed 
+site suitable for large-scale seaweed farming. Licensing procedures were navigated to enable 
+operations at this optimal location.
+2) Sea Farm Design and Installation: A sea farm was designed and installed to withstand the challenging 
+conditions of the selected site, ensuring both survivability and high productivity.
+3) Operational Logistics: The logistics of seaweed farming were addressed, including the deployment of 
+seedlings and the harvesting of mature biomass, to facilitate efficient and reliable operations.
+4) Preprocessing and Long-Term Storage: Trials were conducted to develop preprocessing methods for
+long-term storage solutions aimed at preserving the carbon content in harvested seaweed, crucial for
+enabling a year-round supply of feedstock for subsequent pyrolysis into biochar.
+5) CDR Pathways:
+a) Marine CDR Alternative: The project investigated passive carbon removal through natural 
+fragmentation and leakage during seaweed cultivation, enabling some biomass to sink and 
+sequester carbon in the marine environment.
+b) Biochar Production: Harvested biomass was converted to biochar for soil amendment. This 
+pathway included verification of the biochar’s effects as a soil improver and carbon sink.
+6) Monitoring Environmental Impact: The project incorporated systematic studies of the environmental 
+impact resulting from seaweed farming, essential for scaling up industrial seaweed cultivation for CDR, 
+with a scope extending beyond the pursuit of carbon credits
+4.1 Further developing seaweed CDR 
+Overall, the CDR segment encompasses a range of project types, including biological, engineered, and hybrid 
+methods. Hence, SCS certification pathways are relevant for further development, and in general, large-scale 
+biomass production beyond terrestrial sources is highly sought after, strengthening the rationale for ocean-
+based biomass production for CDR purposes.
+Following SouthPole's feasibility assessments, the project team chose not to pursue developing a project 
+specific mCDR methodology due to both timeline constraints and the lack of acknowledged MRV technology 
+and methods. Instead, efforts supported Silvestrum Climate Associates31' ongoing methodology work. MRV 
+method development is essential since passive CDR also lacks substantiated durability data, a vital 
+prerequisite for accreditation 32. Continued research will help close the knowledge gaps and address MRV 
+challenges for mCDR. As the SCS concept evolves, prioritising methodology progress for mCDR is key. 
+31 Silvestrum Climate Associates | Climate
+32 A-Comprehensive-Program-to-Prove-or-Disprove-Marine-Carbon-Dioxide-Removal-Technologies-by-
+2030_FINAL.pdf
+
+--- p40 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+39 of 52
+It’s important to emphasise that the SCS is an R&D&I project. Marine CDR is nascent; biochar CDR is novel. 
+Technology, standards, and methodologies are under development. Seaweed cultivation as an ocean-based 
+carbon farming method is currently not included in the EU Carbon Removals and Carbon Farming (CRCF) 
+Regulation. However, both SCS CDR mechanisms are recognised as Carbon Removals and Carbon Farming -
+European Commission, and could be implemented in the future. 
+4.1.1 The state of CDR
+Around 7– -century from the atmosphere if 
+the world is to meet the 1.5°C Paris Agreement target.
+“The state of CDR - 2edition” (Smith et al., 2024)33 also shows that only a tiny fraction of all carbon dioxide 
+removals results from novel methods and highlights the need for innovation and scaling of new CDR 
+methods. It also underpins the significant and urgent need to develop new CDR technologies (Figure 13).
+Figure 13 Total CDR by conventional and novel CDR methods (copied from Smith et al., 2024)34.
+To advance seaweed CDR and create viable business opportunities it is necessary to address readiness to 
+scale, especially the regional value chain and infrastructure issues identified in the LCA and operations, along 
+with economic analysis of potential future business models.
+33 Executive-Summary-SoCDR-2Edition2024.pdf
+34 Smith, S. M., Geden, O., Gidden, M. J., Lamb, W. F., Nemet, G. F.,  Minx, J. C., Buck, H., Burke, J., Cox, E., Edwards, M. R., Fuss, S., Johnstone, I., 
+Müller-Hansen, F., Pongratz, J., Probst, B. S., Roe, S., Schenuit, F., Schulte, I., Vaughan, N. E. (eds.) The State of Carbon Dioxide Removal 2024 - 2nd 
+Edition. DOI 10.17605/OSF.IO/F85QJ (2024)  The State of Carbon Dioxide Removal
+
+
+--- p41 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+40 of 52
+4.1.2 Seaweed biomass for biochar 
+In 2023, more than 80,000 tonnes of biochar credits were issued in the VCM. Biochar credits comprise 90% 
+of all CDR credits sold on the voluntary carbon market, often in the form of offtake agreements, providing 
+predictability and derisking the scaling up for the producers. Moreover, the demand for biochar credits could 
+rise between 15-35 times in the by 2025 (SouthPole) highlighting its role as an important CDR technology 
+contributing to mitigating climate change in every CDR scenario to meet the Paris Agreement goals.
+BiCRS utilising seaweed biochar presents a novel and innovative approach to carbon sequestration, 
+combining nature-based solutions with technical conversion (Figure 14 BiCRS for soil applications (copied 
+from Energy Transitions Commission, 2022).). Biochar is currently a more mature solution and can facilitate 
+market access for seaweed biochar. Still, due to its nascent nature, the seaweed CDR and biomass-to-biochar 
+value chain needs to be optimised to reduce production costs and emissions and increase volumes and yield.
+High-volume biomass production requires improved efficiency and automated operations to lower the 
+production costs, key to enable scaling of both biomass and biochar production. Although BiCRS prices have 
+ranged between €100 -180 per credit in the last two years, today, the offshore cultivation BiCRS business 
+case is not profitable, due to the current high production costs and lack of certification. 
+Figure 14 BiCRS for soil applications (copied from Energy Transitions Commission, 2022)35.
+There is an opportunity in the short term to achieve certification using residuals for biochar production, and 
+also in near shore cultivation (Figure 12). Furthermore, investigating cascading processing methods for the 
+full utilisation of biomass and the extraction of high-value components before utilising the biomass residuals 
+for biochar production, can potentially improve the business case and enable diversification of the income 
+streams. The push towards net-zero industries, combined with expected growth in various market 
+opportunities for biomass and biomass components, indicate a need to investigate further how an industrial 
+35 Energy Transition Commission, 2022: Mind the Gap Report -Limiting Global Warming To 1.5°C | ETC
+
+
+--- p42 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+41 of 52
+seaweed CDR value chain should be developed, possibly incorporating cascading processing principles 
+alongside carbon removal strategies.
+4.1.3 Emissions related to the exposed ocean cultivation and related logistics
+To qualify for applicable CDR methodology the project emissions must be reduced. For the vessel use in 
+offshore/exposed seaweed aquaculture, with no industry-specific vessels, yet, we rely on the existing marine 
+and maritime sectors. The FHF-funded project EnerSea
+36 states: “It is estimated that vessels in the 
+aquaculture industry account for around 80% of domestic greenhouse gas emissions from the industry. In 
+short terms, only battery operation allows for the extensive use of renewable energy, thereby cutting 
+greenhouse gas emissions for aquaculture vessels. In the longer term, alternative fuels such as hydrogen and 
+ammonia are expected to play a larger role in the transition. Unfortunately, there are major challenges 
+associated with transitioning from fossil to battery-electric operation of vessels. The main challenges are 
+limitations in range and availability of charging points with the necessary capacity. The largest vessels in the 
+aquaculture industry, such as well boats/live fish carriers, will not be able to rely solely on battery operation, 
+but for smaller vessels – mainly service and site boats – it may be possible to achieve significant cuts in 
+greenhouse gas emissions with proper operational adjustments, strategic infrastructure development, and 
+smart use of range-extending solutions”.
+Takeaway messages for scaling offshore, aligned with net-zero requirements, is the opportunity to use low-
+emission vessels and develop low-emission sea farms. SCS knowledge should be implemented both from a 
+LCA design and operational point of view to address emissions and including seabed bathymetry and 
+sediment conditions in the framework for site selection as a part of the requirements for a cultivation site
+to reduce the need for high emission materials like steel anchors. There will probably be trade-offs, given 
+the pressure and competition for areas that are available for aquaculture and offshore industries, including
+future ambition for offshore coexistence, with the requirements for conditions securing high yields and 
+optimised CDR. 
+4.2 Estimates for major items in a scaling scenario
+At this time, it's difficult to predict exactly how the seaweed industry could evolve alongside other offshore 
+industries, still, the nature positive role of the offshore wind sector37 and potential coexistence with other 
+offshore industries, hence infrastructure and capacity sharing, is highly relevant topics in any future large-
+scale scenario. There are high uncertainties related to future design and costs at present. Therefore, the 
+major item for a scaling scenario, in this report, is the SCS JIP sea farm. Still, as mentioned in the LCA, there 
+is an identified need to rethink both the seafarm design itself and investigate low emission mooring 
+solutions to reduce steel components.
+To enable upscaling at a production volume of 10.000 tonnes WW, firstly, we must assume continuous 
+funding into RnD driving overall technology development, reduction in production costs and concrete
+actions towards a negative emission value chain. Together with rising carbon prices and increasing 
+decarbonisation goals, incentivising the investment towards development of low-carbon technologies,
+industrial scaling for offshore cultivation could develop both sustainable and responsible, however, its 
+recommended to assess the financial perspectives through different business models.  Scaling to this level 
+will obviously require areas offshore.
+36 Alternative energikilder og -bærere i sjømatnæringen - Delrapport 3 i EnerSea - Tilgang på fornybar energi for sjømatnæringen fram mot 2040 -
+Nasjonalt vitenarkiv
+37 WEF_Nature_Positive_Role_of_the_Offshore_Wind_Sector.pdf
+
+--- p43 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+42 of 52
+The following section presents rough estimates for scaling of sea farms, along with their corresponding 
+biomass production, based on today’s knowledge and several assumptions. Other major items would include 
+large-scale logistics, drying, and pyrolysis. However, access and utilisation of offshore vessels, excess heat
+drying facilities and prices for large-volume processing is highly uncertain, also in terms of technology 
+readiness level and capacity, and should be further assessed before potential scaling. That said, it will be 
+essential to continue with increased R&D towards these steps in the value chain, also to build competence 
+and capabilities in supply chains and in processing this – in a western world perspective - novel feedstock.
+The upscaled roadmap
+38 for industrialisation industry case in Table 5 below indicates 50 sea farms like 
+Storflua to cultivate 26,000 tonnes per year, which is the breakeven industry case in that report. However, 
+it is unlikely a scale up would retain the same sea farm design, as both the climate footprint of the materials 
+used and operational challenges in exposed conditions has been pronounced in the SCS project. Therefore,
+these estimations must be done with updated numbers when these questions are settled.
+Table 5  Estimated CAPEX to establish cultivation at scale, roadmap case study by Almås et.al (2024).
+Ocean cultivation Units/Seafarms Capasity tonnes per year Estimated CAPEX
+SINTEF pilot - Storflua 500 10-12MNOK
+Industry case 26,000 0,5-0,7 MRDNOK
+Upscaled industry case 100,000 2-3 MRDNOK
+Roadmap goal 1M tonnes 1,000,000 20-25 MRDNOK
+Copied from Almås et al., 202438
+The roadmap estimates a CAPEX of 5-700MNOK on sea farms with capacity to 26,000 tonnes per year. No 
+cost reductions or cultivation optimisation included.
+Example of costs estimations for scaling exposed seafarm production units 
+Cultivating seaweed in offshore conditions imposes specific requirements on seafarm design and mooring, 
+which are always location-specific, resulting in variations that affect price.
+Still, if we use Storflua as an example, the total cost of this research infrastructure has provided us with the 
+foundation to estimate 10MNOK in CAPEX for the next unit, all expenses included until installation. Let's use 
+this number to create a simple cost learning curve to estimate and illustrate a scale-up of 50 ocean 
+cultivation units. 
+Assumptions in the calculations
+1 sea farm (OCU) total cost: 10MNOK
+Material costs: 5MNOK (assumed fixed)
+Planning, labour, management: 5MNOK (variable costs, experience sensitive)
+Assuming the variable costs is likely to decrease with experience applying a 15% learning rate in variable 
+costs, by the time we install Unit 50, there is an estimated 58% reduction in these experience-sensitive costs. 
+Material costs are likely to remain somewhat stable or reduce marginally. But let's assume that bulk ordering 
+and supplier negotiations will enable volume discounts, resulting in a 10 –15% reduction by the time we 
+38 Almås et al., 2024. Veikart for industriell dyrking av tare i Trøndelag - SINTEF
+
+--- p44 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+43 of 52
+install unit 50, adding fixed and variable costs that is 35 –37% total cost reduction by unit 50 compared to 
+the first farm, 10MNOK and approximately 6,5MNOK respectively. Then, averaging the expenses over the 
+50 units, as seen in the figure below, the price per unit is approximately 7.5MNOK per unit, total CAPEX 
+375MNOK vs 5-700MNOK.
+See Figure 15 below for an illustrative example of this estimate:
+• Orange line: Total cost per farm (declines from 10MNOK to around 6.35MNOK)
+• Orange dashed line: Planning, labour, and management costs (experience-driven)
+• Green dashed line: Material cost trend (moderate efficiency through volume purchasing/design)
+Figure 15 Cost Learning curve in scaling up to 50 Ocean Cultivation Units, corresponding to 25 modules of 
+2 OCUs per module.
+Scaling up to 50 sea farms offers significant potential for cost reductions in experience-sensitive costs, due 
+to cumulative learning, economies of scale, and systematisation. Looking at Figure 15 and using the average 
+cost per unit of ca. 6.2MNOK to estimate a CAPEX of approximately 310MNOK in the industry case scenario.
+Again, note that Figure 15 is for illustrative purposes only, the estimate does not consider design 
+optimisations, nor potential revenue and increased yields, factors that can improve the business case and 
+increase CDR, hence motivate the investment in ocean cultivation units.
+4.2.1 Cost of production of biomass
+The estimations of the cost of Storflua biomass production considers seed production (all equipment and 
+suppliers involved), renting service boats from the aquaculture industry for deployment and harvest, all 
+operations up until delivery of fresh harvested biomass on the docks, and is approximately 11NOK per kilo 
+(Figure 16). The cost of production is also based on a conservative yield of 5kg per meter, still , we have 
+demonstrated 10kg per meter of substrate with today's methods at the exposed location. Volumes and 
+yield will affect the price.
+Currently, seed production (land-based) represents more than 50% of these production costs, affecting the 
+cost of production independently of location, and reducing this cost is therefore of interest for all biomass 
+producers. This is expected to be achieved in the short term through automated processes.
+
+
+--- p45 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+44 of 52
+Figure 16 Cost of biomass production 38 and processing cost (NOK per kg WW) added for the product 
+categories (from left) food/feed, bioingredients, packaging and biochar. Cost of production of the biomass 
+until stabilised is assumed the same for all categories, again, based on the roadmap project (Almås et al., 
+2024).
+The data, calculations and uncertainties of these numbers are discussed thoroughly in Veikart for industriell 
+dyrking av tare i Trøndelag - SINTEF
+Following the scaling example above (Table 5), no optimisations made, 500 tonnes WW capacity per unit, 
+we estimate the annual cost of biomass production for the industry case to be between 150-300MNOK. The 
+lower estimate assumes it’s possible to reduce the cost of seed and overall production significantly. 
+Moreover, total cost of production of biomass does not include potential future credit opportunities and 
+diversification of income streams from full utilisation of the biomass that could potentially improve the 
+business case.
+4.2.1.1 Cost of Offshore Production in an optimised scenario – an example from Maine 
+A recently published paper by Moscicki et al (2025) 39 performed a comprehensive quantification of 
+production costs for large-scale aquaculture and costs reduction opportunities. Their technoeconomic 
+assessment concludes that the cost of production can be reduced from USD2618 at baseline to USD383 in 
+an improved scenario.
+The authors highlight the following primary cost reduction drivers (Moscicki et al 2025): 
+1. Use of purpose-built, correctly sized vessels
+2. Heavily mechanized operations
+3. At-sea processing of harvested kelp into a slurry 
+4. Biomass storage in vessel holds
+39 Moscicki et al (2025). Comprehensive quantification of production costs for large-scale kelp aquaculture and cost reduction opportunities -
+ScienceDirect
+11,33 11,33 11,33 11,33
+1,34 1,95 1,61 2,13
+1,92
+3,22 2,24 0,63
+0
+2
+4
+6
+8
+10
+12
+14
+16
+18
+Mat /Fòr Bioingrediens Emballasje Biokull
+Råvarepris Variable kostnader Indirekte kostnader
+
+--- p46 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+45 of 52
+5. Structural design that minimizes loads, maximizes operational efficiency and spatial productivity
+6. Cultivation at maximal depths for site specific light penetration
+Note that this is production cost for the raw material, processing, drying of the biomass and biochar 
+production is not included in this assessment.
+4.2.2 Multiple challenges and barriers must be addressed 
+The reduction in overall cost of production described above is very relevant for SCS, as we face many of the 
+same challenges, highlighted in this report. Further, advancing into automated land-based operations can 
+significantly reduce seed production costs. Increased yields through targeted cultivation strategies can also 
+lower production costs by providing larger harvested volumes without expanding the scope of land-based 
+work to prepare for the deployment. However, significant investments towards the cultivation industry are
+critical to realise these advancements. Certified carbon removals can offer new revenue streams and
+incentivise this investment. 
+To achieve carbon credit certification within the current SCS project design, the project must demonstrate a 
+volume production of 500 tonnes, in addition to reducing identified value chain emissions. Said biomass 
+volume can be produced on the existing sea farm if the capacity is optimised, or at the near shore location -
+as shown in the LCA scenario. However, the applicable methodology requires pyrolysis capacity, i.e. that the 
+pyrolysis factory is located within 300 km from the seaweed biomass landing site. The pyrolysis knowledge 
+exists, e.g. at SINTEF, and a new pyrolysis facility owned by Mære Landbruksskole was recently opened in 
+Steinkjer.
+Nevertheless, there is an option in scaling gradually and going to market product by product. By using 
+existing cultivation licenses for CDR purposes and targeting existing markets for biomass while 
+simultaneously doing the research, development and innovation needed to optimise, verify and establish 
+the CDR pathways as viable business cases. Before scaling, this needs to be assessed also from a techno 
+economic perspective to strengthen any potential CDR business case.
+Building a seaweed CDR business case and value proposal must assume verified removals through viable 
+certification pathways (passive and active), of which is not achieved in this project. The business model (and 
+potential volumes) remains highly uncertain for offshore cultivation for CDR purposes. The SCS JIP results,
+however, motivate further research and development into making the offshore biomass to biochar value 
+chain net negative, both for near shore and offshore concepts. Furthermore, investigation of the waste to 
+biochar BiCRS pathway, including how to valorise residuals from biorefinery of the seaweed biomass for 
+biochar production and thus unlock a full utilisation of the biomass, can create several market opportunities. 
+An estimate of the needed research budget (The National Academies Press, 2022)40 is shown in Table 6.
+40 A Research Strategy for Ocean-based Carbon Dioxide Removal and Sequestration | The National Academies Press
+
+--- p47 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+46 of 52
+Table 6 Copy from “A Research Strategy for Ocean-based Carbon Dioxide Removal and Sequestration” | The 
+National Academies Press (2022)41
+Scaling up marine CDR and the biomass-to-biochar and/or the complete utilisation of waste-to-biochar 
+pathway will require continued and increased investments into technological advancements, as well as the 
+demonstration of larger-scale procedures throughout the seaweed value chain. Although an example from 
+the US in Table 6 above, this supports the experience from the Norwegian seaweed industry and research, 
+also underpinning a global interest towards establishing seaweed cultivation for CDR. Due to the early stage 
+development and uncertainties related to MRV, identifying investors with a longer-term perspective on 
+returns on investment, valuing other benefits beyond monetary gains in the short term, are ideal partners 
+to develop the seaweed CDR concept. Therefore, engaging impact investors and acquiring strategic 
+stakeholders towards demonstrating a carbon-negative value chain is essential to verify SCS CDR. 
+Also considering external factors, a multitude of end users and stakeholders outside the seaweed sector is 
+of interest, all of which are driven by the green transition, a changing geopolitical situation and the EU Net 
+Zero Industry Act, to achieve mutual goals.
+4.3 Towards 2050 
+By 2050, offshore cultivation is predicted to be fully automated and mechanised, and co located with 
+offshore wind or other offshore industries. Technology is developed and implemented for monitoring and 
+surveillance, MRV technologies are demonstrated and acknowledged, and the marine CDR is verified and 
+credited. The value chain hotspots have been developed and transitioned to net-zero technologies, and end 
+products and their use are designed and certified for CDR purposes.
+Both large-scale and extensive seaweed aquaculture planning must consider co-existence with other marine 
+industries, in particular in context of the “30x30” -target of 30% protection and 30% restoration of all sea 
+and land areas by 2030 in the Kunming-Montreal Global Biodiversity Framework. The potential for IMTA
+41 A Research Strategy for Ocean-based Carbon Dioxide Removal and Sequestration | The National Academies Press
+
+
+--- p48 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+47 of 52
+with salmon and kelp has been evaluated previously42 and though a lot of research remains along that line, 
+we will focus on:
+Evaluating the possibility of integration with and repurposing of existing offshore oil and gas assets 
+for seaweed aquaculture.
+Evaluating the potential benefits of integrating with offshore ocean wind energy farms. 
+4.3.1 Repurposing and integration of O&G assets for seaweed aquaculture
+One advantage of siting large-scale seaweed aquaculture in offshore conditions is that the natural potential 
+for biomass production seems to be greater there 43. The cultivation trials at Storflua indicate that this 
+hypothesis, based on the state-of-the-art knowledge and ocean modelling, may indeed be correct. Some 
+disadvantages are loss of accessibility and greater bottom depths. The latter is technically challenging, and 
+both are challenging in terms of economy and the energy (carbon) requirements for farm installation and 
+operation. 
+Integration of seaweed cultures with already existing O&G installations might provide mooring options that 
+are a lot cheaper than siting aquaculture by itself. In terms of operations, already existing infrastructure and 
+operational routines might be an advantage in O&G areas compared to other offshore regions. There might 
+be restrictions related to safety, operations of and access to the O&G installations. Repurposing O&G 
+facilities that will be shut down to operations would be an advantage as there will be less conflict between 
+operations. Thus, by integrating activities, existing O&G installations may serve as operational hubs and 
+might even offer helipads for easy (though costly) access of personnel.
+There is a risk that crude oil from spills or leaks or produced water components from oil production might 
+be taken up in cultivated seaweeds. Some seaweed species, in particular kelps, have a relatively low lipid 
+content, so that bioaccumulation of, e.g., PAHs may not be a great problem. Monitoring of the chemical 
+composition of the biomass is necessary regardless of the locations, but maybe special care should be taken 
+if the seaweeds are grown in the vicinity of O&G facilities.
+4.3.2 Co-existence and integration of ocean energy with seaweed cultures
+Co-use of ocean areas for seaweed cultivation and offshore wind has been discussed ever since “modern” 
+(2008-present) large-scale seaweed aquaculture was first suggested. As for O&G there are many apparent 
+advantages of co-siting apart from better area use, like common infrastructure, safety procedures, and 
+logistics. Obvious disadvantages are the need to consider conflicts between the moorings and operations of 
+the seaweed and wind farms. One should also consider potential stakeholder conflicts, within the ocean 
+wind regions, between seaweed aquaculture and other marine interests and industries like fisheries.
+In order to optimize technical solutions, management, logistics and area use, it is important that any area 
+for combined seaweed and wind farming is planned as such from the beginning. Adding seaweeds as an 
+“afterthought” will potentially diminish the added value substantially.  
+Ocean wind farms (OWFs) are sited offshore and hence in exposed conditions. We have seen in 3.3 that
+generally speaking offshore conditions may sustain a high seaweed biomass production. Presently, an area 
+42 Broch OJ et al (2013) Modelling the cultivation and bioremediation potential of Saccharina latissima in close proximity to an exposed salmon 
+farm in Norway. Aquacult Environ Interact 4:187-206 doi: 10.3354/aei00080; Fossberg J et al (2018) The potential for upscaling of kelp (Saccharina 
+latissima) cultivation in salmon-driven integrated multi-trophic aquaculture (IMTA) Front. Mar. Sci. 5:418; doi:10.3389/fmars.2018.00418. 
+43 Broch OJ, Alver MO, Bekkby T, Gundersen H, Forbord S, Handå A, Skjermo J, Hancke K. (2019) Kelp cultivation potential in coastal and offshore 
+regions of Norway. Front. Mar. Sci. 5:529; https://doi.org/10.3389/fmars.2018.0059   
+
+--- p49 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+48 of 52
+of around 56 000 km2 is being considered for potential offshore wind siting44. Hence there is huge potential 
+for seaweed cultivation in ocean wind regions. Examples of the simulated kelp cultivation potential in three 
+(more or less randomly) selected regions being considered for OWF are given in Figure 17. Allocating 1 % of 
+the area in each of the regions in Figure 17 to kelp cultivation might yield around 1 million t fresh weight 
+kelp (using the average production figures from each region for the period September-June), which is 
+enough to cover the kelp biomass needs for many years. Ocean wind turbines are sparsely distributed within 
+their allocated area, with ~1 km or more between each. This indicates that co-siting of OWF and kelp cultures 
+is feasible, even with ample space allocated for safety distances, operations, and logistics.   
+Figure 17 The simulated kelp ( S. latissima) cultivation potential in three selected regions identified for 
+potential ocean offshore wind siting (Source: NVE, https://veiledere.nve.no/havvind/strategisk-
+konsekvensutredning-av-vindkraft-til-havs-del-1/kart/interaktivt-kart/). Left: Vestavind G. Middle: 
+Nordvest B. Right: Nordavind B. The areas of the regions displayed on top are not quite accurate.
+In terms of carbon uptake and sequestration potential, the “1 % of the areas” may sustain a potential passive 
+carbon sequestration of > 12,000 tonnes C in addition to the 30,000 tonnes C captured in the biomass
+needed to achieve 1 tonne of CO 2 stored in biochar (see Figure 3). The calculation does not account for 
+emissions that occur within the value chain and production process. This might contribute to the total carbon 
+balance of the OWF regions.
+Seaweed aquaculture contributes several ecosystem services that might contribute to offsetting detrimental 
+effects of OWF. These include increased O 2-concentrations, higher pH, and habitats for pelagic organisms. 
+Whether seaweed cultures forming a temporary “artificial” habitat for marine life should be considered 
+solely a benign effect is a matter of debate and definition.
+Increasing competition for ocean space requires coordinated marine planning and Norway’s Ocean 
+Industries Strategy and the European Ocean Pact 45 promote multi-use approaches. The forthcoming EU 
+Circular Bioeconomy Strategy supports a regenerative, climate-neutral economy aligned with the Clean 
+Industrial Deal, Ocean Pact, and Industrial Decarbonisation Accelerator Act. However, the seaweed 
+stakeholders must proactively take responsibility to inform, promote and act on behalf of this emerging 
+industry in “the race for space”.
+Figure 18 presents a map with an index for the potential of cultivating sugar kelp in Trøndelag , based on 
+coupled biophysical ocean models, and ranks the different locations according to their basic simulated 
+44 See the interactive map of NVE: https://veiledere.nve.no/havvind/strategisk-konsekvensutredning-av-vindkraft-til-havs-del-1/kart/interaktivt-
+kart/
+45 EUR-Lex - 52025DC0281 - EN - EUR-Lex
+
+
+--- p50 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+49 of 52
+cultivation potential. Assuming the most productive available areas are used, the area requirements for 
+capturing and storing the carbon varies two-fold between optimistic (high natural sequestration, low CO 2
+usage on processing) and pessimistic (low natural sequestration, high CO 2 usage in processing) scenarios46.
+This stresses the need for dedication of high-productive sea area to the emerging seaweed aquaculture 
+industry.
+Figure 18 Areas at the coast of Trøndelag suited for sugar kelp cultivation. The red lines indicate a rough 
+subdivision of Trøndelag into smaller regions, including the areas outside the sea boundaries(copied from 
+Broch et al., 2017).
+Norway has large areas that in theory could be used for kelp farming and CO2 sequestration (Figure 19) and 
+future management of areas for seaweed aquaculture, both inside and outside of the baseline, should allow 
+for sufficient space to develop seaweed aquaculture. Sound planning will streamline the permit application 
+process and minimize the potential for conflicts. Areal planning should consider areas suitable for seaweed 
+aquaculture, and in particular areas that might need to have other properties than traditional finfish 
+aquaculture. For example, seaweed aquaculture requires a sufficient supply of dissolved nutrients, an aspect 
+not relevant for salmon aquaculture. 
+46 Broch OJ, Tiller R, Skjermo J, Handå A (2017) Potensialet for dyrking av makroalger i Trøndelag. SINTEF Ocean rapport OC2017 A-200 
+https://hdl.handle.net/11250/2458072
+
+
+--- p51 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+50 of 52
+Figure 19 Scaling estimates for offshore cultivation for CDR (SINTEF Ocean).
+4.4 Beyond Carbon Credits
+Ocean-based climate solutions can offer a range of benefits, including employment opportunities, enhanced 
+coastal resilience, improved biodiversity, global food security, better water quality and health, as well as 
+improved income prospects and livelihoods in coastal regions.
+While carbon credits centre on measurable greenhouse gas reductions or removals, the "beyond carbon" 
+concept emphasises the co-benefits and risks of projects that influence ecosystems, communities, and long-
+term sustainability, taking a more holistic approach than solely monetary. Thus, "beyond carbon credits" 
+involves acknowledging and valuing the wider environmental, social, and economic effects of carbon 
+removal or reduction initiatives that are not fully captured by carbon accounting alone.
+The Blue Growth Strategy promotes innovation in marine biotechnology, and seaweed offers an untapped
+potential for biotechnological applications, such as the development of bio-based products, biofuels, and 
+biodegradable plastics. This presents an opportunity for new revenue streams through seaweed cultivation 
+and resource diversification, supporting the case for establishing a large-scale seaweed industry. Moreover, 
+there is a growing demand for sustainable, carbon-neutral inputs and ingredients in various supply chains. 
+Seaweed biomass can be cultivated to produce valuable by-products that replace fossil fuels, as mentioned, 
+creating carbon avoidance opportunities in other industries and value chains
+47. This increases the motivation 
+to develop and establish an industrialised seaweed cultivation value chain as part of a broader sustainable 
+business model aimed at achieving a greater social and environmental impact. The technologies developed 
+in the JIP SCS can help facilitate the continued development and upscaling of the emerging western seaweed 
+industry, providing sustainable biomass for a variety of applications, including CDR purposes.
+47 Urgent need to consider how to best use biomass in Europe | Press releases | European Environment Agency (EEA)
+Examples of scaling- in Norway
+20.000 km2
+320 mill t kelp
+50 mill t CO2/y
+1.400 km2
+20 mill t kelp
+4 mill t CO2/y
+Norway's emission in 2022: 49.3 mill t CO2 eq.
+
+--- p52 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+51 of 52
+Aligned with the Global Biodiversity Framework, it should be investigated how to implement biodiversity 
+objectives to a larger extent in the scope of work when developing the concept, possibly from the 
+perspective of restoration efforts, directly or indirectly, aimed at supporting long-term ocean health and 
+climate targets. If appropriately designed and managed, seaweed cultivation could deliver more co-benefits 
+and synergies than trade-offs48, enabling responsible scaling. 
+Sustainable and Responsible upscaling 
+Biodiversity is essential for human well-being, a healthy planet, and economic prosperity. It provides food, 
+medicine, energy, clean air and water, security from natural disasters, recreation, and cultural inspiration, 
+supporting all life on Earth.
+The Kunming-Montreal Global Biodiversity Framework (GBF) was adopted during the 15th Conference of the 
+Parties (COP15). This historic framework, which supports the achievement of the Sustainable Development 
+Goals (SDGs) and builds on the Convention’s previous Strategic Plans, sets out an ambitious pathway to 
+reach the global vision of a world living in harmony with nature by 2050.
+Aligned with the GBF Global targets for 2030, the SCS has taken urgent action towards climate mitigation -
+and adaptation using nature-based solutions and biodiversity-friendly practices. Furthermore, biochar 
+produced for soil improvement on land can improve agricultural productivity by helping soils retain water 
+and nutrients and restoring degraded soils. 
+Considering the magnitude and significance of the emission reductions needed and the global biodiversity 
+challenges, sustainable solutions that tackle both issues are essential. The research and development 
+associated with developing the emerging seaweed industry could be incorporated into a more 
+comprehensive strategy aimed at mitigating and offsetting both emissions and the adverse impacts on 
+biodiversity, as part of corporate sustainability and environmental initiatives.
+4.5 Rationale and future pathways for industrial seaweed cultivation and CDR
+Biomass is expected to play an important role in reaching the goals of the European Green Deal (Box 1). It is 
+needed for food and energy security, nature protection, pollution reduction, and climate action. However, 
+research shows that biomass produced within the EU will not be enough to meet all these needs in the 
+future49. Cultivated seaweed is not yet fully included in EU biomass estimates, even though it can provide 
+scalable annual production for bio-based industries. 
+Ocean-based carbon removal methods are receiving increasing attention as tools to address climate change. 
+However, these technologies differ in how mature they are, how much they cost, and how quickly they can 
+scale. Seaweed cultivation combined with biochar production offers a practical step forward. In the short 
+term, carbon removals can be certified through established biochar methods. At the same time, further 
+research can improve the monitoring and verification systems for marine carbon removal. This approach 
+allows progress now while building knowledge for larger-scale impact in the future.
+In the short term, BiCRS can be developed at existing near-coastal sites, which have lower emissions than 
+offshore pilot sites. However, these areas have limited space and cannot support very large-scale 
+production. In the long term, offshore cultivation offers greater potential for scaling. Offshore areas have 
+access to natural nutrient pools from ocean currents, reduce pressure on coastal zones, and create 
+48 Co-benefits and trade-offs of climate change mitigation actions and the Sustainable Development Goals - ScienceDirect
+49 The European Biomass Puzzle | Publications | European Environment Agency (EEA)
+
+--- p53 ---
+Project no.
+302006421
+Report No
+2025:01270
+Version
+2
+52 of 52
+opportunities to share space and infrastructure with offshore energy or other marine industries. Still, the 
+offshore value chain is not yet mature.
+Scaling up seaweed farming requires careful planning. Marine space is shared with fisheries, shipping, nature 
+reserves, recreation, offshore wind, and other industries. Offshore farming, in particular, faces high 
+investment costs, limited technology maturity, and underdeveloped supply chains. It also relies on energy 
+transition in the aquaculture- and related service sector, of which it currently rent and utilises different 
+services and vessels from. The LCA from the SCS JIP shows that the exposed site design has too high 
+emissions to qualify for certified carbon credits, today. To succeed, the industry must reduce emissions 
+across the value chain. This includes improving farm design, mooring systems, logistics, automation, and 
+moving toward zero-emission operations. Indisputably, the downstream part in the value-chain also needs
+a bigger attention, to enhance the development of low-emission products.
+Despite these challenges, industrial seaweed cultivation has a strong potential to contribute to climate 
+mitigation. With targeted research, innovation, and investment, seaweed-based carbon removal can 
+complement existing carbon removal methods without competing for land resources. Developing Seaweed 
+Carbon Solutions aligns with EU climate and sustainability goals and can strengthen Europe’s bioeconomy. 
+Seaweed biomass should therefore be considered an important part of Europe’s future biomass strategy 
+and net-zero transition.
+The ambition remains to scale up and industrialise seaweed cultivation to make a significant impact. In 
+general, the scale-up of emerging permanent removal methods requires overcoming technological, 
+environmental and economic barriers
+50. This applies to seaweed CDR as well. Significant investments into 
+seaweed cultivation technologies are strongly needed to develop this into a size that matters, i.e. a removal 
+of thousands to millions of tonnes of CO2 per year.
+Box 1 Predicted removals from cultivated seaweed in EU51.
+50 Scaling up carbon dioxide removals – Recommendations for navigating opportunities and risks in the EU
+51 The EU blue economy report 2025 - Publications Office of the EU
+The EU Blue Economy Report 2025 states, “Oceans are a great carbon sink, absorbing excess heat and energy 
+released from rising GHG emissions. Seaweed cultivation can be an effective NBS, as in addition to being a source 
+of food and energy, and having other uses, its production contributes to carbon sequestration and ecosystem 
+restoration. Macias et al.* have assessed the environmental suitability of EU marine regions for seaweed 
+cultivation, showing that Atlantic regions are the most suitable areas for seaweed cultivation, particularly for 
+cold-water and intermediate-water species. Moreover, taking a precautionary approach by using only 1% of the 
+suitable area and considering logistical constraints (water depth and distance to coast), seaweed production in 
+Member States’ waters could reach about 5.5 million tonnes, assimilating about 1.9 million tonnes of carbon, 225 
+000 tonnes of nitrogen and 24 000 tonnes of phosphorous per year over an area of about 1 900 km
+2».
+
+--- p54 ---
+Appendix A: Work package reports 
+
+--- p55 ---
+1 of 20
+SINTEF Ocean AS
+Postal address:
+Postboks 4762 Torgarden
+7465 Trondheim, Norway
+Switchboard: +47 40005100
+info@sintef.no
+Enterprise /VAT No: 
+NO 937357370 MVA
+Project memo
+JIP Seaweed Carbon Solutions
+WP1 Scaling, site selection and licensing
+VERSION
+Version 5
+DATE
+15-Apr-2026
+AUTHOR(S)
+Ole Jacob Broch
+Johanne Tryggvason Hosen
+CLIENT(S)
+DNV, Equinor, Aker BP, Ocean Rainforest, Wintershall 
+DEA
+CLIENT’S REFERENCE
+Ellen Skarsgård, Hanne 
+Greiff, Axel Kelley, Ólavur 
+Gregersen, Sebastian Shuetz 
+PROJECT NO.
+302006421-1
+NO. OF PAGES:
+20
+Abstract heading
+The triple planetary crisis calls for urgent measures and immediate climate action. The 
+Seaweed Carbon Solutions project will, in its initial phase, focus on existing technologies 
+and adapt and scale up these for ocean kelp farming and carbon sequestration. 
+An area outside Mid-Norway suitable for the uptake of 1 million tons of CO2 per year will 
+be identified and used as a case for siting ocean farms, and the technological requirements 
+for offshore seaweed farming will be assessed. 
+SINTEF Ocean is responsible for Work Package 1, Including Site selection and licensing, as 
+well as planning of the hatchery. 
+a) Evaluate high productivity sea areas for site selection. Include opportunities for possible 
+integration with ocean wind energy, mooring and logistics, and possibilities for passive 
+and active transportation of kelp debris or biomass to large depths. 
+b) Apply for licence for cultivation of sugar kelp. 
+c) Plan the seeding strategy and needed hatchery capacity for kelp seedlings production, 
+including need for access to seedlings produced by commercial suppliers.
+PREPARED BY
+Johanne T. Hosen and Ole Jacob Broch
+SIGNATURE
+APPROVED BY
+Silje Forbord 
+SIGNATURE
+PROJECT MEMO NO.
+1-1
+CLASSIFICATION
+Unrestricted
+
+
+--- p56 ---
+Project no.
+302006421-1
+Project Memo No.
+1-1
+Version
+Version 5
+2 of 20
+Document history
+VERSION DATE Version description
+1 2025-04-01 1st draft for review
+2 2025-05-11 2nd version
+3 2026-01-14 Minor corrections and added “Recommendations and outlook” material
+4 2026-03-04 Minor corrections, TOC update, and some comments removed 
+5 2026-04-15 Unrestricted, 20 p total, otherwise same as V4
+
+--- p57 ---
+Project no.
+302006421-1
+Project Memo No.
+1-1
+Version
+Version 5
+3 of 20
+Table of Contents
+1 Background..............................................................................................................................4
+2 Preparations for offshore farming experiments.........................................................................5
+2.1 Site Selection Methodology ..................................................................................................... 5
+2.2 Site Selected............................................................................................................................. 6
+2.3 Location choice ........................................................................................................................ 7
+2.4 Detailed Timeline and Application Process.............................................................................. 8
+2.5 License approval..................................................................................................................... 14
+2.6 Required monitoring and surveys.......................................................................................... 15
+2.7 Scaling estimates.................................................................................................................... 16
+3 Changes and amendments......................................................................................................17
+4 Discussion ..............................................................................................................................17
+4.1 License application, site and upscaling .................................................................................. 17
+4.2 Potential for seaweed aquaculture with offshore wind/energy and repurposing of existing 
+offshore O&G assets .............................................................................................................. 18
+4.2.1 Repurposing and integration of O&G assets for seaweed aquaculture.................. 18
+4.2.2 Co-existence and integration of ocean energy with seaweed cultures .................. 18
+5 Outlook and Recommendations..............................................................................................20
+
+--- p58 ---
+Project no.
+302006421-1
+Project Memo No.
+1-1
+Version
+Version 5
+4 of 20
+1 Background
+Seaweeds, especially the large brown kelps, grow rapidly and are highly efficient in converting HCO 3-/CO2
+dissolved in seawater into biomass through photosynthesis. For example, cultivating 1,400 km² of offshore 
+sea area can produce approximately 20 million tons of kelp (wet weight) annually, which will take up 4 million 
+from the seawater. This corresponded to 8% of Norway's annual CO2 emissions in 2020. 
+To contribute substantially to CO 2 removal, a thorough scale-up of seaweed cultivation is needed. Due to 
+the need for large cultivation areas, cultivation should be performed offshore, where the productivity is 
+higher and potential conflicts with other activities and uses are fewer. The development of large-scale 
+seaweed farming must be based on both existing knowledge of offshore technology, a good understanding 
+of natural seaweed ecosystems, and how seaweed aquaculture interacts with the marine environment. 
+Highly productive offshore areas (Fig. 1) have been identified along the Norwegian coast, representing a 
+significant potential for carbon sequestration through seaweed farming. 
+A biophysical ocean model (SINMOD) with a module for seaweed growth, carbon uptake- and composition 
+have been used to find suitable best cultivation sites. 
+Figure 1 Left: Index for the kelp biomass production potential in Norway. The darker colors (blue) indicate 
+a higher kelp production potential, while the brighter colors (yellow) indicate a lower potential. The white 
+square has an area of approx. 1440 km2, equal to the area of the Trondheim fjord, also outlined in white 
+(middle of image). Right: high resolution image of the kelp cultivation index for the Trondheim fjord and 
+Frohavet. See: Broch OJ et al (2019) Kelp cultivation potential in coastal and offshore regions of Norway. 
+Front. Mar. Sci. 5:529; https://doi.org/10.3389/fmars.2018.0059  
+
+
+--- p59 ---
+Project no.
+302006421-1
+Project Memo No.
+1-1
+Version
+Version 5
+5 of 20
+The model results indicate that the cultivation potential increases as one move away from the coast (Fig. 1). 
+The reason for this is that offshore, in Atlantic waters, we find more stable temperatures (higher in winter,
+lower in summer), longer periods of higher nutrient concentrations, and better optical properties of the 
+water than in coastal waters. This argument applies to the northern part of the North Sea and the Norwegian 
+Sea, but in the southern part of the North See the terrestrial nutrient loading from e.g. the Rhine is so great 
+that nitrate concentrations are significantly higher nearshore than offshore. Details on the model system 
+1and its application to seaweed cultivation potential mapping can be found in Broch et al. (2019) 2
+2 Preparations for offshore farming experiments
+As illustrated in Fig. 1, an area outside Mid-Norway has been identified as suitable for the uptake of millions 
+of tons of CO 2 per year by seaweed cultivation. The following will elaborate further on the site selection
+methodology, choice of location, and the application process to obtain a permit.
+2.1 Site Selection Methodology
+The seaweed cultivation potential of any site depends not only the biophysical conditions, but on the choice 
+of technology, cultivation strategy, skill and experience of the site operators. It is impossible to ascertain the 
+actual potential without trial. Assuming “all other factors being equal” (such as the choice of technology), 
+biophysical modelling (without going into details about choice of model and numerical implementation) or 
+a detailed (and costly) site survey (or ideally a combination of both) are the only options to assess the 
+suitability of a site without trial. 
+For selection of our cultivation site, we used an approach of gradually narrowing down from general to more 
+specific conditions:
+Biophysical conditions (currents, nutrients, light, temperature etc)
+Technological considerations (bottom depth, relevant for e.g. mooring systems; currents for 
+structural design)
+Operational considerations (e.g. inside/outside baseline, safety considerations, economic 
+considerations)
+Governance/legal considerations (area plans)
+Stakeholder interactions.
+One might go from the bottom up, but it is important at least to avoid biologically unsuitable sites, so the 
+first point on the list must be considered in some way. It is further difficult to foresee all potential objections
+from stakeholders in the public consultation audited by the county authority (which grants licenses). The 
+county authority might call for archaeological surveys to avoid conflicts between operations and cultural 
+heritage sites like shipwrecks etc. 
+2 Broch OJ, Alver MO, Bekkby T, Gundersen H, Forbord S, Handå A, Skjermo J, Hancke K. (2019) Kelp cultivation potential 
+in coastal and offshore regions of Norway. Front. Mar. Sci. 5:529; https://doi.org/10.3389/fmars.2018.0059   
+
+--- p60 ---
+Project no.
+302006421-1
+Project Memo No.
+1-1
+Version
+Version 5
+6 of 20
+The assessment of the biophysical conditions was made based on previous work by SINTEF Ocean financed 
+in part by the Research Council of Norway and in part byTrøndelag and Møre og Romsdal County authorities. 
+Further modelling of significant wave height was performed by SINTEF Ocean in the project “The Norwegian 
+Continental Shelf: A Driver for Climate-Positive Norway (NCS C+)” funded by the Research Council of Norway 
+(328715) under the green platform program. Part of the license application process was further financed by 
+resources made available in the Norwegian Seaweed Centre national infrastructure project financed by the 
+Research Council of Norway.
+2.2 Site Selected 
+Ideally, a genuinely offshore site would have been selected. Offshore sites are expensive to operate 
+since they cannot be safely accessed or run without seagoing vessels, and mooring might likewise 
+be prohibitively expensive at great bottom depth. Therefore, it was decided to map sites that lie 
+inside the maritime baseline, yet still retaining some of the properties of a proper offshore site. 
+While the interpretations of “offshore” and “exposed” may depend on the situation, our conditions 
+included: a site with 
+good vertical mixing for good supply of nutrients; 
+relatively high water current speeds; 
+relatively high wave exposure.
+Frohavet (Fig. 2) generally has many suitable locations supporting these conditions. Analyses based 
+on coupled kelp-biology-physics models (Section 1) indicate that there is a particularly high 
+cultivation potential around the Froan archipelago (Fig. 1). A site that is well expose to currents and 
+waves was selected south of Gjæsingen (Fig. 2).
+Figure 2 Site selected and initial planned sea farm module
+
+
+--- p61 ---
+Project no.
+302006421-1
+Project Memo No.
+1-1
+Version
+Version 5
+7 of 20
+2.3 Location choice 
+In early 2022, SINTEF Ocean was in dialogue with Møre og Romsdal Fylkeskommune (MRFK) about utilising
+their planned aquaculture license for seaweed cultivation at Grip (Møre og Romsdal), but when the MRFK 
+application process was significantly delayed, and one of the seed suppliers experienced delivery issues, the 
+plan to use the MRFK site and license was abandoned. Instead, the SCS timeline aligned with the that of a 
+permit application for the RI Seaweed Project, a seaweed infrastructure project providing an exposed site 
+for cultivation for the next 10 years in Trøndelag.
+Motivated by both logistical and overall SCS project economy reasons, a strategic decision to be a part of 
+the Norwegian Research Counci l’s seaweed value chain in Trøndelag for long term perspectives and 
+predictability related to value chain infrastructure and competence - the steering committee made a formal 
+decision to change the location from Grip to Frohavet and execute the SCS JIP in the Trøndelag region, not 
+investing in the sea farm in the SCS project, but renting and using the RI seaweed’s ocean cultivation unit 
+(offshore sea farm) in the pilot phase.
+After the final decision was made to change the location, the Storflua application process was initiated.
+Figure 3 RI Seaweed Infrastructure. Source: norwegianseaweedcenter.com
+
+
+--- p62 ---
+Project no.
+302006421-1
+Project Memo No.
+1-1
+Version
+Version 5
+8 of 20
+2.4 Detailed Timeline and Application Process
+22.02.2022 RI Seaweed meeting with Trøndelag Fylkeskommune to assess possibilities for exposed seaweed 
+aquaculture in the region as part of the research infrastructure.
+30.08.2022 SINTEF Ocean attended a dialogue meeting with Frøya Municipality to initiate and notify the 
+stakeholders about our plans and the coming process. Attending were also representatives from the local 
+fishermen’s association; Frøya&Hitra, Mausund and Sørburøy;
+The fishermen’s association identified the Storflua area, out of the proposed locations, as a location that 
+would have minimal impact on existing fisheries. However, they preferred a placement as far to the 
+northeast as possible to avoid conflict with gillnet fishing (Fig. 4 below).
+Figure 4 Proposed placement for seaweed cultivation - blue square
+Following the meeting with the Municipality and fishermen's association, dialogue was initiated in early 
+September with the Coastal Authorities to clarify which of the proposed potential areas discussed in the 
+previous meeting they recommend based on their expertise. The Coastal Authorities came with clear 
+recommendations:
+A location that avoids conflict with the white zone for marine traffic and with heavily trafficked areas
+Points to Storflua as the most ideal site in the Gjæsinghavet area
+The Norwegian Coastal Administration will approve the placement of the facility within the 
+designated area (triangle)
+Requires the facility to be placed east of the white zone from Svartskjæret (minimum 50 meters)
+Wants sufficient distance from Storflua for safe maritime navigation
+Requests that the facility be positioned parallel to the dominant direction of marine traffic (a 
+relatively trafficked area)
+
+
+--- p63 ---
+Project no.
+302006421-1
+Project Memo No.
+1-1
+Version
+Version 5
+9 of 20
+Figure 5 Identified new placement of location - green triangle
+Fig. 5 above shows the area pointed out and aligned with both fisheries interests, nature reserves, military 
+regions and coastal traffic, northeast of the location initially identified and proposed in Fig. 4
+15.09.2022 meeting with the County governor (Statsforvalter)
+The County Governor is opposed to establishing the facility within the wildlife reserve. The area has 
+RAMSAR status. Anchoring within the wildlife reserve may be permitted, provided there is sufficient 
+justification.
+The County Governor will assess the facility following Section 49 of the Nature Diversity Act, "waste in 
+protected areas." Information must be provided about where the seaweed biomass will end up. This 
+assessment can be made based on current site measurements. The evaluation must be carried out if the 
+facility is located near the protected area.
+County Governor is generally positive toward the project but is opposed to the facility encroaching on 
+the protected area and prefers that the facility be shifted toward the military’s area.
+06.10.2022 Meeting with Norwegian Defence Estates Agency (NDEA), followed by an application for the 
+release of part of area T15 (Fig. 6) for the establishment of aquaculture, which was denied on 26.01.2023.
+The motivation behind this application was to safeguard areas for scaling up the seaweed cultivation in the 
+same location in Frohavet. The refusal to expand operations within T15 in Frohavet, an area of several 
+stakeholders and a conflict of interest, will have consequences for future plans of scaling:
+
+
+--- p64 ---
+Project no.
+302006421-1
+Project Memo No.
+1-1
+Version
+Version 5
+10 of 20
+Figure 6 T15 area for possible expansion of Storflua license, denied
+18.10.2022 Meeting with TFK (Trøndelag County authorities/Fylkeskommunen) to provide an update on the 
+process and status so far, in preparation for the final and submitted application. TFK was informed about 
+plans to expand the cultivation area. However, the Military had denied our request at this stage – T5 could
+be made available for seaweed aquaculture when the agreement to discontinue military operations there
+was formally agreed.
+25.10.2022 The RI Seaweed application for an offshore cultivation license in Frohavet was submitted to 
+Trøndelag Fylkeskommune (TFK), which promptly quality assured the application and forwarded it to Frøya 
+Municipality and the relevant sector authorities.
+
+
+--- p65 ---
+Project no.
+302006421-1
+Project Memo No.
+1-1
+Version
+Version 5
+11 of 20
+Figure 7 Proposed location (Storflua) and rig placement as applied for shown in cyan inside the triangle
+outlined in Fig.5 with two rigs/seafarms
+04.11.2022 Frøya Municipality made the application available for public consultation for four weeks.
+The public consultation provided comments from the local fishermen's association, followed by a 
+Unanimous Decision by the Main Committee for General and Technical Services in Frøya Municipality on 
+13.12.2022
+Frøya Municipality recommends that SINTEF Ocean AS be granted permission to establish a site at 
+Storflua, but that the facility be relocated approximately 1,000 meters northeast toward Storflua.
+Coexistence with the fishing industry is encouraged (as mentioned in the statement from the 
+Fishermen’s Association of Mid-Norway).
+Cleanup required after 10 years of operation.
+Assessment:
+Frøya Municipality views this project very positively and wishes for SINTEF Ocean AS to have the opportunity 
+to carry out their project. Still, considerations must be made for the fishing industry. Therefore, it is 
+recommended that the facility be moved approximately 1,000 meters northeast toward Storflua. However, 
+it must not be moved so far northeast that it ends up within the protected area (Froan Wildlife Reserve) or 
+the military firing range.
+Due to the remarks from the local fishermen’s association, SINTEF had to follow up on that.
+12.01.2023 SINTEF meets with the local fishermen’s association to discuss the remarks from the Local 
+Fishermen’s association during public consultation and find common ground.
+
+
+--- p66 ---
+Project no.
+302006421-1
+Project Memo No.
+1-1
+Version
+Version 5
+12 of 20
+Figure 8 Fishermen’s associations proposed a reduction in the area marked by the blue line
+SINTEF Ocean does not want to move the facility into the protected area, or in any other way come 
+into conflict with the protected area (see Figure 5)
+SINTEF Ocean will look at opportunities to push/adjust the facility's actual location within the applied 
+area, to reduce the loss of fishing grounds (especially applies to gillnet fishing in the southwest). This 
+will be discussed in detention.
+SINTEF Ocean is open to looking at the possibility of opening up for fishing closer to the facility than 
+100 m (§18 general fishing bans up to 100 m from aquaculture facilities)
+Choice of anchor: SINTEF Ocean will investigate the possibility of using anchors that do not hook 
+easily into nets. Will consider using eye bolts instead of T-bolts when fastening in rock. Will use 
+plough anchors on soft bottom; this has few hook points if appropriately mounted. 
+After the public consultation, the sector authorities, per procedure, have 4 weeks to process the application. 
+However, the County governor can apply for an extension, which they did in this case, with a formal 
+notification received on 24.01.2023, with an unknown date for finalisation on their end. Based on 
+experience, this extension can last between 3 and 6 months.
+01.02.2023: Another meeting with the Norwegian Fishermen’s Association to follow up on remarks and 
+previous dialogue, focusing on finding solutions to accommodate their request to relocate the seafarm 
+infrastructure north for the blue line shown in Figure 8 above.
+05.05.23 SINTEF's proposed solution, shown in Figure 9, moves the southwestern most part of the kelp farm 
+and seabed area approximately 250 meters northeast, thus accommodating about 50% of the Fishermen’s 
+Association’s request. Rigs A and B have been reduced in width and/or length and shifted toward the 
+northeast. The seabed area has been reduced from 80 ha to 74.5 ha and has been shifted northeast.
+
+
+--- p67 ---
+Project no.
+302006421-1
+Project Memo No.
+1-1
+Version
+Version 5
+13 of 20
+Figure 9 The red Line shows the boundary and requirement set by the Fishermen's Association.
+The figure above shows the applied surface area (blue shape), revised seabed area (orange shape), revised 
+positions for rig A (south) and rig B (north) (green outline), centre point of the facility (red dot), and the 
+location for measurements of currents (blue dot). The line indicating the Fishermen’s Association’s preferred 
+boundary for the facility’s location is shown with a red line. On the base map, the area for the Froan Wildlife 
+Reserve is marked with a buff area in the northwest, and the military area is shown with a pink area in the 
+southeast.
+The Norwegian Fishermen’s Association did not accept our proposal, and the dialogue continued into June 
+2023 before we reached an agreement.
+16.06.2023 SINTEF notified Trøndelag county authorities bout the final changes agreed with the Fisheries 
+Association to be formally implemented in the application, allowing the licensing process to proceed.
+The area after the adjustment is shown in the Figure below. The adjustment involves the removal of the 
+southern facility rig (Rig 1 in Fig 8) and a corresponding reduction in the applied surface and seabed areas. 
+The adjustment has been made to accommodate the request from Nord Fiskarlag to avoid conflict with 
+gillnet fishing taking place south of the red line indicated in Fig. 9. 
+The surface area has been reduced from 64 hectares to 20.5 hectares, and the seabed area has been reduced 
+from 74 hectares to 36.6 hectares.
+
+
+--- p68 ---
+Project no.
+302006421-1
+Project Memo No.
+1-1
+Version
+Version 5
+14 of 20
+Figure 10 Final adjustment and reduction to the applied area for seaweed aquaculture
+The result was a reduction in the size of the licence, and moving away from the module concept left only the 
+physical space to install one seafarm, also referred to as Ocean Cultivation Unit (OCU).
+2.5 License approval
+25.07.2023 Tildeling av tillatelse til etablering av lokaliteten Storflua
+Other species 
+In its decision dated March 6, 2023, the Directorate of Fisheries granted an exemption from the prohibition 
+on holding multiple species under the same permit. The exemption applies to the following species:
+Sugar kelp (Saccharina latissima)
+Winged kelp (Alaria esculenta)
+Oarweed (Laminaria digitata)
+Laver/Nori (Porphyra/Pyropia spp.)
+Dulse (Palmaria palmata)
+Irish moss (Chondrus crispus)
+Sea lettuce (Ulva sp.)
+In addition to the process with the fishermen’s association, several additional requirements were imposed 
+by sector authorities during the licensing process.
+
+
+--- p69 ---
+Project no.
+302006421-1
+Project Memo No.
+1-1
+Version
+Version 5
+15 of 20
+2.6 Required monitoring and surveys
+Environmental monitoring program at Storflua
+The Tøndelag County Authority, in consultation with the County Governor, may require environmental 
+investigations before site allocation and during operation. Storflua kelp farm was granted “Permit for 
+activities under the Pollution Control Act” by the County Governor of Trøndelag in 2023. The permit states 
+the following requirements: 
+In the area of influence outside the immediate zone of the kelp farm, the status of the deep water, 
+soft-bottom fauna and sediment must be ‘good’ (status class II) or better according to the Water 
+Framework Directive. 
+Deposition or loss of organic material must not lead to negative changes in biodiversity at or near 
+the farm.
+The beach zone in the vicinity of the facility must not be visibly affected by discharges or other 
+pollution from the facility. 
+NIVA and SINTEF designed a monitoring program in line with the requirements specified in the permit, which 
+also included a more detailed survey of the biodiversity related to the kelp farm as an artificial habitat. The 
+program was sent over to the County Governor, who commented on the position of some of the monitoring 
+stations but had no further comments. Please see the technical report for WP5 for the details.
+Additional surveys 
+Additional surveys were carried out before kelp farm deployment as a part of the license application process, 
+including the following elements:  
+Current measurements (Åkerblå 2022)
+Bottom mapping with multibeam (Åkerblå 2022)
+Investigation of sediment characteristics (Åkerblå 2022)
+Mapping of seabed/natural habitats with ROV at anchor points (Åkerblå 2023)
+Modelling of organic particles from the kelp farm (SINTEF 2022)
+The seabed in the areas affected by the anchor points was surveyed using a remotely operated vehicle (ROV) 
+to map the presence of vulnerable species and habitat types.
+Marine archaeological survey
+On November 15, 2022, the NTNU University Museum submitted a request for a marine archaeological 
+survey in connection with SINTEF Ocean AS's application for the establishment of an aquaculture facility at 
+the Storflua site in Frøya Municipality.
+This Survey was postponed until the conflict with the fishermen’s association was resolved. On June 28, 
+2023, Nordic Subsea AS conducted a remotely operated vehicle (ROV) survey of the anchor points for the 
+planned facility. On July 9, 2023, NTNU University Museum was given access to the video footage from the 
+
+--- p70 ---
+Project no.
+302006421-1
+Project Memo No.
+1-1
+Version
+Version 5
+16 of 20
+study for review, to assess the presence of underwater cultural heritage. NTNU University Museum has 
+reviewed the video material and has not identified any underwater cultural heritage or anomalies that could 
+represent such.
+In addition, on 02.02.2023, we received a notification concerning future applications for aquaculture.
+Risk Assessment in Aquaculture Applications – Corals and Vulnerable Biodiversity
+“The County Governor of Trøndelag and Trøndelag County Authority wish to strengthen the knowledge base 
+regarding the impact on vulnerable species and habitats in connection with the processing of aquaculture 
+applications. Current knowledge about the presence of valuable and vulnerable species in the marine 
+environment is very limited. We therefore require that future applications include an assessment of the risk 
+that the aquaculture facility may conflict with vulnerable species and habitats. The result of the risk 
+assessment will determine whether a physical survey is necessary”.
+2.7 Scaling estimates 
+Please see the Final Report JIP Seaweed Carbon Solutions for a discussion around estimated costs of scaling 
+the seafarm to accommodate a biomass production towards the demonstration scenario of 10.000t/WW
+Table 1 Estimated CAPEX for scaling the ocean cultivation units towards a 1M/tonnes sceanrio
+Ocean cultivation Units/Seafarms Capasity tonn/y Estimated CAPEX
+SINTEF pilot - Storflua 500 10-12 MNOK
+Industry case 26,000 0,5-0,7 MRDNOK
+Upscaled industry case 100,000 2-3 MRDNOK
+Roadmap goal 1Mtonnes 1,000,000 20-25 MRDNOK
+Copied from Almås et al. Veikart for industriell dyrking av tare i Trøndelag - SINTEF
+Applying an optimised sea farm capacity of 500 tonnes WW, and based on SCS JIP data, the next offshore 
+cultivation rig is estimated to cost 10MNOK installed .
+Budget estimations for major items (sea farm and biomass production) in a demonstration phase with a 
+production of 10.000tonnes WW is included, based on the data we have from the JIP Seaweed Carbon 
+Solutions project, note that these are not commercial prices.
+In dialogue with a commercial producer, outsourcing the production of 500 tonnes WW over 2years (250t/Y), 
+the cost of production until acid preserved at the dock, would cost approx. 11.5MNOK in a first estimate. 
+Leaving us with a current price of 23NOK/kg for near shore cultivation. The estimate does not include any
+optimisation of yield or technology, hence possible cost reductions, scaling this as is to 10.000tonnes will 
+
+--- p71 ---
+Project no.
+302006421-1
+Project Memo No.
+1-1
+Version
+Version 5
+17 of 20
+result in a total cost of 230MNOK for the produced biomass. By comparison, the Roadmap for 
+industrialisation of seaweed cultivation in Trøndelag 3 estimates, based on quite a few assumptions, a cost 
+of production of biomass of approximately 11NOK/kg WW.
+However, both significant technological advancements and cost reductions are to be expected as the 
+industry develops, through optimised sea farm design and utilisation, cultivation methods, increased yields
+and cost of production, enabling scaling and exploiting economies of scale.
+All SCS JIP numbers (RnD) should be reviewed and compared with realistic market prices before any 
+significant scaling can be justified.
+3 Changes and amendments
+10.11.2022 The formal decision to change the location was voted on in the JIP Steering Committee 
+(Endringsordre) From MRFK to TFK
+Reduced area and sea farm adjusted to meet requirements from stakeholders during the licensing 
+process
+4 Discussion
+4.1 License application, site and upscaling
+The license application had to be adjusted and changed several times during negotiations with the 
+Fishermen’s Association. The final version, dated June 23, 2023, is the version approved by TrøndelagCounty 
+authority. Storflua is approved for an area of 20.5 ha, and the permit is limited to “emissions” from the 
+cultivation of macroalgae corresponding to an annual production of 800 tonnes WW at the site. Still, this 
+represents a significant reduction from the initial plans for the SCS project, both in terms of size and related 
+production volumes.
+The permit allows for the cultivation of several species at the site. The permit does not allow for areal 
+expansion of the site without a further application and licensing process. Expanding the surface area of the 
+farm involves taking into consideration areal conflicts with marine protected areas and possible future 
+expansion of these, as well as military activities (cf the report from WP2). Requirements from the County 
+Governor, applying to future license applications and applications for expansions of the site, further involve
+mapping impacts of seaweed cultivation on corals and other vulnerable species. 
+The biomass yield from Storflua seems to be relatively high, but there might be other exposed sites that are 
+more easily operated. Selection of a new site involves LCAs for design, construction, and choices of materials, 
+and thus involve substantial costs even in planning. 
+3 Veikart for industriell dyrking av tare i Trøndelag - SINTEF
+
+--- p72 ---
+Project no.
+302006421-1
+Project Memo No.
+1-1
+Version
+Version 5
+18 of 20
+4.2 Potential for seaweed aquaculture with offshore wind/energy and repurposing of 
+existing offshore O&G assets
+Both large-scale and extensive seaweed aquaculture planning must consider co-existence with other marine 
+industries, in particular in context of the “30x30”-target of 30% protection and 30% restoration of all sea 
+and land areas by 2030 in the Kunming-Montreal Global Biodiversity Framework. The potential for 
+Integrated Multi-Trophic aquaculture with salmon and kelp has been evaluated previously4 and though a lot 
+or research remains along this line, we will focus on
+Evaluating the possibility of integration with and repurposing of existing offshore oil and gas assets 
+for seaweed aquaculture.
+Evaluating the potential benefits of integrating with offshore ocean wind energy farms. 
+4.2.1 Repurposing and integration of O&G assets for seaweed aquaculture
+One advantage of siting large-scale seaweed aquaculture in offshore conditions is that the natural potential 
+for biomass production seems to be greater there 5. The cultivation trials at Storflua indicate that this 
+hypothesis, based on the state-of-the-art knowledge and ocean modelling, may indeed be correct. Some 
+disadvantages are loss of accessibility and greater bottom depths. The latter is technically challenging, and 
+both are challenging in terms of economy and the energy (carbon) requirements for farm installation and 
+operation. 
+Integration of seaweed cultures with already existing O&G installations might provide mooring options that 
+are a lot cheaper than siting aquaculture by itself. In terms of operations, already existing infrastructure and 
+operational routines might be an advantage in O&G areas to other offshore regions. There might be 
+restrictions related to safety, operations of and access to the O&G installations. Repurposing O&G facilities 
+that will be shut down to operations would be an advantage as there will be less conflict between operations. 
+Thus, by integrating activities, existing O&G installations may serve as operational hubs, and might even 
+offer helipads for easy (though costly) access of personnel.
+There is a risk that crude oil from spills or leaks or produced water components from oil production might 
+be taken up in cultivated seaweeds. Some seaweed species, in particular kelps, have a relatively low lipid 
+content, so that bioaccumulation of, e.g., PAHs may not be a great problem. Monitoring of the chemical 
+composition of the biomass is necessary regardless of the locations, but maybe special care should be taken 
+if the seaweeds are grown in the vicinity of O&G facilities.
+4.2.2 Co-existence and integration of ocean energy with seaweed cultures
+Co-use of ocean areas for seaweed cultivation and offshore wind has been discussed ever since “modern” 
+(2008-present) large-scale seaweed aquaculture was first suggested. As for O&G there are many apparent 
+advantages of co-siting apart from better area use, like common infrastructure, safety procedures, and 
+4 Broch OJ et al (2013) Modelling the cultivation and bioremediation potential of Saccharina latissima in close proximity 
+to an exposed salmon farm in Norway. Aquacult Environ Interact 4:187-206 doi: 10.3354/aei00080; Fossberg J et al
+(2018) The potential for upscaling of kelp ( Saccharina latissima) cultivation in salmon-driven integrated multi-trophic 
+aquaculture (IMTA) Front. Mar. Sci. 5:418; doi:10.3389/fmars.2018.00418. 
+5 Broch OJ, Alver MO, Bekkby T, Gundersen H, Forbord S, Handå A, Skjermo J, Hancke K. (2019) Kelp cultivation potential 
+in coastal and offshore regions of Norway. Front. Mar. Sci. 5:529; https://doi.org/10.3389/fmars.2018.0059   
+
+--- p73 ---
+Project no.
+302006421-1
+Project Memo No.
+1-1
+Version
+Version 5
+19 of 20
+logistics. Obvious disadvantages are the need to consider conflicts between the moorings and operations of 
+the seaweed and wind farms. One should also consider potential stakeholder conflicts, within the ocean 
+wind regions, between seaweed aquaculture and other marine interests and industries like fisheries.
+In order to optimize technical solutions, management, logistics and area use, it is important that any area 
+for combined seaweed and wind farming is planned as such from the beginning. Adding seaweeds as an 
+“afterthought” will potentially diminish the added value substantially. 
+Ocean wind farms (OWFs) are sited offshore and hence in exposed conditions. We have seen in Section 2 
+that generally speaking offshore conditions may sustain a high seaweed biomass production. Presently, an 
+area of around 56 000 km2 is presently being considered for potential offshore wind siting 6. Hence there is 
+a huge potential for seaweed cultivation in ocean wind regions. Examples of the simulated kelp cultivation 
+potential in three (more or less randomly) selected regions being considered for OWF are given in Fig. 11,
+based on the same data as Fig. 1. Allocating 1 % of the area in each of the regions in Fig. 11 to kelp cultivation
+might yield around 1 million t fresh weight kelp (using the average production figures from each region for 
+the period September-June), which is enough to cover the kelp biomass needs for many years. Ocean wind 
+turbines are sparsely distributed within their allocated area (~1 km or more between each). This indicates 
+that co-siting of OWF and kelp cultures is feasible, even if ample space is allocated to safety distances, 
+operations and logistics. 
+  
+Figure 11.  The simulated kelp (S. latissima) cultivation potential in three selected regions identified
+for potential ocean offshore wind siting (Source: NVE, https://veiledere.nve.no/havvind/strategisk-
+konsekvensutredning-av-vindkraft-til-havs-del-1/kart/interaktivt-kart/). Left: Vestavind G. Middle: 
+Nordvest B. Right: Nordavind B. The areas of the regions displayed on top are not quite accurate. 
+In terms of carbon uptake and sequestration potential, the “1 % of the areas” maysustain a potential carbon 
+sequestration of > 12, 000 t C in addition to the 30,000 t C captured in the biomass (Table 1). This might 
+contribute to the total carbon balance of the OWF regions.
+Seaweed aquaculture contributes several ecosystem services that might contribute to offsetting detrimental 
+effects of OWF. These include increased O 2-concentrations, higher pH, and habitats for pelagic organisms. 
+6 See the interactive map of NVE: https://veiledere.nve.no/havvind/strategisk-konsekvensutredning-av-vindkraft-til-
+havs-del-1/kart/interaktivt-kart/
+
+
+--- p74 ---
+Project no.
+302006421-1
+Project Memo No.
+1-1
+Version
+Version 5
+20 of 20
+Whether seaweed cultures forming an “artificial” habitat for e.g. small fish etc should be considered solely 
+a benign effect is a matter of debate and definition.
+Table 1. The potential for biomass cultivation yields, carbon uptake and -turnover for the three regions 
+indicated in Fig. 1. The calculations for “passive” release of C to the ocean are based on Neves et al (2025)7
+Using ~1 % of the areas in Fig. 1
+Wet weight biomass cultivation potential (harvested/harvestable) 1,000,000 t FW
+Dry weight biomass (assuming 10 % dry matter content) 100,000 t DW
+Carbon in biomass at harvest (assuming 30 % C in dry matter) 30,000 t C
+CO2 equivalents in biomass at harvest 110,000 t CO2
+Particulate Organic Carbon released to the ocean during cultivation 
+“passives”
+7,800 t C
+Dissolved Organic Carbon released to the ocean during cultivation, 
+“passives”
+5,000 t C
+Total carbon released to the ocean during cultivation 12,800 t C
+Total CO2 equivalents released to the ocean during cultivation, 
+potentially sequestered
+46,000 t C
+5 Outlook and Recommendations
+Future management of areas for seaweed aquaculture, both inside and outside of the baseline, 
+should allow for sufficient space to develop seaweed aquaculture. Sound planning will streamline 
+the permit application process and minimize the potential for conflicts.
+Areal planning should consider areas suitable for seaweed aquaculture, and in particular areas that 
+might need have other properties than traditional finfish aquaculture. For example, seaweed 
+aquaculture requires a sufficient supply of dissolved nutrients, an aspect not relevant for salmon 
+aquaculture. 
+Co-use of areas for, e.g., seaweed aquaculture and ocean energy production should be considered. 
+Benefits are easier handling of logistics, safety, and infrastructure, and a better use of the allocated 
+areas.
+One to a few percent of the area in each of the regions presently being considered for ocean offshore 
+wind are sufficient for production of the seaweed biomass needed in the foreseeable future, not 
+taking into account specific properties (e.g. nutritional content) of the biomass.
+7 Neves L, Smeby K, Broch OJ, Johnsen G, Ardelan MV, Skjermo J (2025) Particulate and dissolved organic carbon losses 
+in high latitude seaweed farms Sci. Tot. Env 982:179677 https://doi.org/10.1016/j.scitotenv.2025.179677
+
+--- p75 ---
+
+
+--- p76 ---
+
+
+--- p77 ---
+
+
+--- p78 ---
+
+
+--- p79 ---
+
+
+--- p80 ---

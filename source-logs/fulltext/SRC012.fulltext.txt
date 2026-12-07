@@ -1,0 +1,4400 @@
+Certificates
+Projects
+Protocols
+Log in
+Get started
+Biochar Production and Storage
+v1.4
+About
+Content
+Referenced modules
+Changelog
+Contents
+1
+Summary
+2
+Sources and Reference Standards & Methodologies
+3
+Future Versions
+4
+Applicability
+5
+Environmental & Social Safeguarding
+5.1
+Overarching Principles
+5.1.1
+Governance and Legal Framework
+5.2
+Risk Mitigation Strategies
+5.2.1
+Environmental Safeguards
+5.2.2
+Social Safeguards
+5.2.2.1
+Stakeholder Engagement
+5.2.3
+Adaptive Management
+6
+Relation to Isometric Standard
+6.1
+Project Design Document
+6.2
+Verification and Validation
+6.2.1
+Verification Materiality
+6.2.2
+Site Visits
+6.2.3
+Verifier Qualifications & Requirements
+6.3
+Ownership
+6.4
+Additionality
+6.5
+Uncertainty
+6.5.1
+Reporting of Uncertainty
+6.6
+Data Sharing
+7
+System Boundary & Project Baseline
+7.1
+System Boundary & GHG Emissions Scope
+7.1.1
+Activities integrated into existing practices
+7.2
+Baseline
+8
+Net CDR Calculation
+8.1
+Calculation Approach and Reporting Period
+8.2
+Calculation of CO₂eRemoval, RP
+8.3
+Calculation of CO₂eStored, RP
+8.3.1
+Calculation of Cbiochar
+8.3.1.1
+At the Production Batch
+8.3.1.2
+At the Storage Batch
+8.3.2
+Frequency of Measurement
+8.3.2.1
+Method A: Sampling Every Batch
+8.3.2.1.1
+Sampling Requirements
+8.3.2.2
+Method B: Sampling a Production Process
+8.3.2.2.1
+Conservative Estimation of Carbon in Unsampled Batches
+8.3.2.2.2
+Treatment of Carbon Content Measurement Outliers
+8.3.2.2.3
+Sampling Requirements
+8.3.3
+Minimum Number of Samples per Batch
+8.3.4
+Ensuring Representative Sampling
+8.4
+Measurement of Mass of Biochar Stored
+8.4.1
+Required Documentation - CO2eStored, RP
+8.4.1.1
+Production and Storage Monitoring
+8.4.1.2
+Loss Accounting
+8.5
+Calculation of CO₂eCounterfactual, RP
+8.6
+Calculation of CO2eEmissions,RP
+8.6.1
+Calculation of CO₂eEstablishment, RP
+8.6.2
+Calculation of CO₂eOperations, RP
+8.6.3
+Calculation of CO₂eEnd-of-life, RP
+8.6.4
+Calculation of CO₂eLeakage, RP
+8.6.5
+Emissions Accounting Requirements
+8.6.5.1
+Co-Product Allocation
+8.6.5.1.1
+Emissions Allocation Based on Energy Content
+9
+Pyrolysis Reactor System Requirements
+9.1
+Acceptable Technologies
+9.2
+System Design Requirements
+9.2.1
+Design Diagram Requirements
+9.2.2
+Construction Considerations
+9.2.3
+Reactor Maintenance
+10
+Emissions Testing Requirements
+10.1
+Operation Emissions
+10.1.1
+Quantification of Emissions
+10.1.1.1
+Option 1 - Direct Continuous Measurement CO2e, RP
+10.1.1.1.1
+Measurement Requirements
+10.1.1.1.2
+Required Records
+10.1.1.2
+Option 2 - Regular Emissions Testing for CO2eOperations, RP
+10.1.1.2.1
+Required Records
+10.1.2
+Permissible Routes for Gaseous Emissions
+10.1.2.1
+Venting
+10.1.2.2
+Venting After an Emissions Control System
+10.1.2.3
+Combustion of Pyrolysis Gasses for Energy Recovery
+10.1.2.4
+Provision of Gasses to a Third Party Consumer
+10.1.3
+Other Pathways of Gaseous Loss
+10.1.3.1
+Leakage Monitoring Requirements
+10.1.3.2
+Alternative Approaches to Leakage Verification
+10.1.3.2.1
+Continuous System Pressure Monitoring
+10.1.3.2.2
+Regular Leakage Testing
+11
+Additional Guidance on the Condensable (bio-oil) Fraction
+12
+Storage
+13
+Acknowledgements
+14
+Definitions and Acronyms
+15
+Appendix 1: Risk of Reversal Questionnaire
+16
+Relevant Works
+Footnotes
+1.0
+Summary
+Summary
+
+This Protocol provides the requirements and procedures for the calculation of net carbon dioxide equivalent (CO2e) Removal from the atmosphere through the production of biochar and its durable Storage.
+
+Biochar is a chemically durable, carbon-rich solid material produced from the pyrolysis of biomass. Pyrolysis is a thermochemical conversion process, where biomass is heated in an oxygen free environment to produce a mixture of solid biochar as well as condensable and non-condensable gasses. This process chemically stabilizes the carbon in the biomass, originally captured by plants through photosynthesis, preventing it from returning to the atmosphere through natural decomposition, or combustion, and thereby contributing to long-term carbon removal.
+
+Upon production, all biochar consists of a reactive organic carbon pool, the more easily degradable compounds, and a non-reactive fraction, the stable polyaromatic structures. The proportions of which are highly affected by the biomass feedstock composition, as well as the pyrolysis conditions it is exposed to. There are a growing number of examples of biochar being stable in the environment at centennial and millennial scale. One of the most-cited and tangible examples of this is Terra Preta - soil enriched with biochar in the Amazon Basin, which has been radiocarbon-dated to up to 7,000 years 1. Demonstrating the remarkable durability of biochar, even in some of the most extreme tropical soil environments that are known for their rapid breakdown and cycling of nutrients and organic matter. Alongside Terra Preta and other global analogues in Europe2, Australia3, and Africa4, there are numerous examples of char that persists for millennia in soils, including that produced by wildfires5, 6, 7.
+
+Biochar's chemical properties, dictate its durability by influencing its stability and how it interacts with its environment. Generally, feedstocks exposed to higher temperature (> 500°C) pyrolysis conditions translate to increased biochar stability, leading to the formation of a larger volume of stable polyaromatic structures8. Polyaromatic structures are highly recalcitrant to both biotic (through the action of marco- and micro- organisms and plants) and abiotic (UV, oxidation, temperature and moisture) breakdown9. A higher H/C ratio indicates less stable biochar, while a high degree of aromatic carbon (low H/C) and low oxygen content (low O/C ratio) signifies greater chemical stability and durability, especially from biochar produced at high temperature.
+
+Isometric offers several storage options for biochar, theses include application to soil, burial in the shallow subsurface, and incorporation into materials in the built environment. In each of these settings, a substantial fraction of the organic carbon content can be stored durably. Nevertheless, this Protocol adopts a conservative approach to crediting, with only the highly durable fraction of the organic carbon content of the biochar being eligible for the generation of Certificates.
+
+All quantification of biochar durability for carbon crediting to date are based on modeling studies using the initial biochar characteristics, namely H:C ratios, or comparison to geological (inertinite) proxies combined with the organic carbon (Corg) content. The production process through which the biochar is created and the Module through which the biochar is being stored will determine which method is most appropriate for quantifying durability and the associated carbon crediting duration.
+
+This Protocol sets out the requirements and methods for quantification of the gross amount of CO2 removed via the production and durable storage of biochar and all cradle-to-grave life-cycle Greenhouse Gas (GHG) emissions associated with the process, to determine the gross carbon dioxide equivalent (CO2e) removal. It is developed to adhere to the requirements of ISO 14064-2: 2019 – Greenhouse Gasses – Part 2: Specification with guidance at the Project level for quantification, monitoring, and reporting of greenhouse gas emission reductions or removal enhancements. Ensuring that:
+
+Consistent, accurate procedures are used to measure and monitor all aspects of biochar production and storage to enable accurate accounting of net CO2e removals;
+Consistent system boundaries and calculations are utilized to quantify net CO2e removals;
+Requirements are met to ensure the CO2e removals are additional; and
+Evidence is provided and verified by independent third parties to support all net CO2e removal claims.
+2.0
+Sources and Reference Standards & Methodologies
+Sources and Reference Standards & Methodologies
+
+This Protocol is compliant with the following standards and Protocols:
+
+The Isometric Standard
+ISO14064-2: 2019 - Greenhouse Gases - Part 2: Specification with guidance at the Project level for quantification, monitoring, and reporting of greenhouse gas emission reductions or removal enhancements
+
+Additional reference standards that inform the requirements and overall practices incorporated in this Protocol include:
+
+ISO14064-3:2019 - Greenhouse Gases - Part 3: Specification with Guidance for the verification and validation of greenhouse gas statements
+ISO14040:2006 - Environmental Management - Lifecycle Assessment - Principles & Framework
+ISO14044:2006 - Environmental Management - Lifecycle Assessment - Requirements & Guidelines
+
+Additional principles that were considered in the development of this Protocol and aligned with, where feasible, include:
+
+The Core Carbon Principles (CCP), The Integrity Council for the Voluntary Carbon Market (ICVCM).
+Criteria for High-Quality Carbon Dioxide Removal: 2025 Edition, Carbon Direct and Microsoft.
+BS EN 15978:2011 Sustainability of construction works - Assessment of environmental performance of buildings - Calculation method.
+Support to the development of methodologies for the certification of industrial carbon removals with permanent storage - Review of carbon removals through biochar, European Commission, 2024.
+European Biochar Certificate Guidelines for a Sustainable Production of Biochar, Version 10.3.
+World Biochar Certificate – Guidelines for a Sustainable Production of Biochar and its Certification v1.1.
+
+Protocols and Methodologies that were assessed as part of a literature review during the development of this Protocol include:
+
+A Manual for Biochar Carbon Removal: Comparative guide for the certification of biochar production as a carbon sink (2024)
+Global Biochar C-Cink v3.1, Carbon Standard International
+Global Artisan C-Sink v2.1, Carbon Standards International
+Biochar Methodology for CO2 Removal Edition 2025 v1, Puro.earth
+VM0044 - Biochar Utilization in Soil and Non-Soil Applications, v1.2, Verra
+3.0
+Future Versions
+Future Versions
+
+This Protocol was developed based on the current state of the art, publicly available science regarding biochar production and storage. Because biochar production and storage is a novel Carbon Dioxide Removal (CDR) approach, this Protocol incorporates requirements that may be more stringent than some current relevant regulations or other Protocols related to biochar for CDR. In particular, requirements for demonstrating the Durability of biochar will be updated as the stability of carbon captured by biochar becomes better understood, and biochar degradation is proven to be limited. Nevertheless this Protocol adopts a conservative approach to crediting and risk to ensure the integrity of carbon Certificates issued against it.
+
+Additionally, this Protocol will be reviewed when there is an update to published scientific literature, government policies, or legal requirements which would affect net CO2e removal quantification or the monitoring guidelines outlined in this Protocol, or at a minimum of every 2 years.
+
+4.0
+Applicability
+Applicability
+
+This project applies to projects or processes which:
+
+Capture CO2 through the utilization of biomass feedstock to create biochar through pyrolysis.
+Stores the biochar in a stable environment covered by one of the associated biochar storage Modules.
+
+This Protocol applies to projects and associated operations that meet all of the following project conditions:
+
+The Project provides a net-negative CO2e impact (net CO2e removal) as calculated in the GHG Statement, in compliance with Sections 7 and 8 of this Protocol;
+The Project does not disproportionately harm underserved or marginalized communities, in compliance with the ESS section of the Isometric Standard and Section 5 of this Protocol;
+The Project is considered additional, in accordance with the requirements of Section 6.4 of this Protocol; and
+The Project provides long duration storage of CO2 (> 200 years).
+5.0
+Environmental & Social Safeguarding
+Environmental & Social Safeguarding
+5.1
+Overarching Principles
+Overarching Principles
+
+In line with the Isometric Standard, the issuance of Certificates under this Protocol is contingent upon the implementation, transparent reporting, and independent Verification of comprehensive safeguards. These safeguards cover environmental protection, social equity, community engagement, and respect for cultural values. Safeguard plans must be integrated into all major phases of the Project, with detailed reports made available to Stakeholders. Adherence to, and Verification of, these environmental and social safeguards is a mandatory condition for all Crediting Projects.
+
+5.1.1
+Governance and Legal Framework
+Governance and Legal Framework
+G-XEQ7-1
+
+Project Proponents must comply with national and local laws, regulations, and policies in line with the Isometric Standard. Project Proponents are required to document all activities conducted under the Project that necessitate environmental permits, including the permits obtained and the authorities that issued them, in the Project Design Document (PDD).
+
+G-P4ZX-1
+
+Where applicable, projects must also comply with international conventions and standards related to human rights and environmental protection, particularly when activities occur within or have foreseeable impacts on jurisdictions that are party to such agreements.
+
+5.2
+Risk Mitigation Strategies
+Risk Mitigation Strategies
+G-4REH-1
+
+The Project must assess environmental and social impacts across all project locations—including biomass sourcing areas, pyrolysis facilities, biochar deployment sites, and biomass or biochar transportation routes.
+
+G-C25V-1
+
+Appropriate measures must be in place to identify and eliminate potential risks to terrestrial and aquatic ecosystems and biodiversity. Where risks cannot be eliminated, the PDD must outline a project-specific mitigation plan that includes measures to monitor ecosystem health and address adverse effects. Refer to the ESS section of the Isometric Standard for further guidelines on environmental and social impacts.
+
+Environmental and social risk assessment in adherence with the ESS section of the Isometric Standard must be completed to identify potential risks, followed by the development of tailored mitigation plans. These plans must encompass specific actions to avoid, minimize or rectify identified impacts. Effective implementation of these measures must also be accompanied by a robust monitoring plan to detect negative impacts and stop projects when necessary.
+
+The severity of risks depends on site-specific conditions and on the intensity and duration of project activities. Each Project must conduct risk identification, assessment, avoidance, and mitigation planning in a way that reflects its own technical, environmental, and social context.
+The risks outlined in this Protocol represent a minimum set of required considerations. Additional risks may be identified by Isometric or the Project Proponent on a case-by-case basis and must be included in the PDD.
+
+5.2.1
+Environmental Safeguards
+Environmental Safeguards
+
+The Project Proponent must conduct an environmental risk assessment which adheres to the Environmental Impacts section of the Isometric Standard. Biochar Production and storage has the potential to contaminate of soil, water, or surrounding ecosystems through improper use. The specific nature and magnitude of these risks depend on factors such as feedstock composition, production technology, operating conditions, and storage practices and rates. Appropriate controls, monitoring, and compliance with relevant environmental standards are necessary to minimize potential impacts. For example, there is more environmental risk associated with biochar application to soils (particularly agricultural soils) due to the potential impact on ecosystem service provision, compared to biochar encapsulated in the built environment and low oxygen environments. All storage environments require at least a declaration of quantity of potential pollutants contained within the biochar, with lower thresholds in soil storage environments to mitigate environmental risk. Potential pollutants of concern for environmental and human health are listed below.
+
+Polycyclic Aromatic Hydrocarbons (PAHs) and heavy metals are pollutants of concern that may be found in biochar10,11:
+
+G-PA8A-1
+PAHs are organic molecules containing fused aromatic rings and are formed in biochar as a result of incomplete combustion or pyrolysis reactions. The type and concentration of PAHs may be dependent on feedstock type, pyrolysis temperature, and carrier gas10. PAHs are known carcinogens and exposure to PAHs may be associated with other adverse health effects12. Project Proponents must assess the potential environmental risks posed by polycyclic aromatic hydrocarbons (PAHs) from biochar application and describe in the PDD how these risks are being mitigated. Mitigation strategies may include adjusting the biomass feedstock source, modifying pyrolysis conditions, or applying pretreatment methods to reduce PAH concentrations in the biochar10.
+G-XKZM-1
+Heavy metals are metallic elements with high density, atomic weight, or atomic number that are often toxic at low concentrations. Total heavy metals concentration in the storage environment, following biochar application, must not exceed the limits established by the local authority where the Project is located. In the absence of local regulations, the Project Proponent must adhere to standards set by the European Union (EU) or the United States Environmental Protection Agency (US EPA). Justification behind the regulatory body selection must be provided in the PDD.
+G-C7E8-1
+Other pollutants of concern that may be present in biochar as a result of pyrolysis include polychlorinated biphenyls (PCBs), dioxins, and furans. Project Proponents must describe how potential environmental risks from these pollutants are screened and mitigated. Guidance on threshold levels and requirements for these parameters is provided in the relevant storage Module.
+G-JDP4-1
+
+Projects must evidence that pollutants are within the upper bound limits for the associated pollutants set by World Biochar Certificate (WBC).
+
+5.2.2
+Social Safeguards
+Social Safeguards
+
+The Project Proponent must conduct a social risk assessment which adheres to the Social Impacts section of the Isometric Standard. In particular, this should include specific risks to human health that may be associated with biochar production, application and/or storage during the Project, for example risk of dust inhalation during transport and application.
+
+5.2.2.1
+Stakeholder Engagement
+Stakeholder Engagement
+
+In accordance with the Stakeholder Input Process section of the Isometric Standard, Project Proponents must demonstrate active stakeholder engagement through a Stakeholder Input Process throughout project planning and operation, ensuring that all risk mitigation strategies contribute to sustainable project outcomes. Local stakeholders situated in the vicinity of the project site may contribute an in-depth understanding of the local system and provide invaluable insights and recommendations on the potential risks, necessary safeguards and specific monitoring needs. The Stakeholder Input Process must adhere to requirements outlined in the relevant section of the Isometric Standard, and evidence of these meetings must be submitted in the PDD.
+
+Community engagement is not required in biochar offtake locations where biochar is sold or transferred through a commercial transaction. However, where biochar is distributed or applied without financial exchange (e.g., donated or provided free of charge), the Project Proponent must conduct appropriate stakeholder consultation to ensure that recipients and local communities are informed of potential impacts and consent to its use.
+
+5.2.3
+Adaptive Management
+Adaptive Management
+R-BC4H-1
+
+Project Proponents must include in the PDD a plan for information sharing, emergency response and conditions for stopping or pausing a deployment.
+
+G-TNMF-1
+
+Plans for pausing or stopping a deployment must be in place in instances where there may be:
+
+Instrument malfunctions leading to data-gaps in required monitoring;
+Pollutants/metals of concern exceed thresholds outlined in the PDD;
+Regulatory non-compliance, e.g. danger to ecosystem health detected (such as by the local community or a government agency); or
+Compromised health and/or safety of workers and/or local stakeholders.
+6.0
+Relation to Isometric Standard
+Relation to Isometric Standard
+
+The following topics are covered briefly in this Protocol due to their inclusion in the Isometric Standard, which governs all Isometric Protocols. See in-text references to the Isometric Standard for further guidance.
+
+6.1
+Project Design Document
+Project Design Document
+
+For each specific Project to be evaluated under this Protocol, the Project Proponent must document project characteristics in a PDD as outlined in the Documentation section of the Isometric Standard. The PDD will form the basis for Project Validation and evaluation in accordance with this Protocol, and must include consideration of processes unique to biomass such as:
+
+Location information for biomass production, biomass pyrolysis, and the storage area, including project boundaries of the project area
+Conditions of biomass use prior to Project initiation
+Details on technologies, products, and services relevant to biochar production, including production rates, process parameters, and volumes
+Detailed biochar characterization according to requirements in one of the associated biochar storage Modules (Section 12)
+Description of any models used to quantify processes relevant to the calculation of CO2 removal that are not directly measurable, and
+Description of measurement methods for all required analyses, cross-referenced with relevant standards where applicable.
+6.2
+Verification and Validation
+Verification and Validation
+
+Projects must be validated and net CO2e removals verified by an independent third party, a Validation and Verification Body (VVB), consistent with the requirements described in this Protocol and in the V&V section of the Isometric Standard.
+
+The VVB must consider the following requisite components:
+
+Validate that feedstock adheres to the requirements listed in the Biomass Feedstock Accounting Module
+Verify that storage sites adhere to the requirements listed in the relevant storage Module (see Section 12)
+Verify that the quantification approach adheres to requirements of Section 8 of this Protocol and the relevant storage Module (see Section 12), including provision of required records
+Verify that the Environmental & Social Safeguards outlined in Section 5 of this Protocol are met
+Verify that the Project is compliant with requirements outlined in the Isometric Standard
+6.2.1
+Verification Materiality
+Verification Materiality
+
+The threshold for Materiality, considering the totality of all omissions, errors and mis-statements is 5%, in accordance with the Materiality section of the Isometric Standard.
+
+Verifiers must also verify the documentation of Uncertainty of the GHG Statement as required by the Uncertainty section of the Isometric Standard. Qualitative Materiality issues may also be identified and documented, such as:
+
+Control issues that erode the verifier’s confidence in the reported data
+Poorly managed documented information
+Difficulty in locating requested information
+Noncompliance with regulations indirectly related to GHG emissions removals or storage
+6.2.2
+Site Visits
+Site Visits
+
+Project Validation and Verification must incorporate site visits to project facilities in accordance with the requirements of ISO 14064-3, 6.1.4.2. This is to include, at a minimum, site visits during the first Validation or Verification of a Project, to the biomass pyrolysis site and the biochar application site.
+
+A site visit must occur at least once during each Project Validation. Additional site visits may be required if there are substantial changes to field operations over the course of a Project's Validation period, or if deemed necessary by Isometric or the VVB. Site visit plans are to be determined according to the VVB's internal assessment, in consultation with Isometric.
+
+In the instance of multiple application sites under a single verification event, a representative number of application sites can be selected for the site visits. Validators should, whenever possible, observe operation of the biochar processing and deployment to ensure full documentation of process inputs and outputs through visual observation and validation of instrumentation, measurements, and required data quality measures.
+
+6.2.3
+Verifier Qualifications & Requirements
+Verifier Qualifications & Requirements
+
+Verifiers and validators must comply with the requirements defined in the V&V section of the Isometric Standard. In addition, teams must maintain and demonstrate expertise associated with the specific technologies of interest, including biomass growth or production, biomass processing and pyrolysis, sampling, analysis, data processing, and material storage.
+
+Competency must be demonstrated in accordance with Isometric's VVB policy, for example based on the relevant sectoral scope accreditations in IAF MD 14, or another demonstration of relevant expertise for this Protocol and the selected storage Module(s).
+
+6.3
+Ownership
+Ownership
+
+CDR via biochar is often a result of a multi-step process (such as biomass growth, harvesting, transport, pyrolysis, processing, and storage), with activities in each step potentially managed and operated by a different operator, company, or owner. When there are multiple parties involved in the process, and to avoid Double Counting of net CO2e removals, a single Project Proponent must be specified contractually as the sole owner of the Certificates. Contracts must comply with all requirements defined in the Ownership section of the Isometric Standard.
+
+6.4
+Additionality
+Additionality
+
+The Project Proponent must be able to demonstrate Additionality through compliance with the Additionality section of the Isometric Standard. The baseline scenario and counterfactual utilized to assess additionality must be project-specific, and are described in Section 7.2 of this Protocol.
+
+Additionality determinations should be reviewed and completed at the time of initial verification or whenever project operating conditions change significantly, such as the following:
+
+Regulatory requirements or other legal obligations for project implementation change or new requirements are implemented, or
+Project financials indicate Carbon Finance is no longer required to incentivize the use of biochar for carbon removal, potentially due to, for example:
+Increased tipping fees for waste feedstocks
+Increased revenues from farmers paying for agronomic service
+Reduced rates for capital access, or
+Decreases in the effective cost of producing biochar due to increased revenue from co-product sales
+
+Any review and change in the determination of additionality shall not affect the availability of Carbon Finance and Certificates for the current or past Crediting Periods. If the review indicates the Project has become non-additional, this shall make The Project ineligible for future Certificates13.
+
+6.5
+Uncertainty
+Uncertainty
+
+The uncertainty in the overall estimate of the net CO2e removal as a result of the Project must be accounted for. The total net CO2e removed for a specific Reporting Period CO2eRemoval, RP, must be conservatively determined in accordance with the requirements outlined in the Uncertainty section of the Isometric Standard.
+
+6.5.1
+Reporting of Uncertainty
+Reporting of Uncertainty
+R-Z106-1
+
+Projects must detail and justify their uncertainty analysis and any uncertainty adjustments (e.g. %) applied in instances of high uncertainty.
+
+Including:
+
+G-1ZBS-1
+Emission factors utilized, as published in public, or other databases, used
+G-WXYR-1
+Values of measured parameters from process instrumentation, such as truck weights from weigh scales, flow rates from flow meters, electricity usage from utility power meters, and other similar equipment
+G-47P2-1
+Laboratory analyses, including analysis of carbon content of biochar
+G-BHDC-1
+Data used to model and estimate biochar degradation
+G-JV4P-1
+
+The uncertainty information should at least include the minimum and maximum values of a variable. More detailed uncertainty information should be provided if available, as outlined in the Uncertainty section of the Isometric Standard.
+
+In addition, a sensitivity analysis that demonstrates the impact of each input parameter’s uncertainty on the final net CO2e uncertainty must be provided. Details of the sensitivity analysis method must be provided such that a third party can reproduce the results. Input variables may be omitted from an uncertainty analysis if they contribute to a &lt; 1% change in the net CO2e removal. For all other parameters, information about uncertainty must be specified.
+
+6.6
+Data Sharing
+Data Sharing
+
+In accordance with the Isometric Standard, all evidence and data related to the underlying quantification of the net CO2e removal and environmental and social safeguards monitoring will be available to the public through Isometric's platform. This includes:
+
+Project Design Document
+GHG Statement
+Measurements taken and supporting documentation, such as calibration certificates
+Emission factors used
+Scientific literature used; and
+Proof of necessary permits.
+
+The Project Proponent can request certain information to be restricted (only available to authorized Buyers, the Registry and VVBs where it is subject to confidentiality. This includes emissions factors from licensed databases. However, all other numerical data produced or used as part of the quantification of net CO2e removal will be made available.
+
+7.0
+System Boundary & Project Baseline
+System Boundary & Project Baseline
+7.1
+System Boundary & GHG Emissions Scope
+System Boundary & GHG Emissions Scope
+
+The scope of this Protocol includes GHG sources, sinks and reservoirs (SSRs) associated with a biochar CDR project.
+
+A cradle-to-grave GHG Statement must be prepared encompassing the GHG emissions relating to the activities outlined within the system boundary.
+
+GHG emissions associated with The Project may be as direct emissions from a process or storage system or as indirect emissions from combustion of fuels, electricity generation, or other sources.
+
+G-D3PS-0
+
+Emissions must include all GHG SSRs within the system boundary, from the construction or manufacturing of each physical site and associated equipment, closure and disposal of each site and associated equipment, and operation of each process, including embodied emissions of equipment and consumables used in The Project. The Project Proponent is responsible for identifying all sources of emissions directly or indirectly related to project activities.
+
+G-MDE3-1
+
+Any emissions from sub-processes or process changes that would not have taken place without the CDR Project must be fully considered in the system boundary.
+
+G-VQ5D-1
+
+Any activity that ultimately leads to the issuance of Certificates must be included in the system boundary.
+
+G-30WQ-1
+
+The system boundary must include all SSRs controlled by and related to The Project, including but not limited to the SSRs in Figure 1 and Table 1. If any GHG SSRs within Table 1 are deemed not appropriate to include in the system boundary, they may be excluded provided that robust justification and appropriate evidence is provided in the PDD.
+
+Figure 1: Process flow diagram showing system boundary for biochar projects
+
+Table 1. Scope of activities and GHG SSRs to be included in the system boundary
+
+ACTIVITY
+
+	
+
+GHG SOURCE, SINK OR RESERVOIR
+
+	
+
+GHG
+
+	
+
+SCOPE
+
+	
+
+TIMESCALE OF EMISSIONS AND ACCOUNTING ALLOCATION
+
+
+
+
+Project Establishment
+
+	
+
+Equipment and materials manufacture
+
+	
+
+All GHGs
+
+	
+
+Embodied emissions associated with equipment and materials manufacture for project establishment (lifecycle Modules A1-314). To include product manufacture emissions for equipment, buildings, infrastructure and temporary structures.
+
+	
+
+Before project operations start - must be accounted for in the first Reporting Period or amortized in line with allocation rules See Section 8.6.1)
+
+
+
+
+Equipment and materials transport to site
+
+	
+
+All GHGs
+
+	
+
+Transport emissions associated with transporting materials and equipment to The Project site(s) (lifecycle Module A414).
+
+
+
+
+Construction and installation
+
+	
+
+All GHGs
+
+	
+
+Emissions related to construction and installation of the project site(s) (lifecycle Module A514). To include energy use for construction, installation and groundworks, as well as waste processing activities and emissions associated with land use change.
+
+
+
+
+Initial surveys and feasibility studies
+
+	
+
+All GHGs
+
+	
+
+Any embodied, energy and transport emissions associated with surveys or feasibility studies required for establishment of the project site.
+
+
+
+
+Misc.
+
+	
+
+All GHGs
+
+	
+
+Any SSRs not captured by categories above, for example staff transport.
+
+
+
+
+Operations
+
+	
+
+Biomass feedstock sourcing
+
+	
+
+All GHGs
+
+	
+
+Any embodied, energy and transport emissions associated with biomass cultivation and harvesting.
+
+	
+
+Over each Reporting Period - must be accounted for in the relevant Reporting Period (See Section 8.6.2)
+
+
+
+
+Biomass feedstock transport
+
+	
+
+All GHGs
+
+	
+
+Transport of biomass including to biomass processing site and all other transport of biomass ahead of biochar production.
+
+
+
+
+Biomass feedstock processing
+
+	
+
+All GHGs
+
+	
+
+Any embodied, energy and transport emissions associated with biomass feedstock processing.
+
+
+
+
+Pyrolysis
+
+	
+
+All GHGs
+
+	
+
+Emissions associated with pyrolysis including:
+
+Fuel use for start-up
+
+Energy use to run the plant
+
+maintenance of the project site(s), equipment, vehicles, buildings and infrastructure including activities associated with maintenance, repair, replacement and refurbishment
+
+use of consumables
+
+waste processing, including the environmentally responsible disposal of non-solid residues
+
+
+
+
+Direct emissions
+
+	
+
+All GHGs
+
+	
+
+Direct emissions released during pyrolysis. See Section 10.1.1 for calculation details.
+
+
+
+
+Biochar processing
+
+	
+
+All GHGs
+
+	
+
+Emissions associated with biochar processing and characterization including:
+
+energy use
+
+maintenance of the project site(s), equipment, vehicles, buildings and infrastructure including activities associated with maintenance, repair, replacement and refurbishment
+
+use of consumables
+
+waste processing
+
+
+
+
+Biochar transport
+
+	
+
+All GHGs
+
+	
+
+All transport of biochar including to biochar processing site and to the biochar storage site.
+
+
+
+
+Biochar storage
+
+	
+
+All GHGs
+
+	
+
+Emissions associated with biochar storage (e.g. spreading on agricultural fields) including:
+
+energy use through electricity or fuel consumption
+
+maintenance of the project site(s), equipment, vehicles, buildings and infrastructure including activities associated with maintenance, repair, replacement and refurbishment
+
+use of consumables
+
+waste processing
+
+land use change emissions associated with application requiring burial
+
+
+
+
+CO₂ Stored
+
+	
+
+CO₂ only
+
+	
+
+The gross amount of CO₂ removed and durably stored from a biochar project over a Reporting Period.
+
+
+
+
+Sampling required for MRV
+
+	
+
+All GHGs
+
+	
+
+Any embodied, energy and transport emissions associated with sampling for MRV purposes, including transportation to collect samples, shipping of samples for laboratory analysis and sample processing.
+
+
+
+
+Staff travel
+
+	
+
+All GHGs
+
+	
+
+Flight, car, train or other travel required for The Project operations, including contractors and suppliers required on site.
+
+
+
+
+Surveys
+
+	
+
+All GHGs
+
+	
+
+Equipment, energy use and transport associated with surveys e.g. ecological surveys.
+
+
+
+
+Misc.
+
+	
+
+All GHGs
+
+	
+
+Any SSRs not captured by categories above.
+
+
+
+
+End-of-Life
+
+	
+
+End-of-life of project facilities
+
+	
+
+All GHGs
+
+	
+
+Anticipated end-of-life emissions (lifecycle Modules C1-414). To include deconstruction and disposal of the project site(s), equipment, vehicles, buildings or infrastructure.
+
+	
+
+After Reporting Period - must be accounted for in the first Reporting Period or amortized in line with allocation rules (See Section 8.6.3)
+
+
+
+
+Misc.
+
+	
+
+All GHGs
+
+	
+
+Any emissions SSR not captured by categories above.
+
+Miscellaneous GHG emissions are those that cannot be categorized by the GHG SSR categories provided in Table 1.
+
+G-CJYA-1
+
+The Project Proponent is responsible for identifying all sources of emissions directly or indirectly related to project activities and must report any outside of the SSR categories identified as miscellaneous emissions.
+
+G-KWNM-1
+
+Emissions associated with The Project's impact on activities that fall outside of the system boundary of The Project must also be considered. This is covered under Leakage in Section 8.6.4.
+
+In some instances, the project activities may be integrated into existing activities, such as biochar spreading while tilling. Activities that were already occurring, and would continue to occur in the absence of The Project, may be omitted from the system boundary of the GHG accounting if evidence of this is provided.
+
+G-AAM1-1
+
+In line with the GHG Accounting Module v1.1, The Project must:
+
+Consider all GHGs associated with SSRs, in alignment with the United States Environmental Protection Agency’s definition of GHGs, which includes: carbon dioxide (CO2), methane (CH4), nitrous oxide (N20) and fluorinated gasses such as hydrofluorocarbons (HFCs), perfluorocarbons (PFCs), sulfur hexafluoride (SF6) and nitrogen trifluoride (NF3). For CO2 stored, only CO2 shall be included as part of the quantification. For all other activities all GHGs must be considered. For example, the release of CO2, CH4, and N2O is expected during diesel consumption;
+G-HMBB-1
+Quantify emissions in tonnes CO2 equivalent (t CO2e) using the 100-year Global Warming Potential (GWP) for the GHG of interest, based on the most recent volume of the IPCC Assessment Report (currently the Sixth Assessment Report); and
+Consider materiality of SSRs in line with Isometric requirements.
+7.1.1
+Activities integrated into existing practices
+Activities integrated into existing practices
+
+In some instances, Biochar project activities may be integrated into existing activities. Activities or portions of activities that were already occurring in the baseline and would have continued to occur without the Biochar project may be omitted from the system boundary, subject to the conditions set below.
+
+For the purpose of this provision, an "activity" may refer to an operational sub-unit, such as an individual trip leg, a single pass of field equipment, or a discrete processing step, where such sub-units can be cleanly delineated by equipment, timing, and physical scope. Where a pre-existing activity is partially modified by the project (for example, a transport trip whose route is extended to include project-specific stops, or a field operation whose pass is lengthened to include project inputs), the activity must be partitioned into:
+
+portions that are materially unchanged by the project, which may be excluded from the system boundary under this provision; and
+portions that are new, extended, or altered as a result of the project, which must remain within the system boundary and be quantified in the relevant sub-section of Section 8.5.
+
+An activity, or portion of an activity, may only be excluded where the Project Proponent can demonstrate all of the following:
+
+it was occurring as part of routine operations prior to project activities;
+it would have continued to occur in the absence of the Biochar project; and
+its scope, frequency, equipment, route, payload, and intensity are not materially altered as a result of project activities.
+
+Evidence supporting these conditions must be provided in the PDD. This must include either:
+
+Historic records documenting the activity prior to project start. Acceptable records include management logs, operational records, applicator invoices, or equivalent documentation; or
+A signed affidavit from the relevant operator (e.g., farmer, land manager, applicator, or equivalent party) confirming the activity was part of routine operations prior to the project.
+
+And the following:
+
+A signed affidavit from the relevant operator (e.g., farmer, land manager, applicator, or equivalent party) confirming:
+the equipment, route, timing, cadence, and intensity of the activity are not materially changed as a result of the Biochar project; and
+the activity would have continued at a comparable level absent the project.
+
+Where these conditions are met, only the emissions associated with the activity as it would have occurred in the baseline may be excluded. Any incremental emissions attributable to the project must remain within the system boundary and be accounted for in the relevant emissions sub-section.
+
+7.2
+Baseline
+Baseline
+
+The baseline scenario for biochar projects assumes that the activities associated with the biochar Project do not take place and that any infrastructure associated with the biochar Project is not built.
+
+Counterfactual storage assesses the CO2 that would have remained durable stored as biogenic carbon in the absence of The Project. This durably stored portion is ineligible for crediting as it is not environmentally additional. The counterfactual storage of all feedstocks must be quantified according to the Biomass Feedstock Accounting Module.
+
+See Section 2.4 of the Biomass Feedstock Accounting Module for requirements.
+
+8.0
+Net CDR Calculation
+Net CDR Calculation
+8.1
+Calculation Approach and Reporting Period
+Calculation Approach and Reporting Period
+
+The Reporting Period, RP, for biochar projects represents the interval of time over which removals are calculated and reported for verification. The equations used to calculate net CO2e removals will pertain to all GHG emissions and CO2 removals occurring over a Reporting Period. In most cases, the Reporting Period represents a timeframe covering a complete cycle of activities, including biomass feedstock sourcing, pyrolysis, biochar processing, and biochar storage.
+
+For all storage pathways associated with biochar, it is necessary to calculate the total carbon (as CO2e) stored in the biochar (
+𝐶
+𝑏
+𝑖
+𝑜
+𝑐
+ℎ
+𝑎
+𝑟
+C
+biochar
+	​
+
+). Guidelines for determining 
+𝐶
+𝑏
+𝑖
+𝑜
+𝑐
+ℎ
+𝑎
+𝑟
+C
+biochar
+	​
+
+ are provided in Section 8.3.1. These calculations depend on methodologies outlined in the relevant Storage Module and therefore must be applied in conjunction with the relevant storage Module calculations.
+
+In addition to 
+𝐶
+𝑏
+𝑖
+𝑜
+𝑐
+ℎ
+𝑎
+𝑟
+C
+biochar
+	​
+
+ quantification, an initial characterization is required to determine the amount of CO2 durably removed through biochar production. The specific requirements and methodologies for this assessment are provided in the relevant Storage Module.
+
+GHG emission calculations must include all emissions related to the project activities that occur within the Reporting Period. This includes: (a) any emissions associated with project establishment allocated to the Reporting Period (See Section 8.6.1) (b) any emissions that occur within the Reporting Period (See Section 8.6.2), c any anticipated emissions that would occur after the Reporting Period that have been allocated to the Reporting Period (See Section 8.6.3) and (d) emissions that occur outside of the system boundary that are associated with the Reporting Period (See Section 8.6.4).
+
+Total net CO2e removal is calculated for each Reporting Period, and is written hereafter as 
+𝐶
+𝑂
+2
+𝑒
+𝑅
+𝑒
+𝑚
+𝑜
+𝑣
+𝑎
+𝑙
+,
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Removal,RP
+	​
+
+. The final net CO2e removal quantification must be conservatively determined, giving high confidence that at a minimum, the estimated amount of CO2e was removed.
+
+In line with the Isometric Standard, this Protocol requires that Removal Certificates are issued ex-post. Certificates may be issued once CO2 has been durably stored in the identified storage reservoir.
+
+8.2
+Calculation of CO₂eRemoval, RP
+Calculation of CO₂eRemoval, RP
+
+Net CO2e removal for the production of biochar and its durable storage for each Reporting Period, 
+𝑅
+𝑃
+RP, can be calculated by Equation 1.
+
+𝐶
+𝑂
+2
+𝑒
+𝑅
+𝑒
+𝑚
+𝑜
+𝑣
+𝑎
+𝑙
+,
+𝑅
+𝑃
+=
+𝐶
+𝑂
+2
+𝑒
+𝑆
+𝑡
+𝑜
+𝑟
+𝑒
+𝑑
+,
+𝑅
+𝑃
+−
+𝐶
+𝑂
+2
+𝑒
+𝐶
+𝑜
+𝑢
+𝑛
+𝑡
+𝑒
+𝑟
+𝑓
+𝑎
+𝑐
+𝑡
+𝑢
+𝑎
+𝑙
+,
+𝑅
+𝑃
+−
+𝐶
+𝑂
+2
+𝑒
+𝐸
+𝑚
+𝑖
+𝑠
+𝑠
+𝑖
+𝑜
+𝑛
+𝑠
+,
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Removal,RP
+	​
+
+=CO
+2
+	​
+
+e
+Stored,RP
+	​
+
+−CO
+2
+	​
+
+e
+Counterfactual,RP
+	​
+
+−CO
+2
+	​
+
+e
+Emissions,RP
+	​
+
+
+(Equation 1)
+
+Where:
+
+𝐶
+𝑂
+2
+𝑒
+𝑅
+𝑒
+𝑚
+𝑜
+𝑣
+𝑎
+𝑙
+,
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Removal,RP
+	​
+
+ - the total net CO2e removal for the Reporting Period, RP, in tonnes of CO2e.
+𝐶
+𝑂
+2
+𝑒
+𝑆
+𝑡
+𝑜
+𝑟
+𝑒
+𝑑
+,
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Stored,RP
+	​
+
+ - the total CO2 removed from the atmosphere and stored as organic carbon in the biochar for the RP, in tonnes of CO2e.
+𝐶
+𝑂
+2
+𝑒
+𝐶
+𝑜
+𝑢
+𝑛
+𝑡
+𝑒
+𝑟
+𝑓
+𝑎
+𝑐
+𝑡
+𝑢
+𝑎
+𝑙
+,
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Counterfactual,RP
+	​
+
+ - the total counterfactual CO2 removed from the atmosphere and stored as organic carbon in the absence of The Project for the RP, in tonnes of CO2e.
+𝐶
+𝑂
+2
+𝑒
+𝐸
+𝑚
+𝑖
+𝑠
+𝑠
+𝑖
+𝑜
+𝑛
+𝑠
+,
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Emissions,RP
+	​
+
+ - the total GHG emissions for the RP, in tonnes of CO2e.
+
+Reversals which occur after Certificates have been issued are separately accounted for by the Appendix: Risk of Reversal Questionnaire, with further information provided in the relevant Storage Module, and are therefore not included in Equation 1.
+
+8.3
+Calculation of CO₂eStored, RP
+Calculation of CO₂eStored, RP
+
+The method of calculation for 
+𝐶
+𝑂
+2
+𝑒
+𝑆
+𝑡
+𝑜
+𝑟
+𝑒
+𝑑
+,
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Stored,RP
+	​
+
+ will depend on the method of storage. Refer to the relevant storage Module for requirements (see Section 12).
+
+8.3.1
+Calculation of C|biochar
+Calculation of Cbiochar
+
+The process of biochar production can be divided into several units from which Cbiochar can be calculated. These are:
+
+The production batch, 
+𝑝
+p, which typically consists of utilizing a single type of biomass feedstock, or a consistent blend of multiple feedstocks. This is subsequently converted to biochar through pyrolysis, and transported to a storage site for storage. The unique characteristics of the biomass used, the pyrolysis process, the produced biochar characteristics, transportation distances, and storage site characteristics will be the same for all of the biochar within a Production Batch. The term “Production Process” refers to the complete sequence of activities and operations that result in the creation of a “Production Batch”. The definition of a batch is project specific but must be a period of less than one month, even if the production process is consistent.
+Once a maximum production batch duration is defined for The Project it must be consistently applied across all sampling method. Production batches may be shorter than this threshold but must not exceed it.
+The production process, this refers to the systematic and consistent sequence of steps and methods used to convert biomass feedstock into biochar through pyrolysis. It is a collective set of biochar production batches generated using the same feedstock and under consistent pyrolysis conditions producing a stable and consistent output of biochar.
+Storage batch, this refers to biochar that is stored together, this may either be constituted of a single production batch, or multiple production batches (
+𝑛
+n) blended together prior to storage.
+
+𝐶
+𝑏
+𝑖
+𝑜
+𝑐
+ℎ
+𝑎
+𝑟
+C
+biochar
+	​
+
+ can be calculated for either at the production batch or storage batch (i.e. a blend of biochar) level
+
+R-6YSW-0
+
+Project Proponents must justify their intended approach for defining a production batch in the PDD.
+
+The two approaches are set out in the following sections:
+
+8.3.1.1
+At the Production Batch
+At the Production Batch
+
+Where biochar Production Batches are not blended prior to storage, is calculated as follows:
+
+𝐶
+𝑂
+2
+𝑒
+𝑆
+𝑡
+𝑜
+𝑟
+𝑒
+𝑑
+,
+ 
+𝑅
+𝑃
+,
+ 
+𝑝
+=
+𝐶
+𝑏
+𝑖
+𝑜
+𝑐
+ℎ
+𝑎
+𝑟
+,
+ 
+𝑝
+⋅
+𝑚
+𝑏
+𝑖
+𝑜
+𝑐
+ℎ
+𝑎
+𝑟
+,
+ 
+𝑝
+⋅
+44.01
+12.01
+CO
+2
+	​
+
+e
+Stored, RP, p
+	​
+
+=C
+biochar, p
+	​
+
+⋅m
+biochar, p
+	​
+
+⋅
+12.01
+44.01
+	​
+
+
+(Equation 2)
+
+Where:
+
+𝐶
+𝑂
+2
+𝑒
+𝑆
+𝑡
+𝑜
+𝑟
+𝑒
+𝑑
+,
+ 
+𝑝
+CO
+2
+	​
+
+e
+Stored, p
+	​
+
+ - the total CO2 removed for batch 
+𝑝
+p, in tonnes of CO2e
+𝐶
+𝑏
+𝑖
+𝑜
+𝑐
+ℎ
+𝑎
+𝑟
+,
+ 
+𝑝
+C
+biochar, p
+	​
+
+ - the concentration of C in the biochar stored in the production batch 
+𝑝
+p as weight percent
+𝑚
+𝑏
+𝑖
+𝑜
+𝑐
+ℎ
+𝑎
+𝑟
+,
+ 
+𝑝
+m
+biochar, p
+	​
+
+ - the total mass of biochar emplaced for storage from the production batch 
+𝑝
+p, in tonnes
+44.01
+12.01
+12.01
+44.01
+	​
+
+ - stoichiometric conversion factor from carbon mass to CO2 equivalent mass (molecular weight ratio)
+8.3.1.2
+At the Storage Batch
+At the Storage Batch
+
+The total amount of CO2 contained in the stored biochar can be calculated as follows.
+
+Where all biochar production batches are blended prior to storage:
+
+𝐶
+𝑂
+2
+𝑒
+𝑆
+𝑡
+𝑜
+𝑟
+𝑒
+𝑑
+,
+ 
+𝑅
+𝑃
+,
+ 
+𝑛
+=
+(
+∑
+all 
+𝑝
+ in batch 
+𝑛
+𝐶
+𝑏
+𝑖
+𝑜
+𝑐
+ℎ
+𝑎
+𝑟
+,
+ 
+𝑝
+⋅
+𝑚
+𝑏
+𝑖
+𝑜
+𝑐
+ℎ
+𝑎
+𝑟
+,
+ 
+𝑝
+100
+)
+×
+44.01
+12.01
+CO
+2
+	​
+
+e
+Stored, RP, n
+	​
+
+=
+	​
+
+all p in batch n
+∑
+	​
+
+100
+C
+biochar, p
+	​
+
+⋅m
+biochar, p
+	​
+
+	​
+
+	​
+
+×
+12.01
+44.01
+	​
+
+
+(Equation 3)
+
+Where:
+
+𝑛
+n - Storage Batch identifier
+𝑝
+p - Production Batch identifier
+𝐶
+𝑂
+2
+𝑒
+𝑆
+𝑡
+𝑜
+𝑟
+𝑒
+𝑑
+,
+ 
+𝑅
+𝑃
+,
+ 
+𝑛
+CO
+2
+	​
+
+e
+Stored, RP, n
+	​
+
+ - the total CO2 equivalent removed for storage batch n, in tonnes of CO2e
+𝐶
+𝑏
+𝑖
+𝑜
+𝑐
+ℎ
+𝑎
+𝑟
+,
+  
+𝑝
+C
+biochar
+	​
+
+,  p - the concentration of carbon in the biochar from production batch p, as weight percent
+𝑚
+𝑏
+𝑖
+𝑜
+𝑐
+ℎ
+𝑎
+𝑟
+,
+ 
+𝑝
+m
+biochar
+	​
+
+, p - the total mass of biochar from production batch 
+𝑝
+p included in storage batch 
+𝑛
+n, in tonnes
+44.01
+12.01
+12.01
+44.01
+	​
+
+ - stoichiometric conversion factor from carbon mass to CO2 equivalent mass (molecular weight ratio)
+8.3.2
+Frequency of Measurement
+Frequency of Measurement
+
+This Protocol provides two alternative methods for measuring and quantifying carbon content frequency. Method A requires measuring the carbon content of every production batch. Method B involves sampling only a representative proportion of production batches and applying conservative estimates to determine the carbon content of unsampled batches.
+
+R-S8K1-1
+
+The Project Proponent must include all relevant details of their sampling plan, including the number and frequency of sampling and analysis and clear justification of their sampling choice, in the PPD document.
+
+The preferred approach to sampling is as follows:
+
+≥ 3 independent samples must be collected per defined production batch to characterize variability within a production batch.
+These must be collected from points that are either spatially or temporally distributed across the batch and submitted to the laboratory as separate, independent samples.
+Each sample must be analyzed individually, providing a direct measure of between-sample heterogeneity and supporting more robust uncertainty estimation.
+
+For example, if a project defines a production batch as a seven-day period, samples must be collected on three randomly selected days within that period, with each sample submitted to the laboratory as an independent field sample.
+
+Any proposed alternative sampling approaches must be agreed with Isometric in advance.
+
+8.3.2.1
+Method A: Sampling Every Batch
+Method A: Sampling Every Batch
+G-F74T-0
+
+For a given Production Process using a specific feedstock, samples must be collected from an agreed-upon number of initial Production Batches, using Method A (sampling every batch). This initial sampling is required to generate sufficient data to estimate the carbon content of future Production Batches with an appropriate level of statistical confidence. The sample size must be determined through consultation with Isometric, with a minimum requirement of 30 samples, for example three replicate samples from 10 batches. Until this threshold is reached, Method A must be used.
+
+Using this method, the organic carbon content of a Production Batch must be determined through direct measurement, using one of the following approaches:
+
+Single-batch sampling
+For unblended biochar, which by definition originates from a single Production Batch, the biochar is sampled directly, and no further calculation is required.
+Multiple-batch sampling
+Where a Storage Batch is formed by blending biochar from multiple Production Batches, samples must be collected from each constituent Production Batch.
+The carbon content of the entire Storage Batch is then determined using a mass-weighted average of the carbon contents of the individual Production Batches, as calculated in Equation 3
+8.3.2.1.1
+Sampling Requirements
+Sampling Requirements
+
+Refer to the section “Minimum Number of Samples per Batch” for requirements on the acceptable minimum number of samples per Production Batch.
+
+Multiple samples must be taken per Batch and the mean
+
+𝐶
+𝑏
+𝑖
+𝑜
+𝑐
+ℎ
+𝑎
+𝑟
+C
+biochar
+	​
+
+ must be used in calculations.
+All supporting data used to calculate averages must be documented and reported.
+8.3.2.2
+Method B: Sampling a Production Process
+Method B: Sampling a Production Process
+G-2W0F-0
+
+Once the initial required dataset has been established, routine sampling should continue with adequate sample archiving. Sampling should occur at the same frequency as Method A. However, at least once every 10 production batches, a set of ≥ 3 samples from a single batch must be submitted for analysis and quantification.
+
+In exceptional cases, a different sampling frequency may be agreed upon with Isometric prior to verification, provided that the Production Process conditions can be demonstrated to remain stable throughout The Project.
+
+For the acceptable minimum number of samples to take per Batch, see minimum number of samples per Batch below.
+
+R-ADXG-0
+
+Alongside carbon, moisture is a key parameter used to calculate the mass of biochar stored and, therefore, the CO2e removed on a dry-mass basis. When Projects transition to Method B sampling, they must demonstrate one of the following:
+
+G-3J1B-0
+Dry weight is measured for every batch of biochar produced and this can be traced to the point of storage for example through volume based tracking; or
+G-Q6X0-0
+All batches are wetted to a consistent target moisture level to be confirmed in the PDD, with low variation between batches. Low variation is defined as a standard error of the mean (SEM) of less than 5% across all Method A samples.
+If moisture measurements analysed under Method B fall outside this threshold, the Project Proponent must return to measuring moisture in every batch until production stability is re-established; or
+G-AVRN-0
+Moisture is measured for every batch.
+8.3.2.2.1
+Conservative Estimation of Carbon in Unsampled Batches
+Conservative Estimation of Carbon in Unsampled Batches
+
+For batches which are not sampled, carbon content must be conservatively estimated, as follows:
+
+𝐶
+𝐵
+𝑖
+𝑜
+𝑐
+ℎ
+𝑎
+𝑟
+=
+𝜇
+𝐶
+𝐶
+−
+𝜎
+𝐶
+𝐶
+‾
+C
+Biochar
+	​
+
+=μ
+CC
+	​
+
+−σ
+CC
+	​
+
+
+(Equation 4)
+
+𝜎
+𝐶
+𝐶
+‾
+=
+𝜎
+𝐶
+𝐶
+𝑛
+𝑠
+𝑎
+𝑚
+𝑝
+𝑙
+𝑒
+𝑠
+σ
+CC
+	​
+
+=
+n
+samples
+	​
+
+	​
+
+σ
+CC
+	​
+
+	​
+
+
+(Equation 5)
+
+Where:
+
+𝜎
+𝐶
+𝐶
+‾
+σ
+CC
+	​
+
+ - the standard error of the mean of carbon content, across all eligible samples for this Production Process
+𝜎
+𝐶
+𝐶
+σ
+CC
+	​
+
+ - the standard deviation of carbon content, across all eligible samples for this Production Process
+𝑛
+𝑠
+𝑎
+𝑚
+𝑝
+𝑙
+𝑒
+𝑠
+n
+samples
+	​
+
+ - the number of eligible samples for this Production Process
+𝜇
+𝐶
+𝐶
+μ
+CC
+	​
+
+ - the mean carbon content of all eligible samples for this Production Process
+
+Eligible samples are those taken in the previous 6 months before a specific Production Batch was produced. Older samples may not be used. Samples must be from a demonstrably stable production process, evidenced by consistent production temperatures and residence times or durations.
+
+8.3.2.2.2
+Treatment of Carbon Content Measurement Outliers
+Treatment of Carbon Content Measurement Outliers
+
+This process applies only when Method B is used to calculate carbon content and must be applied to all carbon content measurements used in those calculations, regardless of which production batches were sampled.
+
+For a given Production Process, an outlier is defined as any individual carbon content measurement, 
+𝑚
+m, that lies more than three standard deviations (
+𝜎
+𝐶
+𝐶
+σ
+CC
+	​
+
+) above or below the mean (
+𝜇
+μ):
+
+𝑚
+>
+𝜇
++
+3
+𝜎
+𝐶
+𝐶
+or
+𝑚
+<
+𝜇
+−
+3
+𝜎
+𝐶
+𝐶
+m>μ+3σ
+CC
+	​
+
+orm<μ−3σ
+CC
+	​
+
+
+To minimize the influence of extreme measurements, all outliers must be adjusted using winsorization, defined as follows:
+
+If 
+𝑚
+>
+𝜇
++
+3
+𝜎
+𝐶
+𝐶
+m>μ+3σ
+CC
+	​
+
+, set 
+𝑚
+𝑤
+=
+𝜇
++
+3
+𝜎
+𝐶
+𝐶
+m
+w
+	​
+
+=μ+3σ
+CC
+	​
+
+.
+If 
+𝑚
+<
+𝜇
+−
+3
+𝜎
+𝐶
+𝐶
+m<μ−3σ
+CC
+	​
+
+, set 
+𝑚
+𝑤
+=
+𝜇
+−
+3
+𝜎
+𝐶
+𝐶
+m
+w
+	​
+
+=μ−3σ
+CC
+	​
+
+.
+
+The winsorized measurement 
+𝑚
+𝑤
+m
+w
+	​
+
+ must then be used in all carbon content calculations.
+
+Calculation of 
+𝜇
+μ and 
+𝜎
+𝐶
+𝐶
+σ
+CC
+	​
+
+:
+
+𝜇
+μ and 
+𝜎
+𝐶
+𝐶
+σ
+CC
+	​
+
+ must be calculated from all historical carbon content measurements from the same production process taken within the six months preceding the removal date for which the carbon content is being calculated.
+When estimating carbon content for a sampled batch, only historical measurements should be used to calculate 
+𝜇
+μ and 
+𝜎
+𝐶
+𝐶
+σ
+CC
+	​
+
+. Samples from the batch currently being calculated must not be included.
+𝜎
+𝐶
+𝐶
+σ
+CC
+	​
+
+ must be calculated using the sample standard deviation formula.
+
+Winsorization may only be applied after a minimum of 30 measurements have been collected for the relevant production process to ensure statistical significance.
+
+The Project Proponent must:
+
+Track the frequency and distribution of outliers across Production Batches.
+Investigate if the number of outliers significantly exceeds the statistically expected frequency, as this may indicate a systematic issue with the Production Process or measurement method.
+Provide supporting evidence and corrective actions if requested during verification. Verification bodies (VVBs) may review outlier monitoring at their discretion.
+8.3.2.2.3
+Sampling Requirements
+Sampling Requirements
+Sample Eligibility
+Only samples collected within 6 months prior to a specific Production Batch may be used for carbon content estimation. Samples older than 6 months are not eligible.
+Random Sampling Protocol
+All batches must undergo random sampling to ensure representative carbon content measurements across production.
+The random sampling approach requires agreement with Isometric and documented in the PDD.
+Compliance Triggers
+A project review by Isometric will be triggered if either condition occurs within a 6-month period:
+Project Proponent fails to conduct required sampling on 3 or more occasions
+More than 3 measurements fall below 3 standard deviations from the mean
+Production Process Changes
+If a new Production Process is triggered, because of a change in feedstock or pyrolysis conditions, as per the definition in Section 8.3.1
+Or their are significant deviations in carbon content are detected (as defined in compliance triggers above)
+When a new Production Process is established, sampling must restart from zero with no historical data carried forward.
+8.3.3
+Minimum Number of Samples per Batch
+Minimum Number of Samples per Batch
+
+For all measurements, samples must be collected from a well-mixed and representative aliquot of the biochar. Unless otherwise agreed with Isometric, to account for potential variation within a single Production Batch, the following approach must be adopted:
+
+A minimum of three samples must be collected from each measured Production Batch.
+These samples must be representative of the full range of physical characteristics present in the batch (e.g., particle size, color, texture).
+8.3.4
+Ensuring Representative Sampling
+Ensuring Representative Sampling
+
+Samples must accurately represent materials designated for the storage pathway that will form the basis for certificate quantification. Biochar should be sampled in its final pre-storage condition, i.e., post-processing and at typical moisture levels. For storage in agricultural soils involving co-application with other substances (such as compost), sampling should occur before the blending process is performed.
+
+8.4
+Measurement of Mass of Biochar Stored
+Measurement of Mass of Biochar Stored
+
+The measurement of mass stored will depend on the storage Module being used. As such, it is for the Project Proponent to describe and justify their stated method of measurement in the PDD. Below are examples of accepted methods.
+
+Preferred Method: Weighbridge Measurement
+
+The mass of applied biochar is determined by weighing delivery trucks using calibrated scales at the application or delivery site. This measurement serves dual purposes:
+Proof of delivery to the storage/application site
+Accurate mass determination via difference between loaded and unloaded truck weights
+Scale Certification Requirements
+All truck scales must maintain current certification under applicable local, state, or federal legal-for-trade regulations. Testing and calibration must:
+Use certified weights meeting NIST Handbook 4415 specifications
+Be performed by state-certified entities
+Comply with all relevant local, state, and federal regulations
+
+Alternative Method: Documentation-Based Verification
+
+When truck scales are unavailable at the application or delivery site, Isometric may pre-approve alternative proof of delivery consisting of:
+Signed delivery receipt documents
+Bills of lading
+Photographic evidence of delivery
+
+When using this alternative method, the PDD must detail:
+
+All weight measurement procedures to be conducted at the production site
+Transportation Protocols and precautions to prevent mass loss during transit
+Chain of custody documentation
+8.4.1
+Required Documentation - CO|2|eStored, RP
+Required Documentation - CO2eStored, RP
+
+The Project Proponent must maintain the following records as evidence of gross CO2e stored in applied biochar:
+
+Delivery Records:
+Weigh scale tickets showing arrival and departure weights for each biochar delivery, or equivalent documentation
+Carbon Content Analysis:
+Analytical results from ASTM D5291 (or equivalent) carbon content analysis for each required batch
+Incident Documentation:
+Records of any spills during application operations, including quantity estimates of material released
+
+All carbon analysis results and application mass records (including weigh scale tickets) must be retained by the Project Proponent for verification purposes for a minimum of five years after the end of the monitoring period.
+
+8.4.1.1
+Production and Storage Monitoring
+Production and Storage Monitoring
+
+Biochar production, transportation, and storage processes must be continuously monitored to identify and document:
+
+Process upsets or equipment failures
+Resulting biochar spills or losses
+Quantification of lost material
+
+Any deviations should be reported to Isometric as soon as reasonably possible after discovery.
+
+8.4.1.2
+Loss Accounting
+Loss Accounting
+
+When process upsets result in biochar loss:
+
+Quantify the Loss: Measure and document the amount of biochar lost from each affected batch
+Adjust Delivery Records: Deduct the quantified loss from the delivered biochar amount recorded on delivery weigh tickets
+Allocate to Applications: Apply loss deductions directly to the specific biochar applications affected by each batch
+GHG Statement: Account for all documented losses in the GHG Statement for the relevant Project batch
+
+This ensures that only successfully delivered and stored biochar is credited for carbon storage in the Project's GHG accounting.
+
+8.5
+Calculation of CO₂eCounterfactual, RP
+Calculation of CO₂eCounterfactual, RP
+
+Type: Counterfactual
+
+The calculation of 
+𝐶
+𝑂
+2
+𝑒
+𝐶
+𝑜
+𝑢
+𝑛
+𝑡
+𝑒
+𝑟
+𝑓
+𝑎
+𝑐
+𝑡
+𝑢
+𝑎
+𝑙
+,
+ 
+𝑛
+CO
+2
+	​
+
+e
+Counterfactual, n
+	​
+
+, is determined by the requirements of the Biomass Feedstock Accounting Module.
+
+See Section 2.4 of the Biomass Feedstock Accounting Module
+
+8.6
+Calculation of CO|2|eEmissions,RP
+Calculation of CO2eEmissions,RP
+
+Type: Emissions
+
+𝐶
+𝑂
+2
+𝑒
+𝐸
+𝑚
+𝑖
+𝑠
+𝑠
+𝑖
+𝑜
+𝑛
+𝑠
+,
+ 
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Emissions, RP
+	​
+
+ is the total quantity of GHG emissions from operations and allocated embodied emissions for each Reporting Period 
+𝑅
+𝑃
+RP. This can be calculated as:
+
+𝐶
+𝑂
+2
+𝑒
+𝐸
+𝑚
+𝑖
+𝑠
+𝑠
+𝑖
+𝑜
+𝑛
+𝑠
+,
+ 
+𝑅
+𝑃
+=
+𝐶
+𝑂
+2
+𝑒
+𝐸
+𝑠
+𝑡
+𝑎
+𝑏
+𝑙
+𝑖
+𝑠
+ℎ
+𝑚
+𝑒
+𝑛
+𝑡
+,
+ 
+𝑅
+𝑃
++
+𝐶
+𝑂
+2
+𝑒
+𝑂
+𝑝
+𝑒
+𝑟
+𝑎
+𝑡
+𝑖
+𝑜
+𝑛
+𝑠
+,
+ 
+𝑅
+𝑃
++
+𝐶
+𝑂
+2
+𝑒
+𝐸
+𝑛
+𝑑
+−
+𝑜
+𝑓
+−
+𝑙
+𝑖
+𝑓
+𝑒
+,
+ 
+𝑅
+𝑃
++
+𝐶
+𝑂
+2
+𝑒
+𝐿
+𝑒
+𝑎
+𝑘
+𝑎
+𝑔
+𝑒
+,
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Emissions, RP
+	​
+
+=CO
+2
+	​
+
+e
+Establishment, RP
+	​
+
++CO
+2
+	​
+
+e
+Operations, RP
+	​
+
++CO
+2
+	​
+
+e
+End−of−life, RP
+	​
+
++CO
+2
+	​
+
+e
+Leakage,RP
+	​
+
+
+(Equation 6)
+
+Where:
+
+𝐶
+𝑂
+2
+𝑒
+𝐸
+𝑚
+𝑖
+𝑠
+𝑠
+𝑖
+𝑜
+𝑛
+𝑠
+,
+ 
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Emissions, RP
+	​
+
+ - the total GHG emissions for a Reporting Period, RP, in tonnes of CO2e.
+𝐶
+𝑂
+2
+𝑒
+𝐸
+𝑠
+𝑡
+𝑎
+𝑏
+𝑙
+𝑖
+𝑠
+ℎ
+𝑚
+𝑒
+𝑛
+𝑡
+,
+ 
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Establishment, RP
+	​
+
+ - the total GHG emissions associated with project establishment for a RP, in tonnes of CO2e, , see Section 8.6.1.
+𝐶
+𝑂
+2
+𝑒
+𝑂
+𝑝
+𝑒
+𝑟
+𝑎
+𝑡
+𝑖
+𝑜
+𝑛
+𝑠
+,
+ 
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Operations, RP
+	​
+
+ - the total GHG emissions associated with operational processes for a RP, in tonnes of CO2e, see Section 8.6.2.
+𝐶
+𝑂
+2
+𝑒
+𝐸
+𝑛
+𝑑
+−
+𝑜
+𝑓
+−
+𝑙
+𝑖
+𝑓
+𝑒
+,
+ 
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+End−of−life, RP
+	​
+
+ - the total GHG emissions that occur after the RP and are allocated to the RP, in tonnes of CO2e, see Section 8.6.3.
+𝐶
+𝑂
+2
+𝑒
+𝐿
+𝑒
+𝑎
+𝑘
+𝑎
+𝑔
+𝑒
+,
+ 
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Leakage, RP
+	​
+
+ - the GHG emissions associated with The Project’s impact on activities that fall outside of the system boundary of a Project, over a given RP, in tonnes of CO2e, see Section 8.6.4.
+
+The following sections set out specific quantification requirements for each variable.
+
+8.6.1
+Calculation of CO₂eEstablishment, RP
+Calculation of CO₂eEstablishment, RP
+
+GHG emissions associated with 
+𝐶
+𝑂
+2
+𝑒
+𝐸
+𝑠
+𝑡
+𝑎
+𝑏
+𝑙
+𝑖
+𝑠
+ℎ
+𝑚
+𝑒
+𝑛
+𝑡
+,
+ 
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Establishment, RP
+	​
+
+ should include all historic emissions incurred as a result of project establishment, including but not limited to the SSRs set out in Table 1.
+
+Project establishment emissions occur from the point of project inception through to before the first removal activity takes place. GHG emissions associated with project establishment may be amortized over the anticipated project lifetime, or per output of product. Rules on amortization are outlined in the GHG Accounting Module.
+
+See Section 7 of the GHG Accounting Module
+
+8.6.2
+Calculation of CO₂eOperations, RP
+Calculation of CO₂eOperations, RP
+
+GHG emissions associated with 
+𝐶
+𝑂
+2
+𝑒
+𝑂
+𝑝
+𝑒
+𝑟
+𝑎
+𝑡
+𝑖
+𝑜
+𝑛
+𝑠
+,
+ 
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Operations, RP
+	​
+
+ should include all emissions associated with operational activities including but not limited to the SSRs set out in Table 1. This includes direct emissions from pyrolysis, 
+𝐶
+𝑂
+2
+𝑒
+𝐷
+𝑖
+𝑟
+𝑒
+𝑐
+𝑡
+,
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Direct,RP
+	​
+
+, for which calculation and measurement details are set out in Section 10.1.1.
+
+For biochar projects, the Reporting Period begins when the activity associated with a batch of Removals begins, and ends upon application of biochar from that batch at the storage site. As an example, for Projects storing biochar in agricultural soils, the Reporting Period begins with biomass feedstock sourcing and ends with biochar application to agricultural soils. The Reporting Period may cover a set period of time, for example a one month period of activity, inclusive of biomass sourcing through to application on agricultural soils for batches of Removals that fall into that month.
+
+𝐶
+𝑂
+2
+𝑒
+𝑂
+𝑝
+𝑒
+𝑟
+𝑎
+𝑡
+𝑖
+𝑜
+𝑛
+𝑠
+,
+ 
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Operations, RP
+	​
+
+ emissions must be attributed to the Reporting Period in which they occur. Allocation may be permitted in certain instances, on a case by case basis, in agreement with Isometric.
+
+8.6.3
+Calculation of CO₂eEnd-of-life, RP
+Calculation of CO₂eEnd-of-life, RP
+
+𝐶
+𝑂
+2
+𝑒
+𝐸
+𝑛
+𝑑
+−
+𝑜
+𝑓
+−
+𝑙
+𝑖
+𝑓
+𝑒
+,
+ 
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+End−of−life, RP
+	​
+
+ includes all emissions associated with activities that are anticipated to occur after the Crediting Period until the end of the Project Commitment Period. This includes activities related to ongoing monitoring for Reversals.
+
+𝐶
+𝑂
+2
+𝑒
+𝐸
+𝑛
+𝑑
+−
+𝑜
+𝑓
+−
+𝑙
+𝑖
+𝑓
+𝑒
+,
+ 
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+End−of−life, RP
+	​
+
+ must be estimated upfront and allocated in the same way as set out for calculation of 
+𝐶
+𝑂
+2
+𝑒
+𝐸
+𝑠
+𝑡
+𝑎
+𝑏
+𝑙
+𝑖
+𝑠
+ℎ
+𝑚
+𝑒
+𝑛
+𝑡
+,
+ 
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Establishment, RP
+	​
+
+.
+
+Given the uncertain nature of 
+𝐶
+𝑂
+2
+𝑒
+𝐸
+𝑛
+𝑑
+−
+𝑜
+𝑓
+−
+𝑙
+𝑖
+𝑓
+𝑒
+,
+ 
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+End−of−life, RP
+	​
+
+ emissions, assumptions must be revisited at each Reporting Period and any necessary adjustments made.
+
+8.6.4
+Calculation of CO₂eLeakage, RP
+Calculation of CO₂eLeakage, RP
+
+𝐶
+𝑂
+2
+𝑒
+𝐿
+𝑒
+𝑎
+𝑘
+𝑎
+𝑔
+𝑒
+,
+ 
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Leakage, RP
+	​
+
+ includes emissions associated with a Project's impact on activities that fall outside of the system boundary of a Project.
+
+It includes increases in GHG emissions as a result of The Project displacing emissions or causing a knock on effect that increases emissions elsewhere. This includes emissions associated with activity-shifting, market leakage and ecological leakage.
+
+It is the Project Proponent's responsibility to identify potential sources of leakage emissions. At a minimum, biochar Projects must account for market leakage emissions associated with biomass feedstocks as set out in the Biomass Feedstock Accounting Module.
+
+𝐶
+𝑂
+2
+𝑒
+𝐿
+𝑒
+𝑎
+𝑘
+𝑎
+𝑔
+𝑒
+,
+ 
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Leakage, RP
+	​
+
+ emissions must be attributed to the Reporting Period in which they occur. Allocation may be permitted in certain instances, on a case by case basis in agreement with Isometric.
+
+See Section 2.5 of the Biomass Feedstock Accounting Module
+
+8.6.5
+Emissions Accounting Requirements
+Emissions Accounting Requirements
+
+GHG emissions accounting must be undertaken in alignment with the GHG Accounting Module v1.1, which ensures a consistently rigorous standard in how GHG emissions are quantified and reported between different CDR Projects and approaches. This includes:
+
+Requirements for data quality, including a detailed data quality hierarchy for activity data and emission factors;
+Consideration of materiality in emissions accounting;
+Emissions amortization requirements;
+By-product accounting relating to inputs to the process that are by-products; and
+Waste input accounting relating to inputs to the process that are wastes.
+
+Refer to the GHG Accounting module for guidance on GHG emissions accounting.
+
+The Energy Use Accounting Module v1.3 provides requirements on how energy-related emissions must be calculated for the Project so that they can be subtracted in the net CO₂e removal calculation. It sets out the calculation approach to be followed for intensive facilities and non-intensive facilities and acceptable emission factors.
+
+Energy emissions are those related to electricity or fuel usage. Examples of electricity usage may include, but are not limited to:
+
+Electricity consumption for pyrolysis activities;
+Processing equipment, motors, drives and instrumentation;
+Biomass pre-treatment, drying, densification or particle size reduction;
+Facility operations;
+Pyrolysis system start up;
+Electricity for building operation & management; and
+Electricity consumption for any biochar processing activities at the pyrolysis site or application site.
+
+Examples of fuel consumption may include, but are not limited to:
+
+Pyrolysis system start up;
+Pyrolysis reactor heating;
+Emission control (e.g. propane for flare co-firing or pilot);
+Handling equipment, such as fork trucks or loaders; and
+Fuel consumption of agricultural machinery for spreading.
+
+Refer to the Energy Use Accounting module for guidance on fuel and energy use emissions calculations.
+
+The GHG Accounting Module v1.1 provides requirements on how transportation and embodied emissions must be calculated for The Project so that they can be subtracted in the net CO₂e removal calculation.
+
+Embodied emissions are those related to the life cycle impact of equipment and consumables. They may include, but are not limited to:
+
+Process inputs or consumables:
+Catalysts;
+Water (for biomass pre-treatment or reactor cooling, not to be used during pyrolysis);
+Thermal oils used for heat transfer;
+Coolants used for biochar quench; and
+Gasses such as nitrogen used for process or instrumentation purges.
+Gasses, reagents or other materials used for operation of monitoring equipment and on-site analyzers; and
+Equipment:
+Pyrolysis reactor;
+Feedstock conveyors, augers, feed bins, and related equipment;
+Biochar quench or condenser units, including any heat transfer equipment, such as glycol chillers and pumps;
+Offgas emissions control systems, such as flares or oxidizers;
+Preparation or mixing equipment;
+Pumps, piping, and related equipment;
+Storage tanks;
+All support structures, facilities, and infrastructure, including steel platforms, framing, supports, concrete footings and building structures; and
+On-line analyzers, measurement equipment, or other such devices.
+
+Transportation emissions are those related to transportation of products and equipment. They may include, but are not limited to:
+
+Transportation of biomass to pyrolysis facility;
+Transportation of pyrolyzed biochar to storage site; and
+Transportation and shipping related to collecting samples for characterization.
+
+Refer to Section 4.1 and Section 4.2 of the GHG Accounting Module for guidance on embodied and transportation emissions calculations.
+
+8.6.5.1
+Co-Product Allocation
+Co-Product Allocation
+
+The biomass pyrolysis process may result in the production of co-products, such as bio-oil, pyrolysis gas (bio-gas), electricity and heat.
+
+Projects must follow the co-product allocation procedures described in Section 6.1 of the GHG Accounting Module v1.1. For projects where the CDR product(s) and co-products have a measurable energy content, the optional procedure outlined in Section 8.6.5.1.1 may be applied instead of the Procedures outlined in Section 6.1 of the GHG Accounting Module v1.1.
+
+8.6.5.1.1
+Emissions Allocation Based on Energy Content
+Emissions Allocation Based on Energy Content
+
+Emissions allocation may be undertaken based on energy content for shared processes in instances where all co-products, including CDR products, have a measurable energy content which can be expressed in Megajoules (MJ). Shared processes are defined as processes for which the CDR product and all co-products are mutually dependent on. Where this is not the case for all co-products, no allocation should be made based on energy content. In this section Net Calorific Value is defined as the amount of energy released by complete combustion, assuming the water vapor produced during combustion is not condensed and used.
+
+Equation 7 sets out the calculation procedure to be followed to apply emissions allocation based on energy content. When this procedure is followed, the term 
+𝐶
+𝑂
+2
+𝑒
+𝐸
+𝑚
+𝑖
+𝑠
+𝑠
+𝑖
+𝑜
+𝑛
+𝑠
+,
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Emissions,RP
+	​
+
+ in Equation 6 in Section 8.6 should be calculated based on Equation 7 for shared processes.
+
+𝐶
+𝑂
+2
+𝑒
+𝐸
+𝑚
+𝑖
+𝑠
+𝑠
+𝑖
+𝑜
+𝑛
+𝑠
+,
+𝑅
+𝑃
+=
+(
+𝐹
+𝐴
+𝑙
+𝑙
+𝑜
+𝑐
+𝑎
+𝑡
+𝑖
+𝑜
+𝑛
+,
+𝑅
+𝑃
+  
+∗
+  
+(
+𝐶
+𝑂
+2
+𝑒
+𝐸
+𝑠
+𝑡
+𝑎
+𝑏
+𝑙
+𝑖
+𝑠
+ℎ
+𝑚
+𝑒
+𝑛
+𝑡
+,
+𝑅
+𝑃
+  
++
+  
+𝐶
+𝑂
+2
+𝑒
+𝑂
+𝑝
+𝑒
+𝑟
+𝑎
+𝑡
+𝑖
+𝑜
+𝑛
+𝑠
+,
+𝑅
+𝑃
+  
++
+  
+𝐶
+𝑂
+2
+𝑒
+𝐸
+𝑛
+𝑑
+−
+𝑂
+𝑓
+−
+𝐿
+𝑖
+𝑓
+𝑒
+,
+𝑅
+𝑃
+)
+)
+  
++
+  
+𝐶
+𝑂
+2
+𝑒
+𝐿
+𝑒
+𝑎
+𝑘
+𝑎
+𝑔
+𝑒
+,
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Emissions,RP
+	​
+
+=(F
+Allocation,RP
+	​
+
+∗(CO
+2
+	​
+
+e
+Establishment,RP
+	​
+
++CO
+2
+	​
+
+e
+Operations,RP
+	​
+
++CO
+2
+	​
+
+e
+End−Of−Life,RP
+	​
+
+))+CO
+2
+	​
+
+e
+Leakage,RP
+	​
+
+
+(Equation 7)
+
+Where:
+
+𝐶
+𝑂
+2
+𝑒
+𝐸
+𝑠
+𝑡
+𝑎
+𝑏
+𝑙
+𝑖
+𝑠
+ℎ
+𝑚
+𝑒
+𝑛
+𝑡
+,
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Establishment,RP
+	​
+
+, 
+𝐶
+𝑂
+2
+𝑒
+𝑂
+𝑝
+𝑒
+𝑟
+𝑎
+𝑡
+𝑖
+𝑜
+𝑛
+𝑠
+,
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Operations,RP
+	​
+
+, 
+𝐶
+𝑂
+2
+𝑒
+𝐸
+𝑛
+𝑑
+−
+𝑂
+𝑓
+−
+𝐿
+𝑖
+𝑓
+𝑒
+,
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+End−Of−Life,RP
+	​
+
+ and 
+𝐶
+𝑂
+2
+𝑒
+𝐿
+𝑒
+𝑎
+𝑘
+𝑎
+𝑔
+𝑒
+,
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Leakage,RP
+	​
+
+ are calculated as per the relevant sections of this Protocol.
+
+𝐹
+𝐴
+𝑙
+𝑙
+𝑜
+𝑐
+𝑎
+𝑡
+𝑖
+𝑜
+𝑛
+F
+Allocation
+	​
+
+ is the fraction of emissions assigned to the CDR product, represented as:
+
+𝐹
+𝐴
+𝑙
+𝑙
+𝑜
+𝑐
+𝑎
+𝑡
+𝑖
+𝑜
+𝑛
+=
+𝑀
+𝐽
+𝑂
+𝑢
+𝑡
+𝑝
+𝑢
+𝑡
+,
+𝐶
+𝐷
+𝑅
+∑
+𝑝
+=
+1
+𝑛
+𝑀
+𝐽
+𝑂
+𝑢
+𝑡
+𝑝
+𝑢
+𝑡
+,
+𝑝
+F
+Allocation
+	​
+
+=
+∑
+p=1
+n
+	​
+
+MJ
+Output,p
+	​
+
+MJ
+Output,CDR
+	​
+
+	​
+
+
+(Equation 8)
+
+Where:
+
+𝑀
+𝐽
+𝑂
+𝑢
+𝑡
+𝑝
+𝑢
+𝑡
+,
+𝐶
+𝐷
+𝑅
+MJ
+Output,CDR
+	​
+
+ is the energy content of the CDR product, equal to the Net Calorific Value, expressed in MJ/kg.
+
+𝑀
+𝐽
+𝑂
+𝑢
+𝑡
+𝑝
+𝑢
+𝑡
+MJ
+Output
+	​
+
+ is the energy content of a specific output, expressed in MJ. The sum of outputs for all co-products must be considered in Equation 8:
+
+For electricity outputs, this should be equal to the total quantity of electricity exported over the Reporting Period, converted to MJ;
+For heat this should be equal to the Net Useful Thermal Output exported over the Reporting Period, expressed in MJ; and
+For all other outputs, this should be equal to the Net Calorific Value multiplied by the quantity of product produced and exported over the Reporting Period, expressed in MJ.
+𝑝
+p represents the product
+9.0
+Pyrolysis Reactor System Requirements
+Pyrolysis Reactor System Requirements
+9.1
+Acceptable Technologies
+Acceptable Technologies
+
+There are a wide range of technologies available for achieving pyrolysis of solid biomass. These may be characterized into "slow pyrolysis" and "fast pyrolysis" based on the heating rate and residence time of biomass in the pyrolysis chamber. Slow pyrolysis processes are ideal to maximize the yield of pyrolysis towards the solid biochar product, and minimize the production of bio-oil and pyrolysis gasses, however both "slow" and "fast" pyrolysis processes may be eligible under this Protocol. Technology may also be characterized by its technology level (low- mid or high- technology) based on the reactor design, as well as the level of automation, and application of sensors and monitoring equipment. Equally, processes may be either continuous (ongoing with a regular flow of feedstock through the system), or batch (non-continuous) based.
+
+This Protocol does not explicitly specify the type of reactor or technology level required, Project Proponents must be able to meet the monitoring requirements set out below and reactor designs, including the reactor type, expected materials specifications and engineering design diagrams must be described in the PDD.
+
+Biochar can be produced using a wide range of technologies that vary in scale, level of automation, and intended outputs. Some reactor systems are specifically designed to produce biochar as the primary product of the process. These tend to be more centralized, higher-technology solutions that allow for precise control of operating parameters such as temperature, residence time, and oxygen levels, resulting in consistent product quality and higher levels of process monitoring. A summary of common reactor types is found in Table 5.
+
+Table 5: Overview of common reactor types
+
+REACTOR TYPE
+
+	
+
+DESCRIPTION
+
+
+
+
+Fixed-bed reactor
+
+	
+
+Solid biomass is loaded into a vessel. Heat is applied to the vessel to increase the temperature of the biomass. Once the target pyrolysis temperature is reached, and potentially sustained for some period of time, the solid biochar product is collected in a batch-mode. Gaseous and solid products self-separate within the reactor.
+
+
+
+
+Auger reactor
+
+	
+
+Solid biomass is continuously fed to and transported through a cylindrical vessel using a screw-type fitting. Heat is applied to the exterior of the vessel. As biomass is transported along the length of the reactor, its temperature is increased. The target pyrolysis temperature is reached at the product exit point from the reactor. Gaseous and solid products are collected and separated at the reactor outlet. The biochar product is collected continuously.
+
+
+
+
+Rotary kiln reactor
+
+	
+
+Solid biomass is continuously loaded at the top of an inclined rotating drum. As more biomass is added to the vessel, biomass inside the vessel is transported downwards. Heat is applied to the exterior of the vessel. As biomass is transported along the length of the reactor, its temperature is increased. The target pyrolysis temperature is reached at the product exit point from the reactor. Gaseous and solid products self-separate at the reactor outlet. The biochar product is collected continuously.
+
+This Protocol recognizes the diversity of production approaches and establishes performance-based requirements to ensure that, regardless of technology type or scale, environmental safeguards, product quality, and monitoring standards are maintained.
+
+Additional styles of project may also include those covered by the following Modules:
+
+Refers to the Biochar Production in Distributed and Small Scale Projects for the additional MRV requirements.
+
+Refers to the Biochar Production in Combustion Co-product Systems for the additional MRV requirements.
+
+Refers to the Biochar Production in Mobile Reactors for additional MRV requirements.
+
+9.2
+System Design Requirements
+System Design Requirements
+9.2.1
+Design Diagram Requirements
+Design Diagram Requirements
+R-6AQG-1
+
+An engineering design diagram of the Project pyrolysis reactor design(s) must be included in the PDD.
+
+The diagram must clearly show:
+
+G-PGW4-0
+Reactor dimensions and overall layout.
+G-A5QS-0
+Locations of material inflows and outflows.
+G-XTKE-0
+Positions of sensors used to monitor temperature and pressure.
+G-HFF3-0
+Where applicable, details of internal equipment, such as agitators or heating/cooling coils.
+G-54AR-0
+Details of external heat transfer equipment, including heat exchange fluid entry and exit points, along with corresponding sensors for flow rate and temperature.
+G-1EKA-0
+
+The diagram must include sufficient viewpoints to illustrate the placement of all key components.
+
+G-8RAM-1
+
+Additionally, any other process equipment essential for the safe and effective operation of the pyrolyzer should also be included and clearly highlighted.
+
+In instances where Project Proponents wish to expand an existing Project, or to submit a new Project for validation, where the reactor vessels used to achieve pyrolysis of biomass are manufactured according to the same design diagrams as those submitted for initial project validation, it is not necessary to resubmit a new design diagram at each subsequent validation event. In cases where the design of the reactor vessel differs to that from the original project validation, submission of updated design diagram documentation is required.
+
+9.2.2
+Construction Considerations
+Construction Considerations
+
+It is anticipated that the pyrolyzer will operate at high temperatures and may also operate at elevated pressures. Therefore, appropriate design considerations must be implemented to ensure the mechanical integrity and safe operation of the reactor to mitigate potential adverse operational conditions.
+
+R-DMET-0
+
+The PDD must include detailed information on the selection of materials used for each reactor component, along with a justification of these choices from the perspectives of thermal and mechanical resilience.
+
+G-PV0S-1
+
+For reactors operating at high pressure (>0.5 Bar above atmospheric pressure), the design must address:
+
+The operating pressure range and limits.
+The shape and size of the pressure vessel.
+The positioning of material inlets and outlets.
+
+These considerations are essential to ensure the mechanical integrity and safe operation of the reactor.
+
+G-Y4R3-1
+
+All design measures must comply with an appropriate local standard governing the design and fabrication of pressure vessels, such as 2014/68/EU (the Pressure Equipment Directive) or an equivalent regional standard applicable to The Project’s location.
+
+G-5EFD-1
+
+If no suitable regional standard exists, Project Proponents are required to follow the 2014/68/EU standard.
+
+9.2.3
+Reactor Maintenance
+Reactor Maintenance
+R-19AF-1
+
+An appropriate reactor maintenance plan must be established and fully documented in the PDD.
+
+G-7PSP-1
+
+The PDD should describe how the Project Proponent will ensure the structural integrity of the reactor vessel in order to prevent potential material loss events, including:
+
+Procedures for monitoring mechanical and thermal degradation of reactor components.
+Mitigation measures to address identified risks that could lead to vessel failure.
+Preventive maintenance schedules to reduce the likelihood of material release into the environment.
+G-F0H0-1
+
+If applicable, all maintenance activities must comply with an applicable local standard governing the inspection and maintenance of pressure vessels, such as 2014/68/EU (the Pressure Equipment Directive) or an equivalent regional standard relevant to The Project’s location. If no such regional standard exists, the 2014/68/EU standard must be applied.
+
+10.0
+Emissions Testing Requirements
+Emissions Testing Requirements
+
+This section sets out the permissible ultimate fate of requirements for the measurement and quantification of gaseous pyrolysis gas loss from the reactor and the calculation of the direct carbon emissions from pyrolysis.
+
+R-TKNH-0
+
+Project Proponents must evidence emissions monitoring by either regular emissions testing or direct continuous measurement.
+
+10.1
+Operation Emissions
+Operation Emissions
+
+The thermochemical conversion of solid biomass to produce biochar through pyrolysis also produces gaseous co-products. Depending on the pyrolysis conditions and feedstock, the gaseous phase may contain both volatile condensable components (bio-oil) and non-condensable components (pyrolysis gasses; predominantly CH4, with N2O, CO, CO2 and light hydrocarbons). Depending on the specific technologies deployed by The Project, there are various options for handling the gaseous co-product eluted from the pyrolysis unit. Permissible options for the measurement and handling the gaseous product and emissions accounting requirements associated requirements are detailed in this Section.
+
+N2O is a potent greenhouse gas, which may be formed during pyrolysis of feedstocks with low C/N ratios. The presence of substantial reactive or labile N is a key precursor to N2O formation in the flue gas. While there is no accepted threshold in the scientific literature below which N2O emissions from flue gas becomes a concern, typically this is at C/N ratios under 30; examples of feedstock with this ratio may include, but are not limited to; manure, biosolids or seaweed. The Project Proponent must justify why N2O is not a significant concern if they do not plan to monitor its concentration in the flue gas.
+
+Project Proponents must secure and maintain all required permits and approvals related to air emissions, combustion equipment, and other applicable air quality regulations for biochar production. They shall provide supporting documentation, such as permits, inspection reports, or emissions test results, demonstrating compliance with local, regional, and national air pollution control requirements. Projects must also ensure ongoing adherence to these regulations throughout the crediting period, updating documentation as permits are renewed or amended.
+
+10.1.1
+Quantification of Emissions
+Quantification of Emissions
+
+This section details the two acceptable methods of quantifying the Direct Emissions 
+𝐶
+𝑂
+2
+𝑒
+𝑂
+𝑝
+𝑒
+𝑟
+𝑎
+𝑡
+𝑖
+𝑜
+𝑛
+𝑠
+,
+ 
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Operations, RP
+	​
+
+ from a pyrolysis process, either through direct continuous measurement or regular emissions testing.
+
+10.1.1.1
+Option 1 - Direct Continuous Measurement CO|2|e|, RP
+Option 1 - Direct Continuous Measurement CO2e, RP
+
+Direct measurement is the primary and preferred method for quantifying 
+𝐶
+𝑂
+2
+𝑒
+𝑂
+𝑝
+𝑒
+𝑟
+𝑎
+𝑡
+𝑖
+𝑜
+𝑛
+𝑠
+,
+ 
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Operations, RP
+	​
+
+.
+
+Emissions should be calculated as follows:
+
+𝐶
+𝑂
+2
+𝑒
+𝑂
+𝑝
+𝑒
+𝑟
+𝑎
+𝑡
+𝑖
+𝑜
+𝑛
+𝑠
+,
+ 
+𝑅
+𝑃
+=
+∑
+𝑛
+=
+1
+𝑛
+𝑐
+∑
+𝑖
+=
+1
+𝑁
+𝑚
+𝑖
+⋅
+𝐶
+𝑛
+,
+𝑖
+⋅
+𝐺
+𝑊
+𝑃
+𝑛
+⋅
+Δ
+𝑡
+𝑖
+CO
+2
+	​
+
+e
+Operations, RP
+	​
+
+=
+n=1
+∑
+n
+c
+	​
+
+	​
+
+i=1
+∑
+N
+	​
+
+m
+i
+	​
+
+⋅C
+n,i
+	​
+
+⋅GWP
+n
+	​
+
+⋅Δt
+i
+	​
+
+
+(Equation 9)
+
+Where:
+
+𝐶
+𝑂
+2
+𝑒
+𝑂
+𝑝
+𝑒
+𝑟
+𝑎
+𝑡
+𝑖
+𝑜
+𝑛
+𝑠
+,
+ 
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Operations, RP
+	​
+
+ - the total amount of non-CO2 GHG emissions associated with the release of pyrolysis gasses directly to the atmosphere, via combustion in an emissions control unit, or via combustion for the provision of thermal energy within the process, during a Reporting Period, 
+𝑅
+𝑃
+RP, in tonnes of CO2e, measured directly.
+𝑚
+𝑖
+m
+i
+	​
+
+ - the total mass flow rate of gas emitted to the atmosphere during time period 
+𝑖
+i, in tonnes per hour. Measurement must be made immediately upstream of the point of emission to the atmosphere.
+𝐶
+𝑛
+,
+𝑖
+C
+n
+	​
+
+,
+i
+	​
+
+ - the concentration of species 
+𝑛
+n in the emitted gas during time period 
+𝑖
+i, expressed as a mass fraction. Measurement must be made immediately upstream of the point of emissions to the atmosphere.
+𝐺
+𝑊
+𝑃
+𝑛
+GWP
+n
+	​
+
+ - the 100-year global warming potential of species 
+𝑛
+n.
+Δ
+𝑡
+𝑖
+Δt
+i
+	​
+
+ - the duration of time period 
+𝑖
+i, in hours.
+𝑛
+𝑐
+n
+c
+	​
+
+ - the total number of species in the emitted gas stream.
+𝑁
+N - the total number of time periods comprising the Reporting Period, 
+𝑅
+𝑃
+RP.
+
+Note: Direct emissions reported under this section include non-CO2 greenhouse gases only, as CO2 emissions are accounted for separately to avoid double counting. CO2 released during pyrolysis is reflected in reductions to stored carbon (
+𝐶
+𝑂
+2
+𝑒
+𝑆
+𝑡
+𝑜
+𝑟
+𝑒
+𝑑
+,
+𝑅
+𝑃
+CO
+2eStored,RP
+	​
+
+), which determines net CO2e removal and crediting.
+
+10.1.1.1.1
+Measurement Requirements
+Measurement Requirements
+G-RS6D-0
+
+Quantification of 
+𝐶
+𝑂
+2
+𝑒
+𝑂
+𝑝
+𝑒
+𝑟
+𝑎
+𝑡
+𝑖
+𝑜
+𝑛
+𝑠
+,
+ 
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Operations, RP
+	​
+
+ requires two primary measurements:
+
+Gas Flow Rate (
+𝑚
+𝑖
+mi)
+Measured immediately upstream of the emission point using a continuous inline meter (e.g., coriolis, thermal mass) which must be:
+Factory-calibrated for expected gas composition
+Accurate to ±2% full scale
+Able to record at a frequency of ≥ 1-minute intervals
+Calibrated at least annually, traceable to national standards
+Installation to manufacturer guidelines (e.g., straight-pipe distances)
+Values from analysis reports are acceptable but raw data must be retained and made available on request.
+Gas Composition (
+𝐶
+𝑛
+,
+𝑖
+C
+n,i
+	​
+
+)
+CH4, N2O, CO, and CO2 measured immediately upstream of emission point using a continuous inline analyzer (e.g., NDIR, TDL) which must be:
+Accurate to ±2% full scale
+Able to record at a frequency of ≥ 1-minute intervals
+Calibrated at least annually, traceable to national standards
+Values from analysis reports are acceptable but raw data must be retained and made available on request.
+10.1.1.1.2
+Required Records
+Required Records
+The Project Proponent must retain for at least five years after the end of the monitoring period:
+Raw flow and composition measurement data for the Reporting Period.
+Calibration records for all meters and analyzers.
+Manufacturer manuals detailing calibration and maintenance procedures.
+10.1.1.2
+Option 2 - Regular Emissions Testing for CO|2|e|Operations, RP
+Option 2 - Regular Emissions Testing for CO2eOperations, RP
+
+Where direct measurement is not practically feasible (e.g., highly distributed pyrolysis reactors, remote locations), emissions testing may be used as an alternative method. This measurement will then be applied to all subsequent batches produced, until the next emissions test is performed (with the exception of distributed project, see Section 9.1.1.4).
+
+Emissions should be calculated as follows:
+
+𝐶
+𝑂
+2
+𝑒
+𝑂
+𝑝
+𝑒
+𝑟
+𝑎
+𝑡
+𝑖
+𝑜
+𝑛
+𝑠
+,
+ 
+𝑅
+𝑃
+=
+∑
+𝑛
+=
+1
+𝑛
+(
+𝐶
+𝑛
+,
+𝑡
+𝑒
+𝑠
+𝑡
+⋅
+𝑚
+˙
+𝑡
+𝑒
+𝑠
+𝑡
+⋅
+𝐺
+𝑊
+𝑃
+𝑛
+⋅
+𝐻
+𝑒
+𝑚
+𝑖
+𝑡
+)
+CO
+2
+	​
+
+e
+Operations, RP
+	​
+
+=
+n=1
+∑
+n
+	​
+
+(C
+n,test
+	​
+
+⋅
+m
+˙
+test
+	​
+
+⋅GWP
+n
+	​
+
+⋅H
+emit
+	​
+
+)
+
+(Equation 10)
+
+Where:
+
+𝐶
+𝑂
+2
+𝑒
+𝑂
+𝑝
+𝑒
+𝑟
+𝑎
+𝑡
+𝑖
+𝑜
+𝑛
+𝑠
+,
+ 
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Operations, RP
+	​
+
+ the total amount of non-CO2 GHG emissions associated with the release of pyrolysis gasses directly to the atmosphere, via combustion in an emissions control unit, or via combustion for the provision of thermal energy within the process, during a Reporting Period, 
+𝑅
+𝑃
+RP, in tonnes of CO2e, measured using regular emissions testing.
+𝐶
+𝑛
+,
+𝑡
+𝑒
+𝑠
+𝑡
+C
+n,test
+	​
+
+ = measured concentration of species n from the spot test (mass fraction), corrected to the appropriate basis (dry/wet, standard temperature and pressure).
+𝑚
+˙
+𝑡
+𝑒
+𝑠
+𝑡
+m
+˙
+test
+	​
+
+ = gas mass flow rate during the spot test (t/hr), corrected to the same basis.
+𝐻
+𝑒
+𝑚
+𝑖
+𝑡
+H
+emit
+	​
+
+ = total number of hours the reactor was emitting during the Reporting Period.
+
+Note: Direct emissions reported under this section include non-CO2 greenhouse gases only, as CO2 emissions are accounted for separately to avoid double counting. CO2 released during pyrolysis is reflected in reductions to stored carbon (
+𝐶
+𝑂
+2
+𝑒
+𝑆
+𝑡
+𝑜
+𝑟
+𝑒
+𝑑
+,
+𝑅
+𝑃
+CO
+2eStored,RP
+	​
+
+), which determines net CO2e removal and crediting.
+
+G-CE22-0
+
+Emissions testing must be conducted by an accredited provider (e.g., ASTM D7036, ISO 17025, or approved by state or regional authority). These tests must be performed at least annually on all reactors/kilns being used by The Project.
+
+Regular Emissions Testing should be representative of actual operations, including quenching if appropriate. Emissions testing is considered representative only if:
+
+Feedstock Consistency
+Feedstock used in operations must be identical or demonstrably similar to that used in emissions testing.
+Where the biomass feedstocks used during project operations and emissions testing are not the same, analytical testing should be used to demonstrate that they are similar. Analytical testing must follow ASTM D5291 and demonstrate that, for each measured feedstock characteristic, the biomass used in actual project operations falls within ±10% of the corresponding value from the biomass used during emissions testing.
+Process Consistency
+Pyrolysis temperature during operations must be within ±10% of emissions test values.
+
+Temperature must be measured using a calibrated sensor that is:
+
+Accurate to ±2% full scale
+Able to record at a frequency of ≥ 1-minute intervals
+Calibrated at least annually, traceable to national standards
+
+Raw data must be retained and made available on request.
+
+10.1.1.2.1
+Required Records
+Required Records
+
+The Project Proponent must retain for at least five years after the end of the monitoring period:
+
+Emissions testing reports from accredited entities.
+Raw temperature data for the Reporting Period.
+Calibration records for all measurement equipment.
+Manufacturer manuals detailing calibration and maintenance requirements.
+10.1.2
+Permissible Routes for Gaseous Emissions
+Permissible Routes for Gaseous Emissions
+
+All non-CO2 emissions to the atmosphere, via any of the approaches described in the following Sections, must be converted to tonnes of CO2e using their respective 100-year Global Warming Potential (GWP) for the relevant GHGs, based on the most recent volume of the IPCC Assessment Report (presently the Sixth Assessment Report).
+
+R-E8H6-0
+
+Project Proponents must confirm which of the four permissible end-use emissions accounting approaches for the produced pyrolysis gasses they plan to use.
+
+These are:
+
+10.1.2.1
+Venting
+Venting
+Venting of pyrolysis gasses directly to the atmosphere.
+Required measurements directly before or at point of emission:
+Gas flow rate
+Composition of the vented gas stream accounting for at least CH4, N2O, CO, and CO2.
+10.1.2.2
+Venting After an Emissions Control System
+Venting After an Emissions Control System
+Venting of pyrolysis gasses to the atmosphere via an emissions control system, such as a thermal oxidizer, wet scrubber, electrostatic precipitator or flare stack.
+Required measurements directly before or at point of emission:
+Flow rate
+Composition of the vented gas stream accounting for at least CH4, N2O, CO, and CO2.
+10.1.2.3
+Combustion of Pyrolysis Gasses for Energy Recovery
+Combustion of Pyrolysis Gasses for Energy Recovery
+Combustion of pyrolysis gasses within The Project gate to provide thermal energy for operation of the pyrolyzer.
+Required measurements directly before or at point of emission:
+Flow rate
+Composition of the vented gas stream accounting for at least CH4, N2O, CO, and CO2.
+It should be noted that the flue gas from the pyrolyzer heating source may also partially result from co-firing with fuels obtained from outside sources. If the flue gas from the pyrolyzer heating source is directly monitored, it is not necessary to include fuel combustion for heating the pyrolyzer in the calculation of 
+𝐶
+𝑂
+2
+𝑒
+𝐸
+𝑛
+𝑒
+𝑟
+𝑔
+𝑦
+,
+ 
+𝑅
+𝑃
+CO
+2
+	​
+
+e
+Energy, RP
+	​
+
+, to avoid double counting. However, the emissions associated with the production and transportation of such fuels must still be accounted for. Bio-oil produced during pyrolysis may also be co-fired using this approach, and can be accounted for in the same way as for the co-firing of pyrolysis gasses.
+10.1.2.4
+Provision of Gasses to a Third Party Consumer
+Provision of Gasses to a Third Party Consumer
+Provision of pyrolysis gasses to a downstream consumer for third-party use.
+In this case, the Project Proponent may follow emission allocation procedures (see Section 7.1.1 for allocation calculation details).
+10.1.3
+Other Pathways of Gaseous Loss
+Other Pathways of Gaseous Loss
+R-SZK5-1
+
+If the reactor operates at above atmospheric pressure, the reactor design must incorporate appropriate sensors and monitoring systems to detect and quantify any loss of pyrolysis gases during operation.
+
+10.1.3.1
+Leakage Monitoring Requirements
+Leakage Monitoring Requirements
+G-G21Y-1
+
+At a minimum, the system must include:
+
+Sensors at the flue gas outlet to measure the outflow of pyrolysis gases.
+Integration of these measurements with a validated reactor model to:
+Estimate the total pyrolysis gas production; and
+Quantify potential unmonitored or unintentional gas leakage to the environment.
+
+A chemical reactor model may be used to characterize reactor performance and estimate gas losses, and must:
+
+Consider all relevant physical and chemical mechanisms specific to the chosen reactor type.
+Include a chemical kinetics model based on the latest scientific understanding for the reactor configuration.
+Be validated using empirical data.
+Incorporate a complete process mass balance, accounting for all product yields.
+Include detailed documentation of the model validation process in the PDD.
+10.1.3.2
+Alternative Approaches to Leakage Verification
+Alternative Approaches to Leakage Verification
+
+If it is not feasible to develop a high-quality mathematical reactor model, one of the following alternative verification approaches may be used to demonstrate that there is no substantial unintended leakage of pyrolysis gases:
+
+10.1.3.2.1
+Continuous System Pressure Monitoring
+Continuous System Pressure Monitoring
+G-MJPG-1
+Demonstrate that the reactor vessel pressure remains at a consistent pressure during operations.
+Use a calibrated pressure sensor that meets the following requirements:
+Accuracy: ±2% of full scale or better.
+Recording frequency: At least once every 1 minute.
+Calibration:
+Must meet or exceed manufacturer calibration requirements.
+Calibration frequency must be no less than once per year.
+Data availability: Raw pressure data must be retained and made available upon request.
+10.1.3.2.2
+Regular Leakage Testing
+Regular Leakage Testing
+G-VWDT-1
+Conduct periodic leakage testing in compliance with prevailing national, or international standards or by an accredited leakage testing authority.
+Acceptable standards include, for example:
+ASTM E1003-13(2022) (Standard Test Method for Hydrostatic Leak Testing), or
+An equivalent standard applicable in The Project region.
+Calibration frequency must be no less than once per year.
+Recordkeeping: Project Proponents must retain proof of testing and results for a minimum of five years after the end of the monitoring period.
+11.0
+Additional Guidance on the Condensable (bio-oil) Fraction
+Additional Guidance on the Condensable (bio-oil) Fraction
+
+Condensable fractions of the gaseous stream may be separated from the using a condenser, or any other suitable gas-liquid separation unit. The resulting (condensable) liquid-phase is bio-oil, and the (non-condensable) gas-phase is pyrolysis gasses. There are three permissible end-use emissions accounting approaches for the produced bio-oil:
+
+Storage of the produced bio-oil by injection into natural or engineered subsurface features or geologic storage formations which may include, but are not limited to, reservoirs, saline aquifers, caverns, or mines. Storage of produced bio-oil must be conducted in compliance with the requirements described in the Bio-Oil Geological Storage Protocol. In this case, the Project Proponent may claim Certificates for the storage of bio-oil, in addition to the Certificates claimed for storage via biochar (as detailed under this Protocol). Where Isometric Certificates are generated for both bio-oil injection and biochar resulting from the same thermochemical conversion process, emissions associated with the thermochemical conversion of solid biomass to produce biochar and bio-oil will be allocated proportionately to each storage pathway for the purposes of calculating net-CO2e removal for each (see Section 7.1.1 for allocation calculation details); or
+Provision of produced bio-oil to a downstream consumer for third-party use, such as combustion for heating. In this case, the Project Proponent may follow emission allocation procedures (see Section 7.1.1 of this Protocol for allocation calculation details).
+Treatment of the produced bio-oil downstream and environmental disposal as a waste stream or hazardous waste, following methods compliant to relevant local legislative frameworks. In this case, the Project Proponent must account for all emissions relevant to treatment and disposal of the waste stream (see Section 7.1 of this Protocol).
+12.0
+Storage
+Storage
+
+For all information on what chemical and physical characterization of biochar must be carried out, and for calculation of 
+𝐶
+𝑂
+2
+𝑒
+𝑆
+𝑡
+𝑜
+𝑟
+𝑒
+𝑑
+CO
+2
+	​
+
+e
+Stored
+	​
+
+, please refer to the relevant storage Module.
+
+Durability and monitoring requirements for Biochar Storage in Soils Environments.
+
+Durability and monitoring requirements for Biochar Storage in Low Oxygen Burial Environments.
+
+Durability and monitoring requirements for Biochar Storage in the Built Environment.
+
+Durability and monitoring requirements for Biochar Storage in Subsurface Mine Environments.
+
+13.0
+Acknowledgements
+Acknowledgements
+
+Isometric would like to thank the following external reviewers of this Protocol/Module:
+
+Meredith Barr, Ph.D.
+Segun Oladele, Ph.D.
+Konstantina Stamouli, Ph.D.
+14.0
+Definitions and Acronyms
+Definitions and Acronyms
+Activity
+The steps of a Project Proponent’s Removal or Reduction process that result in carbon fluxes. The carbon flux associated with an activity is a component of the Project Proponent’s Protocol.
+Additionality
+An evaluation of the likelihood that an intervention—for example, a CDR Project—causes a climate benefit above and beyond what would have happened in a no-intervention Baseline scenario.
+American Society for Testing and Materials (ASTM)
+A standards organization that develops and publishes voluntary consensus international standards.
+Amortization
+The term used to describe allocation of Project emissions to multiple Removals or Reductions.
+Baseline
+A set of data describing pre-intervention or control conditions to be used as a reference scenario for comparison.
+Biodiversity
+The diversity of life across taxonomic and spatial scales. Biodiversity can be measured within species (i.e. genetic diversity and variations in allele frequencies across populations), between species (i.e. the total number and abundance of species within and across defined regions), within ecosystems (i.e. the variation in functional diversity, such as guilds, life-history traits, and food-webs), and between ecosystems (variation in the services of abiotic and biotic communities across large, landscape-level scales) that support ecoregions and biomes.
+Buyer
+An entity that purchases Removals, Reductions, or Environmental Attributes, often with the purpose of Retiring Certificates to make a Removal, Reduction, or Environmental Attribute claim.
+Carbon Dioxide Equivalent Emissions (CO₂e)
+The amount of CO₂ emissions that would cause the same integrated radiative forcing or temperature change, over a given time horizon, as an emitted amount of GHG or a mixture of GHGs. One common metric of CO₂e is the 100-year Global Warming Potential.
+Carbon Dioxide Removal (CDR)
+Activities that remove carbon dioxide (CO₂) from the atmosphere and store it in products or geological, terrestrial, and oceanic Reservoirs. CDR includes the enhancement of biological or geochemical sinks and direct air capture (DAC) and storage, but excludes natural CO₂ uptake not directly caused by human intervention.
+Carbon Finance
+Resources provided to projects that are generating, or are expected to generate, greenhouse gas (GHG) Emission Reductions or Removals.
+Certificate
+A publicly visible, uniquely identifiable, Verified instrument Issued on the Isometric Registry. Isometric Issues three Certificate Types: Carbon Dioxide Removal Certificates, Emission Reduction Certificates and Environmental Attribute Certificates.
+Certification (of a Protocol)
+The Isometric process which involves expert review and Public Consultation in order to arrive at an approved version of a Protocol, against which Projects will be Validated and Removals or Reductions will be Verified.
+Co-product
+Products that have a significant market value and are planned for as part of production.
+Concrete
+A composite material composed of aggregate, cement, sand and water that cures to a solid over time.
+Conservative
+Purposefully erring on the side of caution under conditions of Uncertainty by choosing input parameter values that will result in a lower net CO₂ Removal or GHG Reduction than if using the median input values. This is done to increase the likelihood that a given Removal or Reduction calculation is an underestimation rather than an overestimation.
+Counterfactual
+An assessment of what would have happened in the absence of a particular intervention – i.e., assuming the Baseline scenario.
+Cradle-to-Grave
+​​Considering impacts at each stage of a product's life cycle, from the time natural resources are extracted from the ground and processed through each subsequent stage of manufacturing, transportation, product use, and ultimately, disposal.
+Crediting Period
+The period of time over which a Project Design Document is valid, and over which Removals, Reductions or Environmental Attributes may be Verified, resulting in Issued Certificates.
+Direct Emissions
+Emissions that are produced by a specific CDR process and are directly controllable.
+Double Counting
+Improperly allocating the same Removal or Reduction from a Project Proponent more than once to multiple Buyers.
+Durability
+The amount of time carbon removed from the atmosphere by an intervention – for example, a CDR project – is expected to reside in a given Reservoir, taking into account both physical risks and socioeconomic constructs (such as contracts) to protect the Reservoir in question.
+Embodied Emissions
+Life cycle GHG emissions associated with production of materials, transportation, and construction or other processes for goods or buildings.
+Emission Factor
+An estimate of the emissions intensity per unit of an activity.
+Emission Reductions
+Lowering future GHG releases from a specific entity.
+Emissions
+The term used to describe greenhouse gas emissions to the atmosphere as a result of Project activities.
+Environmental Protection Agency (EPA)
+A United States Government agency that protects human health and the environment.
+Ex-post Certificates
+Issuance of Certificates after removal or reduction took place. This is the manner in which Isometric Delivers Certificates.
+Feedstock
+Raw material which is used for CO₂ Removal, GHG Reduction, or the production of a product for which EACs are Issued.
+GHG Statement
+A document submitted alongside Claimed Removals and/or Reductions that details the calculations associated with a Removal or Reduction, including the Project's emissions, Removals, Reductions and Leakages, presented together in net metric tonnes of CO₂e per Removal or Reduction.
+Global Warming Potential
+A measure of how much energy the emissions of 1 tonne of a GHG will absorb over a given period of time, relative to the emissions of 1 ton of CO₂.
+Greenhouse Gas (GHG)
+Those gaseous constituents of the atmosphere, both natural and anthropogenic (human-caused), that absorb and emit radiation at specific wavelengths within the spectrum of terrestrial radiation emitted by the Earth’s surface, by the atmosphere itself, and by clouds. This property causes the greenhouse effect, whereby heat is trapped in Earth’s atmosphere (CDR Primer, 2022).
+International Standards Organization (ISO)
+A worldwide federation (NGO) of national standards bodies from more than 160 countries, one from each member country.
+Issuance (of a Certificate)
+Certificates are issued to the Certificate Account of a Project Proponent with whom Isometric has a Validated Protocol after an Order for Verification and Certificate Issuance services from a Buyer and once a Verified Removal or Reduction has taken place.
+Leakage
+The increase in GHG emissions outside the geographic or temporal boundary of a project that results from that project's activities.
+Losses
+for open systems, biogeochemical and/or physical interactions which occur during the removal process that decrease the CO₂ removal .
+Materiality
+An acceptable difference between reported Removals/emissions, Reductions/emissions, or product Carbon Intensity and what an auditor determines is the actual Removal/emissions, Reduction/emissions, or product Carbon Intensity.
+Model
+A calculation, series of calculations or simulations that use input variables in order to generate values for variables of interest that are not directly measured.
+Module
+Independent components of Isometric Certified Protocols which are transferable between and applicable to different Protocols.
+Monitoring, Reporting, and Verification (MRV)
+The multi-step process to monitor the Removals or Reductions and impacts of a Project, report the findings to an accredited third party, and have this third party Verify the report so that the results can be Certified.
+Offtake
+A contract in which a Buyer agrees to purchase a set Removal and/or Reduction, or a set quantity of EACs, at a set price.
+Pathway
+A collection of Removal or Reduction processes that have mechanisms in common.
+Project
+An activity or process or group of activities or processes that alter the condition of a Baseline and leads to Removals or Reductions.
+Project Design Document
+The document, written by a Project Proponent, which records key characteristics of a Project and which forms the basis for Project Validation and evaluation in accordance with the relevant Certified Protocol. (Also known as “PDD”).
+Project Proponent
+The organization that develops and/or has overall legal ownership or control of a Removal or Reduction Project.
+Project boundary
+The defined temporal and geographical boundary of a Project.
+Protocol
+A document that describes how to quantitatively assess the net amount of CO₂ removed by a process. To Isometric, a Protocol is specific to a Project Proponent's process and comprised of Modules representing the Carbon Fluxes involved in the CDR process. A Protocol measures the full carbon impact of a process against the Baseline of it not occurring.
+Proxy
+A measurement which correlates with but is not a direct measurement of the variable of interest.
+RP
+Reporting Period
+Registry
+A database that holds information on Verified Removals and Reductions, and reviewed EACs, based on Protocols. Registries Issue Certificates, and track their ownership and Retirement.
+Removal
+The term used to represent the CO₂ taken out of the atmosphere as a result of a CDR process.
+Residue
+A product that is not an economic driver of the process it is produced in.
+Reversal
+The escape of CO₂ to the atmosphere after it has been stored, and after a Certificate has been Issued. A Reversal is classified as avoidable if a Project Proponent has influence or control over it and it likely could have been averted through application of reasonable risk mitigation measures. Any other Reversals will be classified as unavoidable.
+SSRs
+Sources, Sinks and Reservoirs
+Sensitivity Analysis
+An analysis of how much different components in a Model contribute to the overall Uncertainty.
+Sink
+Any process, activity, or mechanism that removes a greenhouse gas, a precursor to a greenhouse gas, or an aerosol from the atmosphere.
+Source
+Any process or activity that releases a greenhouse gas, an aerosol, or a precursor of a greenhouse gas into the atmosphere.
+Stakeholder
+Any person or entity who can potentially affect or be affected by Isometric or an individual Project activity.
+Storage
+Describes the addition of carbon dioxide, whether removed from the atmosphere or captured from a point source, to a reservoir that serves as its ultimate destination. This is also referred to as “sequestration”.
+System Boundary
+GHG sources, sinks and reservoirs (SSRs) associated with the project boundary and included in the GHG Statement.
+Uncertainty
+A lack of knowledge of the exact greenhouse gas impact (removal, reduction, or avoidance) associated with a particular process or Environmental Attribute. Uncertainty may be quantified using probability distributions, confidence intervals, or variance estimates.
+Validation
+A systematic and independent process for evaluating the reasonableness of the assumptions, limitations and methods that support a Project and assessing whether the Project conforms to the criteria set forth in the Isometric Standard and the Protocol by which the Project is governed. Validation must be completed by an Isometric approved third-party (VVB).
+Validation and Verification Bodies (VVBs)
+Third-party auditing organizations that are experts in their sector and used to determine if a project conforms to the rules, regulations, and standards set out by a governing body. A VVB must be approved by Isometric prior to conducting validation and verification.
+Verification
+A process for evaluating and confirming the net Removals and Reductions for a Project, using data and information collected from the Project and assessing conformity with the criteria set forth in the Isometric Standard and the Protocol by which it is governed. Verification must be completed by an Isometric approved third-party (VVB).
+15.0
+Appendix 1: Risk of Reversal Questionnaire
+Appendix 1: Risk of Reversal Questionnaire
+
+Projects applicable to this Protocol are generally categorized as having No Observable Risk of Reversal according to the Isometric Standard Risk Assessment Questionnaire. In Biochar Production and Storage, carbon is stored as solid biochar through recalcitrant polyaromatic structures, and if stored according to an approved storage module, durability is expected to be between hundreds of years and millennia. Where this storage constitutes an open system with no directly observable reversals, the Isometric Standard classifies Projects operating under this Protocol as “No observable risk” for the purposes of the Risk of Reversal assessment, and such Projects are not required to complete a Risk of Reversal questionnaire. This typically results in a 0% buffer pool for Projects using this Protocol and Storage Module. Some Biochar Storage Modules do have a plausible mechanism for reversals and monitoring to detect this. In those cases, Projects must complete the Risk of Reversal questionnaire based on the relevant Storage Module and Project-specific details. This reversal risk will be reassessed at the renewal of the Crediting Period, or when new scientific research and knowledge are produced.
+
+However, if a Project identifies project-specific factors which impact the Risk of Reversal, they are required to complete the Risk of Reversal Questionnaire below.
+
+This risk assessment identifies the pathway specific risk factors relevant to a carbon removal project. The relevant risk factors identified as part of a risk assessment are included in the monitoring plan requirements for the project, with details included in the Project Design Document. Project specific risk factors inform the required duration of monitoring along with the monitoring requirements set out in the Protocol and the requirements set out in the Monitoring Section of the Isometric Standard.
+
+The risk score, as determined by the Risk of Reversal Questionnaire, will determine a project’s buffer pool contribution. Projects must re-assess their reversal risk at the renewal of each crediting period, or if monitoring identifies a reversal-related risk, or if an actual reversal event takes place.
+
+For more details on Reversals, refer to the Isometric Standard.
+
+\# IN ISOMETRIC STANDARD QUESTIONNAIRE
+
+	
+
+QUESTION
+
+	
+
+IF ANSWERED “YES”
+
+	
+
+IF ANSWERED “NO”
+
+
+
+
+1
+
+	
+
+Is a reversal directly observable with a physical or chemical measurement as opposed to a modeled result?
+
+	
+
+Proceed to questions 2-9
+
+	
+
+Proceed to questions 8-9
+
+
+
+
+2
+
+	
+
+Is the carbon being stored in an impermeable geologic system? (e.g., salt cavern)
+
+	
+
+Proceed to questions 8-9
+
+	
+
+Add 1 to Risk Score and proceed to questions 3-9
+
+
+
+
+3
+
+	
+
+Is the carbon being stored organic?
+
+	
+
+Add 1 to Risk Score
+
+	
+
+
+5
+
+	
+
+Does this approach have a material risk of reversal due to natural disasters including, but not limited to, floods, storms, earthquakes, fires, etc.?
+
+	
+
+Add 1 to Risk Score
+
+	
+
+
+6
+
+	
+
+Does this approach have a material risk of reversal due to human-induced events from outside actors, such as change in farming practices, change in ownership and management of project sites, or similar?
+
+	
+
+Add up to 2 to Risk Score
+
+	
+
+
+8
+
+	
+
+Is there 10+ years of monitoring and/or lab data demonstrating low project risk?
+
+	
+
+Minus up to 2 to Risk Score
+
+	
+
+
+9
+
+	
+
+Does this pathway have a documented history of reversals in excess of proposed buffer pool size?
+
+	
+
+Add 2 to Risk Score
+
+	
+
+
+10
+
+	
+
+Is there one or more project-specific factors that merit a high risk level?
+
+	
+
+Add up to 2 to Risk Score
+
+	
+
+Note the Risk Score at any step cannot be negative.
+
+Risk Score Categories:
+
+0: Very Low Risk Level (1% buffer)
+1-2: Low Risk Level (5% buffer)
+3-4: Medium Risk Level (7% buffer)
+5+: High Risk Level (10-20% buffer)
+
+Project specific risk factors will depend on the form of carbon being stored (i.e., organic vs. inorganic), the method of storage (e.g., mineralization, encapsulation), the location of carbon storage (e.g., subsurface, ocean), and the proximity of that carbon to potential agents of reversal.
+
+For projects with carbon storage as organic carbon, the presence of the following risk factors must be reflected in the risk score corresponding to question 10:
+
+High-potential oxidants
+Temperatures in excess of thermal stability
+Fires
+Microbial degradation
+
+For projects with any form of subsurface carbon storage, the presence of the following risk factors must be reflected in the risk score corresponding to question 10:
+
+Seismicity
+Subsurface migration
+16.0
+Relevant Works
+Relevant Works
+Footnotes
+
+Neves, E. G., Petersen, J. B., Bartone, R. N., & Heckenberger, M. J. (2004). The timing of Terra Preta formation in the central Amazon: Archaeological data from three sites. In B. Glaser & W. I. Woods (Eds.), Amazonian dark earths: Explorations in space and time (pp. [page range]). Springer. https://doi.org/10.1007/978-3-662-05683-7_9 ↩
+
+Wiedner, K., Schneeweiß, J., Dippold, M. A., & Glaser, B. (2015). Anthropogenic dark earth in northern Germany—The Nordic analogue to terra preta de Índio in Amazonia. CATENA, 132, 114-125. https://doi.org/10.1016/j.catena.2014.10.024 ↩
+
+Downie, A. E., Van Zwieten, L., Smernik, R. J., Morris, S., & Munroe, P. R. (2011). Terra Preta Australis: Reassessing the carbon storage capacity of temperate soils. Agriculture, Ecosystems & Environment, 140(1-2), 137-147. https://doi.org/10.1016/j.agee.2010.11.020 ↩
+
+Solomon, D., Lehmann, J., Fraser, J. A., Leach, M., Amanor, K., Frausin, V., Kristiansen, S. M., Millimouno, D., & Fairhead, J. (2016). Indigenous African soil enrichment as a climate-smart sustainable agriculture alternative. Frontiers in Ecology and the Environment, 14(2), 71-76. https://doi.org/10.1002/fee.1226 ↩
+
+Singh, N., Abiven, S., Torn, M. S., & Schmidt, M. W. I. (2012). Fire-derived organic carbon in soil turns over on a centennial scale. Biogeosciences, 9, 2847-2857. https://doi.org/10.5194/bg-9-2847-2012 ↩
+
+Reisser, M., Purves, R. S., Schmidt, M. W. I., & Abiven, S. (2016). Pyrogenic carbon in soils: A literature-based inventory and a global estimation of its content in soil organic carbon and stocks. Frontiers in Earth Science, 4, 80. https://doi.org/10.3389/feart.2016.00080 ↩
+
+Schiedung, M., Ascough, P., Bellè, S.-L., Bird, M. I., Bröder, L., Haghipour, N., Hilton, R. G., Lattaud, J., & Abiven, S. (2024). Millennial-aged pyrogenic carbon in high-latitude mineral soils. Communications Earth & Environment, 5, 177. https://doi.org/10.1038/s43247-024-01343-5 ↩
+
+Zhang, X., Yang, X., Yuan, X., Cao, Y., Zhang, B., Cao, Y., & Chen, Y. (2022). Effect of pyrolysis temperature on composition, carbon fraction and abiotic stability of straw biochars: Correlation and quantitative analysis. Carbon Research, 1, 17. https://doi.org/10.1007/s44246-022-00017-1 ↩
+
+Howell, A., Helmkamp, S., & Belmont, E. (2022). Stable polycyclic aromatic carbon (SPAC) formation in wildfire chars and engineered biochars. Science of The Total Environment, 849, 157610. https://doi.org/10.1016/j.scitotenv.2022.157610 ↩
+
+Yao, C., Wang, B., Zhang, J., Faheem, M., Feng, Q., Hassan, M., ... & Wang, S. (2024). Formation mechanisms and degradation methods of polycyclic aromatic hydrocarbons in biochar: A review. Journal of Environmental Management, 357, 120610. ↩ ↩2 ↩3
+
+Wang, J., Xia, K., Waigi, M. G., Gao, Y., Odinga, E. S., Ling, W., & Liu, J. (2018). Application of biochar to soils may result in plant contamination and human cancer risk due to exposure of polycyclic aromatic hydrocarbons. Environment International, 121, 169-177. ↩
+
+Human health effects of polycyclic aromatic hydrocarbons as ambient air pollutants: report of the Working Group on Polycyclic Aromatic Hydrocarbons of the Joint Task Force on the Health Aspects of Air Pollution. Copenhagen: WHO Regional Office for Europe; 2021. Licence: CC BY-NC-SA 3.0 IGO. ↩
+
+Schneider, L., Schallert, B., & Kizzier, K. (2022). Methodology for assessing the quality of carbon credits (Version 3.0). Carbon Credit Quality Initiative. https://carboncreditquality.org/download/Methodology/CCQI%20Methodology%20-%20Version%203.0.pdf ↩
+
+British Standards Institution. (2011). Sustainability of construction works — Assessment of environmental performance of buildings — Calculation method (BS EN 15978:2011). BSI. ↩ ↩2 ↩3 ↩4
+
+NIST. (2023). Specifications, Tolerances, and Other Technical Requirements for Weighing and Measuring Devices - 2023 Edition. NIST. https://www.nist.gov/pml/owm/publications/nist-handbooks/handbook-44-current-edition ↩
+
+Biochar Production and Storage © 2026 Isometric HQ Ltd is licensed under CC BY-NC-ND 4.0
+
+Isometric is the agentic certification platform for the industrial economy. Its AI agents work alongside human verifiers, reviewing every data point so expert judgment is freed for the calls that matter. Isometric is the largest certifier of carbon removal by contracted volume and is fully accredited by ICVCM, ICROA, and CORSIA.
+
+Go to isometric.com
+Changelog
+Writing
+Careers
+Documentation
+Privacy
+Terms
+Get in touch
+Press enquiries
+© 2026 Isometric HQ Ltd. All rights reserved.

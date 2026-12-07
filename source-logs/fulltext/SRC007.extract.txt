@@ -1,0 +1,859 @@
+
+--- p1 ---
+Frontiers in Climate 01 frontiersin.org
+TYPE Perspective
+PUBLISHED 07 May 2026
+DOI 10.3389/fclim.2026.1761760
+OPEN ACCESS
+EDITED BY
+Michael Fong,  
+Independent Researcher, Gaithersburg, 
+MD, United States
+REVIEWED BY
+Chance English,  
+University of California, Santa Barbara, 
+United States
+Deborah Rose,  
+Pacific Northwest National Laboratory 
+(DOE), United States
+*CORRESPONDENCE
+Donald E. Martocello III  
+ donmartocellophd@gmail.com  
+Carolyn Buchwald  
+ cbuchwald@dal.ca
+RECEIVED 05 December 2025
+REVISED 16 April 2026
+ACCEPTED 21 April 2026
+PUBLISHED 07 May 2026
+CORRECTED 04 September 2026
+CITATION
+Martocello DE, Storwick T and 
+Buchwald C (2026) The state of 
+macroalgae carbon dioxide removal: 
+insights from a methodology 
+development team.
+Front. Clim. 8:1761760.
+doi: 10.3389/fclim.2026.1761760
+COPYRIGHT
+© 2026 Martocello, Storwick and 
+Buchwald. This is an open-access article 
+distributed under the terms of the 
+Creative Commons Attribution License 
+(CC BY). The use, distribution or 
+reproduction in other forums is 
+permitted, provided the original 
+author(s) and the copyright owner(s) are 
+credited and that the original publication 
+in this journal is cited, in accordance 
+with accepted academic practice. No 
+use, distribution or reproduction is 
+permitted which does not comply with 
+these terms.
+The state of macroalgae carbon 
+dioxide removal: insights from a 
+methodology development team
+Donald E. Martocello III 1,2*, Thomas Storwick 2 and 
+Carolyn Buchwald 1*
+1Department of Oceanography, Dalhousie University, Halifax, NSW, Canada, 2Coastal Carbon, 
+Kitchener, ON, Canada
+In the face of anthropogenic climate change, there is strong impetus to develop 
+and implement durable carbon dioxide removal (CDR) technologies, along -
+side emissions reductions. CDR is an emerging private sector industry seeking 
+to provide scientifically rigorous carbon offsets for entities unable to reduce 
+carbon emissions below regulatory compliance or to support voluntary claims 
+of carbon neutrality and reduction. Among nature-based CDR strategies, mac -
+roalgae (seaweed) cultivation is frequently cited as a promising and emerging 
+pathway for ocean carbon storage in a variety of contexts. Despite widespread 
+discussion in the literature and numerous papers that have modeled successful 
+long-term storage by macroalgae cultivation, few field-scale studies exist and no 
+accepted carbon crediting framework exists. Recently, a joint industry-academic 
+partnership attempted to develop a rigorous ecologically-sound carbon credit 
+methodology that aligned the goals of private sector and academic interests in 
+macroalgae CDR. This perspective piece discusses the story of this endeavor, 
+outlining the fundamental science necessary for developing a methodology, 
+challenges that ultimately prevented the team’s completion, and insights into 
+the necessary steps for advancing macroalgae CDR further. Rigorous and scal -
+able macroalgae CDR will likely require public-led investment, greater reliance 
+on affordable monitoring and measurements (e.g., satellite-based remote sens-
+ing), and rapid advances in computational processing likely facilitated by artificial 
+intelligence. It is our hope that this perspective on our lessons learned can help 
+inform and better steer the emerging CDR industry and provide a starting point 
+for the next entity that seeks to pursue macroalgae-based CDR, including build-
+ing on our most recent draft methodology.
+KEYWORDS
+artificial intelligence—AI, carbon dioxide removal (CDR), climate change, macroalga 
+(seaweed), methodology, remote sensing
+Introduction
+Anthropogenic CO2 emissions since the late 19th century have perturbed Earth’s climate 
+and necessitate a global mitigation response (Friedlingstein et al., 2019). Amidst the numerous 
+proposed emission scenarios and responses, it is imperative to decarbonize. A two-pronged 
+approach is being taken: greenhouse gas emissions reduction and abatement, the latter of which 
+is the subject here. Many engineered and nature-based mitigation technologies have been pro-
+posed over the past decades and have been implemented to varying degrees of success, a promi-
+nent and highly-promising sector being carbon dioxide removal (CDR). This review focuses 
+
+--- p2 ---
+Martocello et al. 10.3389/fclim.2026.1761760
+Frontiers in Climate 02 frontiersin.org
+on the blue carbon potential of macroalgae (seaweed) in its present 
+technological-readiness state. In addition, we further detail our efforts 
+to develop a deployable methodology for macroalgae CDR projects as 
+part of a joint academic-private partnership in the hopes of helping 
+future actors succeed.
+The promise of seaweed CDR
+Seaweed, properly scientifically termed macroalgae, encompasses 
+a broad range of multicellular, macroscopic photosynthetic organisms. 
+These marine algae utilize sunlight to convert CO2 into organic carbon 
+molecules (also termed carbon fixation) for the organism to utilize, 
+predominantly to build biomass. The total carbon content of these 
+organisms is often grouped as particulate or dissolved, an operational 
+distinction based on size (Gao et al., 1994). Under natural conditions, 
+seaweed and other phytoplanktonic organisms grow and a portion of 
+the material can sink below the mixed layer of the ocean, functionally 
+the depth wherein the atmosphere and ocean stop being in equilib-
+rium (Azam et al., 2007 ). The fate of biomass-derived particulate 
+(inclusive of the organisms themselves) and dissolved organic carbon 
+(hereafter particulate organic carbon, POC, and dissolved organic 
+carbon, DOC, respectively) will depend on the balance between deg-
+radational factors (such as microbial respiration, herbivory) and stor-
+age in sediment and depositional environments (conceptually 
+described in Figure 1; Arnosti et al., 2018; Arnosti and Holmer, 2003). 
+Broadly, fixed biomass from the surface sinks where some percentage 
+is respired to dissolved CO2 or dissolved inorganic carbon (DIC) or 
+otherwise converted to DOC and the remaining ultimately settles in 
+marine sediments and is effectively removed by current standards of 
+carbon sequestration timescales (100–1,000 years; Gao et al., 1994; 
+Chung et al., 2010; Duarte et al., 2021). Macroalgae CDR approaches 
+broadly fall into the categories of (1) habitat restoration, (2) aquacul-
+ture, and (3) forced sinking of seaweed. Our methodology targeted the 
+first two project developers, and while the following literature review 
+may apply to all, the monitoring, reporting, and verification (MRV) 
+plan we drafted (Supporting Information) would only be valid under 
+these first two project categories.
+The macroalgae carbon cycle
+Macroalgae will contribute to storage of POC, DOC, and DIC in 
+marine environments. Each of these classes of carbon are reviewed 
+conceptually here.
+Particulate organic carbon
+POC has been classically operationally defined as particles that 
+cannot pass through a submicron filter ( Halewood et al., 2022 ). 
+Functionally, particle size is a crucial factor in determining the sinking 
+rate, which in turn influences the extent of respiration and remineral-
+ization of biomass ( McDonnell and Buesseler, 2010 ; Fischer and 
+Karakaş, 2009). While specific estimates of average sinking rates will 
+vary based on particle type and location, it is reasonable to expect 
+rates between 10 to 100 m-d−1 for particles following a normal distri-
+bution between 70 μm and 6 mm (McDonnell and Buesseler, 2010). 
+More targeted approaches for kelp cultivation suggest even faster set-
+tling times for bulk seaweed organic matter, ranging from minutes to 
+hours to exit the surface layer (Broch et al., 2022). The challenge for 
+deep carbon storage is not in sinking rates, but rather its fate arising 
+from the depositional environment. As described in Figure 1, POC 
+not respired or remineralized will, broadly, enter one of three different, 
+but connected sediment environments: (1) shallow continental shelf 
+FIGURE 1
+The macroalgal biological pump. See text for references to approximate order of magnitude estimates of carbon storage.
+
+--- p3 ---
+Martocello et al. 10.3389/fclim.2026.1761760
+Frontiers in Climate 03 frontiersin.org
+(above the mixed layer depth), (2) deep continental shelf (below 
+mixed layer depth, but still influenced by coastal upwelling), and (3) 
+deep ocean basins. In practice, POC will enter a combination of all 
+these pools and the length of time attributed to storage will be regional 
+and context dependent. In addition to respiration and remineraliza-
+tion, bioturbation, physical mixing/disturbances (Teal et al., 2008 ; 
+Wakelin et al., 2012), and potential upwelling (Álvarez-Salgado et al., 
+2001; Muller-Karger et al., 2004; Wu et al., 2017) will influence long-
+term storage in sediments. While a great number of factors are rele-
+vant, classical studies of POC export (Gao et al., 1994; Arnosti et al., 
+2018; Arnosti and Holmer, 2003; Chung et al., 2010; Duarte et al., 
+2021; Rowe et al., 1991) as well as recent studies and models targeted 
+to seaweed forests (Filbee-Dexter et al., 2024; Krause-Jensen et al., 
+2016) and other seaweed sinking scenarios (Sten et al., 2026) prescribe 
+order of magnitude estimates of, respectively, 10, 100, and 1,000 years 
+for each different category, although there is high regional variability 
+and ground truth data is often coarsely interpreted. With respect to 
+deep carbon storage, remineralization and subsequent respiration of 
+the POC to DOC and/or DIC is factored into the 1,000-year estimate. 
+While POC is intricately and complicatedly cycled in the deep ocean, 
+because of ocean basin circulation patterns, the actual carbon would 
+still remain removed from the atmosphere on century long timescales 
+(Sarma et al., 2006; Follett et al., 2014; Keppler et al., 2020). Recently, 
+modeling studies have been conducted to estimate contributions of 
+natural coastal kelp forests to long term deep carbon storage (100-year 
+time scale) with a global average of 15 ± 4% of the net primary pro-
+ductivity (NPP) measurement, with a modeled range being 10–170 Tg 
+C for seaweed forests globally (Filbee-Dexter et al., 2024). Even newer, 
+a study aimed to quantify organic carbon burial rates below 20 glob-
+ally distributed seaweed farms with a mean excess, functionally net, 
+carbon burial rate of 1.06 ± 0.74 CO2 ha−1 yr.−1 (Duarte et al., 2025). 
+Regardless, quantification approaches for each category are required 
+in determining the appropriate carbon credit percentage.
+Dissolved organic carbon
+Dissolved organic carbon is similarly an operational distinction—
+the remaining organic carbon content that is not trapped by a submi-
+cron filter (Halewood et al., 2022). Practically, DOC does not sink out 
+from the surface ocean and its transport is related to water mass move-
+ment. DOC is both intentionally released by macroalgae and is also a 
+degradation product of POC, and DOC itself is rapidly cycled—extra-
+cellularly and intracellularly metabolized for energy or biosynthesis 
+by a myriad of different microorganisms (Hansell and Carlson, 2014; 
+English et al., 2025; Carlson et al., 2024). DOC will also be subject to 
+to location and depth-dependent photooxidation, whose effect varies 
+between minimal and near complete oxidation of macroalgal DOC 
+(English et al., 2025; Wada et al., 2015; Powers et al., 2020). As a result, 
+the composition of bulk DOC is ever changing and the time of bulk 
+DOC storage in the surface ocean is challenging to constrain and best 
+order of magnitude estimates suggest a 1-year timescale (Hopkinson 
+and Vallino, 2005). Consequently, accounting for DOC sequestration 
+is more nuanced than POC, but a bulk assessment may still be applied 
+when discussing export to the deep (Duarte et al., 2021; Krause-Jensen 
+et al., 2016; Hopkinson and Vallino, 2005; Duarte, 1992). Like POC, 
+DOC that enters deep carbon storage will be subject to remineraliza-
+tion at depth, and its long-term fate will be governed by ocean circula-
+tion patterns that would return DOC (and respired DIC) to the 
+surface.
+Dissolved inorganic carbon
+Dissolved inorganic carbon refers to the dissolved forms of the 
+carbonate equilibria system: carbonic acid (H2CO3, also CO2(aq)), bicar-
+bonate (HCO3
+−), and carbonate (CO3
+2−). The relative speciation of 
+these is regulated by pH (Kazakov et al., 1959). In the surface, the DIC 
+system exchanges with atmosphere through turbulent mixing, and thus 
+DIC here is not sequestered ( Morel and Hering, 1993). Below the 
+mixed layer, DIC may enter the solubility pump, where colder and 
+saltier waters allow for storage in the interior ocean on timescales dic-
+tated by thermohaline circulation (century to millennium-long storage, 
+regionally dependent; Raven and Falkowski, 1999). While macroalgae 
+reforestation efforts here primarily influence the biological pump, rem-
+ineralization and respiration of POC and DOC at depth will increase 
+DIC stored in the deep, and therefore impact the overall strength of the 
+solubility pump. Thus, MRV must model a connected C-cycle consist-
+ing of feedbacks between the biological pump and the solubility pump. 
+For simplicity, basin DIC, DOC, and POC can be treated equally based 
+on a null assumption that over the long-term time scales (>1,000 years), 
+this C would all be respired to DIC and eventually return to the surface 
+ocean–atmosphere pool via ocean circulation.
+Consideration of nitrogen cycling
+Primary productivity in the ocean is in many regions determined 
+by the availability of dissolved nitrogen, and in many regions of the 
+ocean it is the limiting resource (Bristow et al., 2017; Browning and 
+Moore, 2023). While coastal environments are often not depleted in 
+nitrogen—frequently the opposite, which is a large factor in why sea-
+weed can be cultivated in these environments (Prasad Behera et al., 
+2022; Racine et al., 2021)—in assessing CDR potential, we must con-
+sider additionality. Additionality, in this context, refers to carbon stor-
+age beyond a natural baseline, or what would have happened if a CDR 
+project was not being undertaken. Specifically, intentionally cultivat-
+ing seaweed will result in consumption of nitrogen and other ambient 
+nutrients that may otherwise fuel different organisms. Thus, during 
+CDR accounting, ample background measurements must be made 
+and sufficient mechanistic modeling conducted to determine the 
+extent to which “nutrient robbing” may occur (Oschlies et al., 2025).
+In the event of successful cultivation of seaweed for CDR, we 
+would expect coastal nitrogen concentrations to show greater 
+decreases than the natural baseline as more gross biomass production 
+would be occurring. This leads to a natural followup regarding the 
+limitations of this CDR pathway and ultimately where these nutrients 
+come from. In other words, if coastal seaweed CDR is highly success-
+ful, could that mean connected “downstream” parts of the ocean 
+would receive less nutrients? Not necessarily, as most coastline envi-
+ronments actually suffer from human-derived eutrophication—excess 
+nutrients. Seaweed deployment has actually been invoked as a solution 
+to eutrophication and preventing harmful algal blooms ( Prasad 
+Behera et al., 2022; Jiang et al., 2020; Fei, 2004). Thus, “nutrient rob-
+bing” is itself a context-dependent assertion. Specifically, for seaweed 
+CDR to not disrupt the existing natural cycles and to in fact be addi-
+tional, it must be done in areas where there is evidence of human-
+introduced nutrients. While this may sound restrictive, it actually is 
+not. For example, nearly 2/3 of the US coastlines, rivers, and bays show 
+damage from nutrient excess ( National Oceanic and Atmospheric 
+Administration, 2025; Howarth et al., 2000 ). Furthermore, as this 
+excess nitrogen is predominantly derived from the Haber-Bosch 
+
+--- p4 ---
+Martocello et al. 10.3389/fclim.2026.1761760
+Frontiers in Climate 04 frontiersin.org
+process (derived from atmosphere, not the deep ocean), it is best char-
+acterized as external to the existing marine inventory. Ultimately, 
+where seaweed cultivation happens will determine whether a project 
+can prove additionality, but fortunately for this industry, there seem 
+to be ample environments suited to demonstrate additionality.
+Consideration of unintended greenhouse gas 
+production
+Stimulating seaweed CDR would fundamentally transform some 
+coastal environments, conceivably increasing biodiversity and pro-
+moting more local fauna. However, these shifts may also change the 
+activities of microorganisms that produce different types of green-
+house gases, chiefly CH₄ and N₂O. Regional hydrology patterns, shelf 
+environments, and specific microbial communities will all be impor-
+tant factors in assessing this, and ultimately it is difficult to predict 
+consistently across systems (Mazur and Fulweiler, 2023; Roth et al., 
+2022; Wu et al., 2022; Zhang et al., 2016). This “unintended” green-
+house gas stimulation is a challenge shared by all nature-based CDR 
+technologies, and the reality is that a myriad of different complex envi-
+ronments will yield a variety of different outcomes (Liu et al., 2014; 
+Cotovicz et al., 2016; Chiapponi et al., 2024; Maxey et al., 2024). Thus, 
+rather than argue definitively one way or another, methodologies 
+require individual projects to conduct sufficient measurements and/
+or modeling to determine if additional greenhouse gases will be pro-
+duced. Further discussion is beyond the scope of this piece as our 
+efforts did not mature to this point, but addressing unintended green-
+house gas production will be necessary for future efforts to succeed.
+The role of methodologies in carbon 
+crediting
+Methodologies play a crucial role in facilitating CDR projects by 
+providing standardized frameworks that guide project design, imple-
+mentation, and monitoring. These frameworks ensure that CDR projects 
+achieve verifiable and measurable carbon reductions while meeting envi-
+ronmental and social safeguards (Fuss et al., 2018). Methodologies cover 
+various aspects of CDR, such as baseline setting, additionality assess-
+ment, and monitoring protocols, which help maintain consistency, trans-
+parency, and credibility ( Minx et al., 2018 ). By establishing clear 
+benchmarks, methodologies enable CDR projects to qualify for carbon 
+credits, increasing their attractiveness to investors and ensuring align-
+ment with regulatory standards and voluntary carbon markets (Goldstein 
+et al., 2020). In short, the acceptance of a CDR technique, including any 
+economic opportunities, depend on the development and acceptance of 
+methodologies backed by scientific consensus and quantifiable risk 
+assessment. This rationale is what prompted the authors to form a pri-
+vate-public partnership and design a methodology rooted in the funda-
+mental science and sensitive to the business side of the CDR sector.
+Our steps toward a methodology
+The opportunity
+In late 2023, academics Martocello and Buchwald connected with 
+the founders of the Ontario-based startup, Coastal Carbon at a marine 
+CDR conference. Coastal Carbon had identified a notable gap in the 
+marine macroalgae sector—how could any of these projects be verified 
+at scale? The gold standard approach, often termed manual ecology, is 
+to make use of gridding and literal counting or extraction (in the case 
+of biomass) with extrapolation to measure over large areas. This is, how-
+ever, quite expensive and infeasible MRV at scale. Remote sensing 
+approaches of estimating marine biomass and NPP exist, but most are 
+too coarse for the scale of product developers. One promising idea was 
+to make use of high-spectral satellite images (such as 30 m Landsat in 
+estimating floating Macrocystis in the Santa Barbara Long Term 
+Ecological Research Site; Bell et al., 2020; Bell et al., 2023) and build a 
+deep-learning model, but the computational power for this was excep-
+tionally high in 2020, and this approach deemed infeasible. But, in 2023, 
+with the tremendous advancements in artificial intelligence, an alterna-
+tive emerged—instead of using a traditional deep-learning model, use 
+an AI model to digest high-resolution satellite images and estimate kelp 
+biomass using a fraction of the computational power. In developing this 
+AI, its potential utility in macroalgae CDR could only be realized if the 
+methodology for validating these projects were inclusive of this or simi-
+lar remote sensing approaches. Thus, we began our partnership, jointly 
+appointing Martocello between Coastal Carbon and Dalhousie 
+University, to develop this methodology in accordance with the best 
+available science and with care to the business needs of macroalgae CDR.
+The external review
+After we completed our first draft, we hosted an external review 
+and invited oceanographers at tier 1 research universities and Canada’s 
+Department of Fisheries and Oceans. Our methodology (Supporting 
+Information) prescribed monitoring a project site at a scale equivalent 
+to a high-resolution satellite, i.e., 10–30 m, where biomass would be 
+initially determined by manual ecology. This would then be input into 
+a model based on existing kelp sequestration approaches with adjust-
+ments made for specific regions—fundamentally, input biomass, apply 
+a relationship to NPP , and then NPP to regionally-dependent circula-
+tion and export. This approach would allow for the initial quantifica-
+tion and verification to be done by the “gold standard” with a clear 
+pathway to transition to remote-sensing based monitoring after suf-
+ficient data had been collected.
+Participants varied in their responses, with some providing 
+detailed technical comments about the conditions, such as whether 
+biomass is a reliable metric for computing a carbon flux and for 
+which species it was plausible. Others offered thought-provoking 
+comments about nutrient robbing and whether kelp restoration is 
+additional in the context of a methodology. What unanimously 
+emerged is that no one felt comfortable prescribing measurement 
+guidelines (sample counts, resolution, study site size, types of mea-
+surement) at this time because there was no CDR-level grade study 
+to compare against. However, there was a unified sentiment that mul-
+tiple CDR-grade research studies were required, with measurements 
+at or greater than the frequency of a long-term ecological research 
+site (e.g., Santa Barbara Coastal LTER reported monthly kelp biomass 
+measurements for 10 + years). This was surprising as the literature is 
+filled with numerous studies that look at parts of the macroalgae 
+C-cycle and many reviews that eloquently summarize the case. 
+Indeed, there are notable reviews and modeling analyses that support 
+a global average of 10–15% of NPP sequestration by existing kelp 
+forests for 100 + year timescales below 200 m (Filbee-Dexter et al., 
+2024; Krause-Jensen et al., 2016), but as we learned, this was not suf-
+ficient to act on.
+
+--- p5 ---
+Martocello et al. 10.3389/fclim.2026.1761760
+Frontiers in Climate 05 frontiersin.org
+Our initial methodology, perhaps zealously, aimed to give private 
+project developers a path for financing: pre-purchases or project financ-
+ing based on the lower bound of the global kelp forest NPP sequestra-
+tion rate (10%). We additionally imposed a strict upper limit of 1,000 
+tonnes of CO2 equivalent sequestered per actor and that these projects 
+be linked to conservation. In other words, we hoped our methodology 
+could help jump-start this CDR technology with small-scale pilots 
+aligned with a generally uncontroversial environmental cause: kelp res-
+toration. To us, this was the proverbial win-win with the worst-case 
+scenario being restoring coastal kelp to its historical regions (i.e., revers-
+ing human habitat destruction) only to find little to no C-sequestration, 
+with relatively small opportunity for offset claim abuse (1,000 tonnes of 
+CO2 is approximately equivalent to 25 commerical transcontinental 
+flights between New Y ork and Los Angeles). To our external review, any 
+notion of granting a credit (even a provisional one) without conducting 
+a strict regiment of field-based measurements (measurements that 
+needed to be determined after having conducted multiple independent 
+LTER-style studies) was deemed a slippery slope for an unregulated 
+industry. Thus, we entered a circular loop and one that ultimately a pri-
+vate corporation could not escape—without measurement guidelines, a 
+corporation is unlikely to secure financing to carry out the rigorous 
+studies needed to evaluate verification approaches. Notably, our meth-
+odology still required manual ecology verification in any scenario as our 
+intention was to help reduce a financial barrier to starting a project, 
+which would generate useful learnings with, as previously discussed, 
+minimal downsides.
+Some additional considerations discussed related to project feasibil-
+ity and cost. The model LTER for a kelp forest, the Santa Barbara Coastal 
+LTER, requires a 1.275 million USD annual renewal budget to conduct 
+its activities—what we will roughly designate as the minimum cost for 
+a macroalgae CDR on the scale of 40 km coastline and width of 100–
+200 m. The time frame to monitor a period is suggested between 2 and 
+5 years (Ocean Visions), further increasing the cost for a single deploy-
+ment. However, these near $1.3 million USD annual worth of measure-
+ments are not sufficient alone to generate a C-export analysis—these are 
+the measurements needed to validate a regional [ocean circulation] 
+coupled model (RCM hereafter) that can quantify biological pump 
+export. A one-size fits all model is likely not suitable on the basis of the 
+“best available science” principle, meaning that each project will have a 
+model development cost as well, further increasing the MRV cost and 
+emphasizing the need for more rigorous research (global syntheses are 
+presently insufficient).
+The self-defeating loop closes
+While preparing to make necessary revisions for follow-up 
+reviews, we contacted numerous carbon credit registries about the 
+approach and encountered more obstacles. In our investigation, we 
+learned these registries charge project developers anywhere between 
+$30,000 to $100,000 USD for a review process that is estimated to take 
+years upon initial submission of concept notes. While these costs and 
+time frames are relatively small, the fact that credits must go through 
+one of these agencies clearly creates a barrier for developing carbon 
+projects from the private sector, despite venture capital interest. 
+Frustratingly though, the lack of research needed to create a method-
+ology that could be feasibly adapted makes creating one nearly impos-
+sible, and thus our field has entered a self-defeating loop, and our 
+project concluded. Importantly, the scientific CDR community must 
+not disrupt the integrity of either the research or the methodology 
+process, and this paper is not a call for this. Rather, we hope to break 
+this cycle and help the next group that attempts to bring macroalgae 
+carbon crediting to market. The remainder of the paper is devoted to 
+sharing our key learnings, which in conjunction with our most recent 
+methodology version (Supporting Information), we hope could help 
+another motivated group conduct the necessary public field-scale and 
+CDR-rigorous trials that could facilitate macroalgae CDR in the future.
+The path forward: tangible steps in scaling
+The financial reality
+To grow this field, secure lines of public funding need to be estab-
+lished. The private sector does not yet have stable enough carbon mar-
+kets to entirely incentivize the necessary studies, nor does it seem 
+academics are willing to even trust totally private-generated data. The 
+clear and obvious financial barrier for macroalgae CDR, and likely 
+many other CDR solutions, is conducting the removal at scale where the 
+economic logistics can be achieved. For example, if the solution is to 
+conduct field-study quality analysis at the frequency of an LTER, a site 
+the size of Santa Barbara (40 km coastline) would cost $1.3 million USD 
+annually to monitor. An idealized scenario using 5,000 gC/m2yr−1 (high 
+end estimate (Pessarrodona et al., 2022)) for a 40 km coastline with a 
+100 to 200 m width using a 15% sequestration rate would generate 
+11,000–22,000 tonnes of stored CO2 equivalent in a year. In the best case 
+scenario, a 1 tonne carbon credit would need to cost approximately $60 
+USD to break-even, and this is before considering cost of model devel-
+opment, life cycle assessment, leakage, additionality deductions, and 
+monitoring to prevent reversal. In other words, the cost of the carbon 
+credit will likely be well above the price in most compliance markets 
+(e.g., over the last 5 years, EU carbon permits have fluctuated between 
+$40 and $105 euros, or roughly $45 to $120 USD).
+Estimating the actual cost of a macroalgae carbon is complex and 
+challenging, although one study suggests, at best, it would be $1,257 
+USD per tonne in aquaculture (Coleman et al., 2022). Predicting the 
+cost of a macroalgae C-credit would be highly speculative at this time, 
+and is beyond the scope of our efforts. For context, though, CDR tech-
+nologies show estimated costs for different technologies between $100 
+and $1,000, with sector-specific quotes varying in both directions (Oh 
+et al., 2025). Related, there will be strong incentive to reduce costs to 
+remain competitive with other CDR technologies. For instance, direct 
+air capture (DAC) aims to reach $400–$600 per tonne by 2030 and 
+$250–$350 by 2040 to meet voluntary carbon market demands 
+(Climeworks, 2024). In order for macroalgae CDR to be viewed as more 
+than potential, its development must be similar with an eye to reducing 
+future costs. Given the high expense of multiple multi-year LTER-style 
+studies, it is imperative to maximize the value of these potential public 
+investments. Therefore, in alignment with our original rationale, we 
+outline our key learnings geared toward studying macroalgae CDR with 
+active attention to cost-effective MRV (Figure 2).
+Our initial proposal revisited: pairing ground truth 
+and remote sensing data
+As previously proposed, manual ecology will be the initial way to vali-
+date carbon credits, but this data needs to be collected in a manner for 
+correlation with publicly available (or very low cost) remote sensing data-
+sets. This will allow for the verification RCMs to shift from manual ecology 
+inputs toward remote sensing ones, substantially reducing MRV costs. 
+
+--- p6 ---
+Martocello et al. 10.3389/fclim.2026.1761760
+Frontiers in Climate 06 frontiersin.org
+After receiving feedback, we modified our methodology (its present form 
+in the Supplement) to suggest an initial measurement frequency in line 
+with Sentinel 3 and other freely accessible satellites that possess an Ocean 
+and Land Colour Instrument (OLCI) on sun-synchronous orbit. The reso-
+lution of any OLCI module is presently 300 m and estimates of NPP can 
+be made from chlorophyll and fluorescence data packages (Zhang et al., 
+2020; Wu et al., 2024). High resolution field measurements of NPP gener-
+ally range from 1 to 5 samples per 100 m2, per instance (Prince et al., 2011). 
+Therefore, we propose a project operate on this scale: for every instance 
+where NPP can be estimated from Sentinel images from existing algo-
+rithms, a complementary set of measurements be done (at least 10 for each 
+300 m2 area based on above measurement ratio) for 5 years. This is likely 
+to generate sufficient data needed to validate a RCM, which will be com-
+pared to the model being run based on NPP predictions from existing 
+satellite methods to demonstrate correlation and eventually convergence.
+This specific example outlines a plausible approach with today’s tech-
+nology but it is likely too coarse at a resolution of 300 m for literal usage 
+in CDR. However, this mindset of conducting the ground truth study 
+paired with satellite observations is crucial and has been missing in previ-
+ous approaches. Indeed, we encourage future groups to employ a sam-
+pling plan with newer satellite modules, ideally at the scale of 
+hyper-spectral (e.g., 10 m). While this is not a revolutionary proposal 
+(novel ways of remote sensing estimation of NPP or biomass), conduct-
+ing these analyses at the granularity, timing, and coordination scale CDR 
+projects operate at has not been as obvious, in our experience, and is a 
+tangibly removable methodological barrier. For instance, select pilot sites 
+with reliable satellite imagery and passes, minimal risk of cloud cover, 
+and satellite-coordinated measurement times. Furthermore, initially 
+focus on species with quantifiable relationships between biomass or NPP 
+and export, such as Macrocystis (Krause et al., 2023), in areas where CDR 
+is reasonably feasible (Sten et al., 2026). It is possible that this MRV will 
+only work for specific locations and with certain species, but this is a 
+reality of CDR—both trust in the core science and proof in our ability to 
+measure it are needed.
+The role of AI in interpreting geospatial data
+In parallel to the need to utilize remote sensing technologies in devel-
+opment of MRV protocols will be the challenge of processing and interpret-
+ing all the data, especially in the context of image-based analyses at higher 
+resolution. For instance, by increasing the satellite resolution from 1 km to 
+300 m, approximately 11 times more images would be generated by a satel-
+lite completely imaging the Earth. This is not only a greater than 10x 
+increase in compute time and resources to process and run ocean color 
+algorithms, but also in time and resources dedicated to quality control, file 
+packaging, and storage. Furthermore, these new satellites additionally mea-
+sure more bands, suggesting that data processing and compute demands 
+will substantially increase as well. Therefore, the development of more effi-
+cient computing streams will be necessary to process this data in a timely 
+and usable manner, potentially facilitated by AI.
+The use of AI in earth sciences is relatively new with only a hand-
+ful of deployable applications, as of this review ( Sun et al., 2024 ). 
+Recently, with particular respect to global circulation models (GCM), 
+NeuralGCM (an AI neural network model) was benchmarked against 
+X-SHiELD (a modern classical GCM), and was found to vastly out -
+perform X-SHiELD (Kochkov et al., 2024). Specifically, NeuralGCM 
+was found to be 3,500 times faster and simulated 1 year of atmo -
+spheric conditions on a single tensor processing unit in 8 min with 
+15–20% fewer errors compared to X-SHiELD that accomplished the 
+same task in 20 days on a supercomputer with 13,000 CPUs. While 
+the application here is a different use case and the ground truth for 
+seaweed CDR much less existent than the ground truth and rigor for 
+simulating atmospheric dynamics, the potential cost-saving benefit 
+of developing the MRV standards alongside AI and the wealth of 
+remote sensing data should not be overlooked.
+AI may also be useful as a research tool in inferring relationships not 
+as obvious to human researchers, such as between pixels in satellite 
+images and NPP . While we often approach datasets looking for mecha-
+nistic explanations to patterns, AI does not—it seeks to find a solution 
+FIGURE 2
+Conceptual framework for scalable seaweed carbon credits.
+
+--- p7 ---
+Martocello et al. 10.3389/fclim.2026.1761760
+Frontiers in Climate 07 frontiersin.org
+the fastest way: the proverbial black box. A methodology should not be 
+based on a black box calculation, but AI detecting a pattern is useful as 
+scientists can then investigate and potentially discover a new mechanistic 
+explanation for the observed pattern. Afterwards, AI will certainly be 
+useful (as demonstrated above) in streamlining models for computa-
+tional efficiency, another key component for reducing MRV costs. 
+Ultimately, initial validation of seaweed CDR must be by ground truth 
+and a RCM for which we understand and trust the outputs for. However, 
+at scale and for longevity, the promise of AI-based computing will be 
+essential for lowering the MRV cost, a key factor for successful invest-
+ment into macroalgae CDR.
+Conclusion
+Macroalgae-based CDR holds immense potential as a powerful tool in 
+the fight against climate change. While challenges remain, such as the need 
+for deeper insights into the biological pump and scalable monitoring tech-
+nology, these barriers are not insurmountable. With targeted funding for 
+unbiased research and a commitment to understanding marine carbon 
+cycles, the oceanographic community can conduct the necessary studies to 
+build confidence and reduce uncertainty. This is our field’s Human Genome 
+Project moment: an opportunity for international collaboration through 
+multi-national research sites, data sharing, improved global remote sensing 
+instrumentation, and novel model development. Future studies can be stra-
+tegically designed to align with scalable, real-world opportunities, using free 
+satellite data as an effective and practical tool for global assessments and 
+more efficient and streamlined data facilitated by AI. Most importantly, a 
+well-scaled solution should make vigilant efforts to build trust and thor-
+oughly assess risks, paving the way for streamlined, efficient implementa-
+tions without the need for repeated large-scale studies that would inevitably 
+sink the industry before it bloomed.
+Data availability statement
+The original contributions presented in the study are included in 
+the article/Supplementary material, further inquiries can be directed 
+to the corresponding authors.
+Author contributions
+DM: Conceptualization, Formal analysis, Investigation, 
+Methodology, Project administration, Writing  – original draft, 
+Writing – review & editing. TS: Funding acquisition, Writing – review 
+& editing. CB: Funding acquisition, Methodology, Supervision, 
+Writing – review & editing.
+Funding
+The author(s) declared that financial support was not received for 
+this work and/or its publication.
+Conflict of interest
+TS was employed by Coastal Carbon.
+The remaining author(s) declared that this work was conducted 
+in the absence of any commercial or financial relationships that could 
+be construed as a potential conflict of interest.
+Correction note
+This article has been corrected with minor changes. These changes 
+do not impact the scientific content of the article.
+Generative AI statement
+The author(s) declared that Generative AI was not used in the 
+creation of this manuscript.
+Any alternative text (alt text) provided alongside figures in this 
+article has been generated by Frontiers with the support of artificial 
+intelligence and reasonable efforts have been made to ensure accuracy, 
+including review by the authors wherever possible. If you identify any 
+issues, please contact us.
+Publisher’s note
+All claims expressed in this article are solely those of the 
+authors and do not necessarily represent those of their affiliated 
+organizations, or those of the publisher, the editors and the 
+reviewers. Any product that may be evaluated in this article, or 
+claim that may be made by its manufacturer, is not guaranteed 
+or endorsed by the publisher.
+Supplementary material
+The Supplementary material for this article can be found online 
+at: https://www.frontiersin.org/articles/10.3389/fclim.2026.1761760/
+full#supplementary-material
+References
+Álvarez-Salgado, X. A., Doval, M. D., Borges, A. V ., Joint, I., Frankignoulle, M., Woodward, E. M. 
+S., et al. (2001). Off-shelf fluxes of labile materials by an upwelling filament in the NW Iberian 
+upwelling system. Prog. Oceanogr. 51, 321–337. doi: 10.1016/S0079-6611(01)00073-8
+Arnosti, C., and Holmer, M. (2003). Carbon cycling in a continental margin sediment: 
+contrasts between organic matter characteristics and remineralization rates and pathways. 
+Estuar. Coast. Shelf Sci. 58, 197–208. doi: 10.1016/S0272-7714(03)00077-5
+
+--- p8 ---
+Martocello et al. 10.3389/fclim.2026.1761760
+Frontiers in Climate 08 frontiersin.org
+Arnosti, C., Reintjes, G., and Amann, R. (2018). A mechanistic microbial underpinning 
+for the size-reactivity continuum of dissolved organic carbon degradation. Mar. Chem. 
+206, 93–99. doi: 10.1016/j.marchem.2018.09.008
+Azam, F ., Malfatti, F ., Azam, F ., and Malfatti, F . (2007). Microbial structuring of marine 
+ecosystems. Nat. Rev. Microbiol. 5, 782–791. doi: 10.1038/nrmicro1747
+Bell, T. W ., Cavanaugh, K. C., Saccomanno, V . R., Cavanaugh, K. C., 
+Houskeeper, H. F ., Eddy, N., et al. (2023). Kelpwatch: a new visualization and analy -
+sis tool to explore kelp canopy dynamics reveals variable response to and recovery 
+from marine heatwaves. PLoS One  18:e0271477. doi: 10.1371/journal.pone.  
+0271477
+Bell, T. W ., Nidzieko, N. J., Siegel, D. A., Miller, R. J., Cavanaugh, K. C., Nelson, N. B., et al. 
+(2020). The utility of satellites and autonomous remote sensing platforms for monitoring 
+offshore aquaculture farms: a case study for canopy forming kelps. Front. Mar. Sci. 
+7:520223. doi: 10.3389/fmars.2020.520223
+Bristow, L. A., Mohr, W ., Ahmerkamp, S., and Kuypers, M. M. M. (2017). Nutrients that 
+limit growth in the ocean. Curr. Biol. 27, R474–R478. doi: 10.1016/j.cub.2017.03.030
+Broch, O. J., Hancke, K., and Ellingsen, I. H. (2022). Dispersal and deposition of detritus 
+from kelp cultivation. Front. Mar. Sci. 9:9. doi: 10.3389/fmars.2022.840531
+Browning, T. J., and Moore, C. M. (2023). Global analysis of ocean phytoplankton nutrient 
+limitation reveals high prevalence of co-limitation. Nat. Commun. 14:5014. doi: 10.1038/
+s41467-023-40774-0
+Carlson, A. K., Y oshimura, T., and Kudo, I. (2024). Kelp dissolved organic carbon release 
+is seasonal and annually enhanced during senescence. J. Phycol. 60, 980–1000. doi: 
+10.1111/jpy.13483
+Chiapponi, E., Silvestri, S., Zannoni, D., Antonellini, M., and Giambastiani, B. M. S. (2024). 
+Driving and limiting factors of CH4 and CO2 emissions from coastal brackish-water wetlands 
+in temperate regions. Biogeosciences 21, 73–91. doi: 10.5194/bg-21-73-2024
+Chung, I. K., Beardall, J., Mehta, S., Sahoo, D., Stojkovic, S., Chung, I. K., et al. (2010). 
+Using marine macroalgae for carbon sequestration: a critical appraisal. J. Appl. Phycol. 23, 
+877–886. doi: 10.1007/s10811-010-9604-9
+Climeworks. (2024) Next generation tech powers Climeworks’ megaton leap. Available 
+online at: https://climeworks.com/press-release/next-gen-tech-powers-climeworks-
+megaton-leap (Accessed March 12, 2026).
+Coleman, S., Dewhurst, T., Fredriksson, D. W ., Cole, K. L., and MacNicoll, M. (2022). 
+Quantifying baseline costs and cataloging potential optimization strategies for kelp aqua-
+culture carbon dioxide removal. Front. Mar. Sci. 9:966304. doi: 10.3389/fmars.2022.966304
+Cotovicz, L. C. Jr., Knoppers, B. A., Brandini, N., Poirier, D., Costa Santos, S. J., and Abril, G. 
+(2016). Spatio-temporal variability of methane (CH4) concentrations and diffusive fluxes 
+from a tropical coastal embayment surrounded by a large urban area (Guanabara Bay, Rio 
+de Janeiro, Brazil). Limnol. Oceanogr. 61, S238–S252. doi: 10.1002/lno.10298
+Duarte, C. M. (1992). Nutrient concentration of aquatic plants: patterns across species. 
+Limnol. Oceanogr. 37, 882–889.
+Duarte, C. M., Bruhn, A., Krause-Jensen, D., Duarte, C. M., Bruhn, A., and 
+Krause-Jensen, D. (2021). A seaweed aquaculture imperative to meet global sustainability 
+targets. Nat. Sustainability 5, 185–193. doi: 10.1038/s41893-021-00773-9
+Duarte, C. M., Delgado-Huertas, A., Marti, E., Gasser, B., Martin, I. S., Cousteau, A., et al. 
+(2025). Carbon burial in sediments below seaweed farms matches that of blue carbon 
+habitats. Nat. Clim. Chang. 15, 180–187. doi: 10.1038/s41558-024-02238-1
+English, C. J., Bell, T. W ., Opalk, K., Siegel, D. A., and Carlson, C. A. (2025). Senescence-
+driven solubilization of biomass is the main source of kelp-derived dissolved organic 
+carbon to the coastal ocean. Commun Biol. 8:1172. doi: 10.1038/s42003-025-08477-y
+English, C. J., Parsons, R., Y ongblah, K., Opalk, K., and Carlson, C. A. (2025). 
+Photooxidation removes biologically recalcitrant dissolved organic carbon released by the 
+macroalga Sargassum natans. Limnol Oceanogr Lett. 10, 349–359. doi: 10.1002/lol2.70011
+Fei, X. (2004). Solving the coastal eutrophication problem by large scale seaweed cultiva-
+tion. Hydrobiologia 512, 145–151. doi: 10.1023/B:HYDR.0000020320. 
+68331.ce
+Filbee-Dexter, K., Pessarrodona, A., Pedersen, M. F ., Wernberg, T., Duarte, C. M., Assis, J., 
+et al. (2024). Carbon export from seaweed forests to deep ocean sinks. Nat. Geosci. 17, 
+552–559. doi: 10.1038/s41561-024-01449-7
+Fischer, G., and Karakaş, G. (2009). Sinking rates and ballast composition of particles in 
+the Atlantic Ocean: implications for the organic carbon fluxes to the deep ocean. 
+Biogeosciences 6, 85–102. doi: 10.5194/bg-6-85-2009
+Follett, C. L., Repeta, D. J., Rothman, D. H., Xu, L., Santinelli, C., Follett, C. L., et al. 
+(2014). Hidden cycle of dissolved organic carbon in the deep ocean. Proc. Natl. Acad. Sci. 
+111, 16706–16711. doi: 10.1073/pnas.1407445111
+Friedlingstein, P ., Jones, M. W ., O’Sullivan, M., Andrew, R. M., Hauck, J., Peters, G. P ., 
+et al. (2019). Global carbon budget 2019. Earth Syst Sci Data. 11, 1783–1838. doi: 10.5194/
+essd-11-1783-2019
+Fuss, S., Lamb, W . F ., Callaghan, M. W ., Hilaire, J., Creutzig, F ., Amann, T., et al. (2018). 
+Negative emissions—part 2: costs, potentials and side effects. Environ. Res. Lett.  
+13:063002. doi: 10.1088/1748-9326/aabf9f
+Gao, K., McKinley, K. R., Gao, K., and McKinley, K. R. (1994). Use of macroalgae for 
+marine biomass production and CO2 remediation: a review. J. Appl. Phycol. 6, 45–60.
+Goldstein, A., Turner, W . R., Spawn, S. A., Anderson-Teixeira, K. J., Cook-Patton, S., 
+Fargione, J., et al. (2020). Protecting irrecoverable carbon in earth’s ecosystems. Nat. Clim. 
+Chang. 10, 287–295. doi: 10.1038/s41558-020-0738-8
+Halewood, E., Opalk, K., Custals, L., Carey, M., Hansell, D. A., and Carlson, C. A. (2022). 
+Determination of dissolved organic carbon and total dissolved nitrogen in seawater using 
+high temperature combustion analysis. Front. Mar. Sci.  9:9. doi: 10.3389/
+fmars.2022.1061646
+Hansell, D. A., and Carlson, C. A. (2014). Biogeochemistry of Marine Dissolved Organic 
+Matter. Academic press. doi: 10.1016/C2012-0-02714-7
+Hopkinson, C. S., and Vallino, J. J. (2005). Efficient export of carbon to the deep ocean 
+through dissolved organic matter. Nature 433, 142–145. doi: 10.1038/nature03191
+Howarth, R. W ., Anderson, D. B., Cloern, J. E., Elfring, C., Hopkinson, C. S., 
+Lapointe, B., et al. (2000). Nutrient pollution of coastal rivers, bays, and seas. Issues Ecol. 
+7, 1–16.
+Jiang, Z., Liu, J., Li, S., Chen, Y ., Du, P ., Zhu, Y ., et al. (2020). Kelp cultivation effectively 
+improves water quality and regulates phytoplankton community in a turbid, highly eutro-
+phic bay. Sci. Total Environ. 707:135561. doi: 10.1016/j.scitotenv.2019.135561
+Kazakov, A., Tikhomirova, M., and Plotnikova, V . (1959). The system of carbonate equi-
+libria. Int. Geol. Rev. 1, 1–39.
+Keppler, L., Landschützer, P ., Gruber, N., Lauvset, S. K., and Stemmler, I. (2020). Seasonal 
+carbon dynamics in the near-Global Ocean. Glob. Biogeochem. Cycles 34, 1–22. doi: 
+10.1029/2020GB006571
+Kochkov, D., Yuval, J., Langmore, I., Norgaard, P ., Smith, J., Mooers, G., et al. (2024). 
+Neural general circulation models for weather and climate. Nature 632, 1060–1066. doi: 
+10.1038/s41586-024-07744-y
+Krause, SJE, Matsumura, S, English, CJ, Carlson, CA, Miller, R, Valentine, D, et al. 
+Methods for Assessing Giant Kelp ( Macrocystis pyrifera) Biomass Sinking Rates and 
+Decomposition for Carbon Dioxide Removal Applications. (2023). Available online at: 
+https://eartharxiv.org/repository/view/6380/
+Krause-Jensen, D., Duarte, C. M., Krause-Jensen, D., and Duarte, C. M. (2016). 
+Substantial role of macroalgae in marine carbon sequestration. Nat. Geosci. 9, 737–742. 
+doi: 10.1038/ngeo2790
+Liu, Y ., Wang, L., Bao, S., Liu, H., Yu, J., Wang, Y ., et al. (2014). Effects of different vegeta-
+tion zones on CH4 and N2O emissions in coastal wetlands: a model case study. Sci. World 
+J. 2014:412183. doi: 10.1155/2014/412183
+Maxey, J. D., Hartstein, N. D., Bange, H. W ., and Müller, M. (2024). Nitrous oxide (N2O) 
+in Macquarie harbour, Tasmania. Biogeosciences 21, 5613–5637. doi: 10.5194/
+bg-21-5613-2024
+Mazur, C. I., and Fulweiler, R. W . (2023). Coastal acidification alters estuarine sediment 
+nitrous oxide and methane fluxes. Limnol Oceanogr Lett. 8, 723–733. doi: 10.1002/
+lol2.10334
+McDonnell, A. M. P ., and Buesseler, K. O. (2010). Variability in the average sinking veloc-
+ity of marine particles. Limnol. Oceanogr. 55, 2085–2096. doi: 10.4319/lo.2010.55.5.2085
+Minx, J. C., Lamb, W . F ., Callaghan, M. W ., Fuss, S., Hilaire, J., Creutzig, F ., et al. (2018). 
+Negative emissions—part 1: research landscape and synthesis. Environ. Res. Lett.  
+13:063001. doi: 10.1088/1748-9326/aabf9b
+Morel, F . M., and Hering, J. G. (1993). Principles and Applications of Aquatic Chemistry. 
+New Y ork: John Wiley & Sons.
+Muller-Karger, F ., Varela, R., Thunell, R., Astor, Y ., Zhang, H., Luerssen, R., et al. (2004). 
+Processes of coastal upwelling and carbon flux in the Cariaco Basin. Deep Sea Res Part II 
+Top Stud Oceanogr. 51, 927–943. doi: 10.1016/j.dsr2.2003.10.010
+National Oceanic and Atmospheric Administration. What is eutrophication?. (2025). 
+Available online at: https://oceanservice.noaa.gov/facts/eutrophication.html (Accessed 
+September 25, 2025).
+Oh, S., Greene, J., Honegger, M., and Michaelowa, A. (2025). Review of economics and 
+policies of carbon dioxide removal. Curr Sustain Energy Rep  12:6. doi: 10.1007/
+s40518-025-00252-1
+Oschlies, A., Bach, L. T., Fennel, K., Gattuso, J. P ., and Mengis, N. (2025). Perspectives and 
+challenges of marine carbon dioxide removal. Front Clim.  6:6. doi: 10.3389/
+fclim.2024.1506181
+Pessarrodona, A., Assis, J., Filbee-Dexter, K., Burrows, M. T., Gattuso, J. P ., Duarte, C. M., 
+et al. (2022). Global seaweed productivity. Sci. Adv.  8:eabn2465. doi: 10.1126/
+sciadv.abn2465
+Powers, L. C., Del Vecchio, R., Blough, N. V ., McDonald, N., Schmitt-Kopplin, P ., and 
+Gonsior, M. (2020). Optical properties and photochemical transformation of the dis-
+solved organic matter released by Sargassum. Front. Mar. Sci.  7:7. doi: 10.3389/
+fmars.2020.588287
+Prasad Behera, D., Vadodariya, V ., Veeragurunathan, V ., Sigamani, S., Moovendhan, M., 
+Srinivasan, R., et al. (2022). Seaweeds cultivation methods and their role in climate miti-
+gation and environmental cleanup. Total Environ Res Themes. 3-4:100016. doi: 10.1016/j.
+totert.2022.100016
+Prince, S., Zheng, D., Hall, F ., Collatz, G., Meeson, B., Los, S., et al. (2011). ISLSCP II 
+global primary production data initiative gridded NPP data. ORNL DAAC. doi: 10.3334/
+ORNLDAAC/1023
+
+--- p9 ---
+Martocello et al. 10.3389/fclim.2026.1761760
+Frontiers in Climate 09 frontiersin.org
+Racine, P ., Marley, A., Froehlich, H. E., Gaines, S. D., Ladner, I., MacAdam-Somer, I., et al. 
+(2021). A case for seaweed aquaculture inclusion in U.S. nutrient pollution management. 
+Mar. Policy 129:104506. doi: 10.1016/j.marpol.2021.104506
+Raven, J. A., and Falkowski, P . G. (1999). Oceanic sinks for atmospheric CO2. Plant Cell 
+Environ. 22, 741–755.
+Roth, F ., Sun, X., Geibel, M. C., Prytherch, J., Brüchert, V ., Bonaglia, S., et al. (2022). High 
+spatiotemporal variability of methane concentrations challenges estimates of emissions 
+across vegetated coastal ecosystems. Glob. Chang. Biol. 28, 4308–4322. doi: 10.1111/
+gcb.16177
+Rowe, G., Sibuet, M., Deming, J., Khripounoff, A., Tietjen, J., Macko, S., et al. (1991). 
+“Total” sediment biomass and preliminary estimates of organic carbon residence time in 
+deep-sea benthos. Mar. Ecol. Prog. Ser. 79, 99–114.
+Sarma, V . V . S. S., Dileep Kumar, M., Saino, T., Sarma, V . V . S. S., Dileep Kumar, M., and 
+Saino, T. (2006). Impact of sinking carbon flux on accumulation of deep-ocean carbon in 
+the northern Indian Ocean. Biogeochem 82, 89–100. doi: 10.1007/s10533-006-9055-1
+Sten, M, Y amamoto, K, De Vries, T, Krause, S, and Siegel, DA. On the Efficiency and 
+Durability of Purposefully Sinking Seaweed Biomass as a Marine Carbon Dioxide 
+Removal Strategy. (2026). Available online at: https://www.authorea.com/users/998841/
+articles/1359258-on-the-efficiency-and-durability-of-purposefully-sinking-seaweed-
+biomass-as-a-marine-carbon-dioxide-removal-strategy (Accessed March 9, 2026).
+Sun, Z., Ten Brink, T., Carande, W ., Koren, G., Cristea, N., Jorgenson, C., et al. (2024). 
+Towards practical artificial intelligence in earth sciences. Comput. Geosci. 28, 1305–1329. 
+doi: 10.1007/s10596-024-10317-7
+Teal, L. R., Bulling, M. T., Parker, E. R., and Solan, M. (2008). Global patterns of bioturba-
+tion intensity and mixed depth of marine soft sediments. Aquat. Biol. 2, 207–218. doi: 
+10.3354/ab00052
+Wada, S., Omori, Y ., Kayamyo, Y ., Tashiro, Y ., and Hama, T. (2015). Photoreactivity of 
+dissolved organic matter from macroalgae. Reg. Stud. Mar. Sci. 2, 12–18. doi: 10.1016/j.
+rsma.2015.08.018
+Wakelin, S. L., Holt, J. T., Blackford, J. C., Allen, J. I., Butenschön, M., and Artioli, Y . 
+(2012). Modeling the carbon fluxes of the northwest European continental shelf: valida-
+tion and budgets. J Geophys Res Oceans. 117, 1–17. doi: 10.1029/2011JC007402
+Wu, L., An, Z., Zhou, J., Chen, F ., Liu, B., Qi, L., et al. (2022). Effects of aquatic acidifica-
+tion on microbially mediated nitrogen removal in estuarine and coastal environments. 
+Environ. Sci. Technol. 56, 5939–5949. doi: 10.1021/acs.est.2c00692
+Wu, K., Dai, M., Li, X., Meng, F ., Chen, J., and Lin, J. (2017). Dynamics and produc -
+tion of dissolved organic carbon in a large continental shelf system under the influ -
+ence of both river plume and coastal upwelling. Limnol. Oceanogr.  62, 973–988. doi: 
+10.1002/lno.10479
+Wu, J., Lee, Z., Goes, J., Gomes, H. D. R., and Wei, J. (2024). Evaluation of three contrast-
+ing models in estimating primary production from ocean color remote sensing using 
+long-term time-series data at oceanic and coastal sites. Remote Sens. Environ. 302:113983. 
+doi: 10.1016/j.rse.2023.113983
+Zhang, T., Huang, X., Y ang, Y ., Li, Y ., and Dahlgren, R. A. (2016). Spatial and temporal 
+variability in nitrous oxide and methane emissions in urban riparian zones of the Pearl 
+River Delta. Environ. Sci. Pollut. Res. Int.  23, 1552–1564. doi: 10.1007/
+s11356-015-5401-y
+Zhang, Z., Zhao, L., and Lin, A. (2020). Evaluating the performance of sentinel-3A OLCI 
+land products for gross primary productivity estimation using AmeriFlux data. Remote 
+Sens. 12:1927. doi: 10.3390/rs12121927

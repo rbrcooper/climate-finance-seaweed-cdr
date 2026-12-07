@@ -1,0 +1,35 @@
+metric_id,object_id,metric_name,value_display,status,confidence,claim_ids,notes
+MET001,pathway_open_ocean_sinking,net_atmospheric_efficiency_of_npp,27.3 percent,modelled,high,CLM001,Anugerahanti default CDR_eff_NPP
+MET002,pathway_open_ocean_sinking,production_loss_without_iron,-74 percent,modelled,high,CLM002,Scale feasibility constraint
+MET003,pathway_open_ocean_sinking,plankton_biomass_suppression,50 percent,modelled,high,CLM003,Nutrient robbing indicator
+MET004,pathway_open_ocean_sinking,sinking_depth_for_50yr_retention,1000 m,modelled,high,CLM008,Siegel threshold
+MET005,pathway_open_ocean_sinking,biological_pump_return_within_50yr,70 percent,modelled,high,CLM009,Martin-curve case
+MET006,pathway_open_ocean_sinking,lcor_peer_reviewed_usd_per_t,480–17048 USD / tCO2eq,modelled,high,CLM010;CLM011;CLM012,DeAngelo optimistic low to Coleman baseline high; optimised Coleman 1257 inside range
+MET007,pathway_open_ocean_sinking,lcor_optimised_project_usd_per_t,1257 USD / tCO2eq,modelled,high,CLM011,Coleman optimised
+MET008,pathway_open_ocean_sinking,cdr_efficacy_reduction_from_feedbacks,20–100 percent,modelled,high,CLM006,Bach et al.
+MET009,pathway_open_ocean_sinking,financeability_class,unbankable_today,confirmed,high,CLM016;CLM029;CLM044,No accepted methodology + commercial failure evidence
+MET010,pathway_sargassum_valorisation,crediting_object,methane_avoidance_and_product_displacement,confirmed,high,CLM028,Gold Standard 436; not deep-ocean flux CDR
+MET011,pathway_sargassum_valorisation,financeability_class,potentially_financeable_with_conditions,confirmed,high,CLM036;CLM037;CLM038,Product revenue + avoidance credits
+MET012,pathway_sargassum_valorisation,durable_cdr_unit_cost_usd_per_t,— USD / tCO2e,not_located,high,CLM040,Brief $120-280 unsupported in opened TEAs
+MET013,pathway_biochar,wet_tonnes_per_tco2_in_biochar,30 t wet / tCO2,confirmed,high,CLM025,SCS design factors
+MET014,pathway_biochar,lifecycle_emissions_to_removals_ratio,2–3 ratio,confirmed,high,CLM024,Current SCS design net-emitting
+MET015,pathway_biochar,financeability_class,research_pilot_case,confirmed,high,CLM024;CLM026,Protocol path exists; project not net-negative yet
+MET016,cross_cutting,mcdr_delivery_ratio_sold_credits,<4 percent delivered,confirmed,medium,CLM018,Broad mCDR market; not seaweed-only
+MET017,case_running_tide,claimed_delivery_tco2e,21000–22000 tCO2 claimed,disputed,medium,CLM031,Maine Public 21000; company via Latitude nearly 22000. 25000 not located.
+MET018,case_running_tide,venture_capital_raised_usd_m,50–54 USD million,confirmed,medium,CLM030,
+MET019,case_carbonwave,ifc_convertible_loan_usd_m,3 USD million,confirmed,high,CLM037,
+MET020,case_seafields,model_status,pivoted_from_sinking_to_coastal_feedstock,confirmed,high,CLM034,Corrects brief archetype
+MET021,pathway_open_ocean_sinking,london_protocol_status,not_authorised_under_annex4_listing,confirmed,high,CLM020;CLM021;CLM022,Draft assessment framework only
+MET022,pathway_sargassum_valorisation,london_protocol_exposure,lower_nearshore_inside_territorial_waters,confirmed,medium,CLM043,Still national permitting
+MET023,pathway_open_ocean_sinking,state_of_cdr_likely_cost_usd_per_t,>1000 USD / tCO2,confirmed,high,CLM048,Chapter 10 judgement; production-cost span is wider
+MET024,pathway_open_ocean_sinking,state_of_cdr_potential_gtco2_yr,0.1–1 GtCO2 / year,confirmed,high,CLM049,Low TRL
+MET025,pathway_open_ocean_sinking,omz_biomass_loss_about_100_days,90 percent,confirmed,high,CLM051,Cascadia OMZ only; not a global permanence proof
+MET026,pathway_open_ocean_sinking,cdr_efficiency_range_berger,-43–78 percent,modelled,high,CLM050,Can be negative if seaweed loses the nutrient contest
+MET027,cross_cutting,current_conventional_cdr_gtco2_yr,2.2 GtCO2 / year,confirmed,high,CLM053,Almost entirely land-based conventional
+MET028,cross_cutting,current_novel_cdr_gtco2_yr,0.002 GtCO2 / year,confirmed,high,CLM053,Biochar and BECCS dominate novel
+MET029,cross_cutting,cdr_gap_2050_gtco2_yr,5.2 GtCO2 / year,confirmed,high,CLM054,Pledges vs highest-ambition Paris scenarios
+MET030,cross_cutting,land_based_conventional_share_2050_median,52–84 percent,confirmed,high,CLM055,Targets & Pledges scenarios median
+MET032,pathway_open_ocean_sinking,counts_toward_durable_drawdown_portfolio,no_today,confirmed,high,CLM016;CLM044;CLM049,No accepted method; low TRL; not bankable credit
+MET033,pathway_sargassum_valorisation,counts_toward_durable_drawdown_portfolio,no_avoidance_displacement_only,confirmed,high,CLM028;CLM036,GS436 object is methane avoidance / product displacement; MET010
+MET034,pathway_biochar,counts_toward_durable_drawdown_portfolio,partial_if_lifecycle_net_negative,confirmed,high,CLM024;CLM027,Registry path exists; public kelp design still net-emitting
+MET035,cross_cutting,durable_cdr_delivery_ratio_all_methods,2.8 percent delivered,confirmed,medium,CLM058,CDR.fyi via Ecostrat Q1 2026; not seaweed-only

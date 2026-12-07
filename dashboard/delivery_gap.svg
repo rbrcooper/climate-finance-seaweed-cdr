@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 260" role="img" aria-label="Delivery claims versus market delivery ratio">
+  <style>
+    .title { font: 600 15px 'Segoe UI', sans-serif; fill: #14221c; }
+    .label { font: 12px 'Segoe UI', sans-serif; fill: #3d4a43; }
+    .value { font: 700 13px 'Segoe UI', sans-serif; fill: #1b4332; }
+    .big { font: 700 28px Georgia, serif; fill: #8a4b12; }
+    .src { font: 10px 'Segoe UI', sans-serif; fill: #7a8680; }
+  </style>
+  
+  <text x="24" y="24" class="title">Running Tide claimed delivery</text>
+  <rect x="40" y="50" width="280" height="120" rx="10" fill="#f8ece4" stroke="#e2c7b0"/>
+  <text x="180" y="100" text-anchor="middle" class="big">21–22 ktCO₂</text>
+  <text x="180" y="128" text-anchor="middle" class="label">Company claim · status disputed</text>
+  <text x="180" y="150" text-anchor="middle" class="src">CLM031 · SRC018–SRC020</text>
+
+  <line x1="350" y1="40" x2="350" y2="240" stroke="#d7d0c4"/>
+  
+  <text x="380" y="24" class="title">Durable removal market (all methods)</text>
+  <rect x="420" y="50" width="54" height="140" fill="#d7e0da"/>
+  <rect x="520" y="184.4" width="54" height="5.6" fill="#1b4332"/>
+  <text x="447" y="210" text-anchor="middle" class="src">Sold</text>
+  <text x="547" y="210" text-anchor="middle" class="src">Delivered</text>
+  <text x="447" y="42" text-anchor="middle" class="label">100%</text>
+  <text x="547" y="176.4" text-anchor="middle" class="value">&lt;4%</text>
+  <text x="500" y="236" text-anchor="middle" class="src">CALC014 · OCP citing cdr.fyi · not seaweed-only</text>
+
+</svg>

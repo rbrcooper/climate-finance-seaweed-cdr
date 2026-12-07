@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 290" role="img" aria-label="CDR scale comparison in GtCO2 per year">
+  <style>
+    .title { font: 600 15px 'Segoe UI', sans-serif; fill: #14221c; }
+    .label { font: 12px 'Segoe UI', sans-serif; fill: #14221c; }
+    .value { font: 700 12px 'Segoe UI', sans-serif; fill: #14221c; }
+    .axis { font: 11px 'Segoe UI', sans-serif; fill: #5d6b63; }
+    .src { font: 10px 'Segoe UI', sans-serif; fill: #7a8680; }
+    .foot { font: 11px 'Segoe UI', sans-serif; fill: #5d6b63; }
+  </style>
+  <text x="24" y="24" class="title">Scale check (GtCO₂ / year) — land-based stocktake vs macroalgae literature band</text>
+  <line x1="180.0" y1="40" x2="180.0" y2="250" stroke="#ebe4d8"/><text x="180.0" y="268" text-anchor="middle" class="axis">0</text><line x1="313.3" y1="40" x2="313.3" y2="250" stroke="#ebe4d8"/><text x="313.3" y="268" text-anchor="middle" class="axis">1</text><line x1="446.7" y1="40" x2="446.7" y2="250" stroke="#ebe4d8"/><text x="446.7" y="268" text-anchor="middle" class="axis">2</text><line x1="580.0" y1="40" x2="580.0" y2="250" stroke="#ebe4d8"/><text x="580.0" y="268" text-anchor="middle" class="axis">3</text><line x1="713.3" y1="40" x2="713.3" y2="250" stroke="#ebe4d8"/><text x="713.3" y="268" text-anchor="middle" class="axis">4</text><line x1="846.7" y1="40" x2="846.7" y2="250" stroke="#ebe4d8"/><text x="846.7" y="268" text-anchor="middle" class="axis">5</text><line x1="980.0" y1="40" x2="980.0" y2="250" stroke="#ebe4d8"/><text x="980.0" y="268" text-anchor="middle" class="axis">6</text>
+  <rect x="180" y="56" width="293.3" height="18" fill="#1b4332"/><text x="180" y="48" class="label">Current conventional CDR (land)</text><text x="481.3" y="70" class="value">2.2 Gt</text><text x="180" y="90" class="src">MET027 · CLM053</text><rect x="180" y="104" width="4.0" height="18" fill="#5c6b61"/><text x="180" y="96" class="label">Current novel CDR (all methods)</text><text x="188.3" y="118" class="value">0.002 Gt</text><text x="180" y="138" class="src">MET028 · CLM053</text><rect x="193.3" y="152" width="120.0" height="18" fill="#8a4b12" opacity="0.85"/><text x="180" y="144" class="label">Farmed macroalgae potential (low TRL)</text><text x="321.3" y="166" class="value">0.1–1 Gt</text><text x="180" y="186" class="src">MET024 · CLM049</text><rect x="180" y="200" width="693.3" height="18" fill="#7a1f1f"/><text x="180" y="192" class="label">2050 CDR gap (pledges vs highest ambition)</text><text x="881.3" y="214" class="value">5.2 Gt</text><text x="180" y="234" class="src">MET029 · CLM054</text>
+  <text x="24" y="286" class="foot">Macroalgae band is State of CDR Ch.10 potential at low TRL, not verified delivery. Gap is pledge shortfall, not a seaweed allotment.</text>
+</svg>

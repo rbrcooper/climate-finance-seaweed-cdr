@@ -1,0 +1,77 @@
+# Effectiveness and bankability of seaweed carbon dioxide removal
+
+The finding is credible as a desk screen and thin as a forecast. Open-ocean sinking is not shown to deliver verified, additional, durable removal at a cost a private buyer can underwrite. Coastal Sargassum can be a product business. Kelp-to-biochar has a registry path and, in the one public design case, a lifecycle that still emits more than it stores. None of the three is a gigatonne instrument. State of CDR’s 0.1–1 GtCO₂ a year for farmed macroalgae is an upper literature range at low readiness, not a contribution that can be booked against a national target.
+
+## Methodology
+
+Wet-to-net figures use one stored chain. One wet tonne at 10% dry matter and 30% carbon is 0.030 t C and 0.110 tCO₂ if every carbon atom is counted as CO₂ (`CALC001`–`CALC003`). Applying Anugerahanti’s 27.3% air–sea factor gives 0.030 tCO₂ net and about 33.3 wet tonnes, or 3.3 dry tonnes, per illustrative net tonne (`CALC004`, `CALC005`). The 1, 1,000 and 1 million tonne rows are that factor multiplied through. They are not verified credits.
+
+The biochar column uses SINTEF/DNV’s design identity of about 30 wet tonnes of sugar kelp per tonne of CO₂ in char, scaled the same way (`CALC009`, `CALC018`–`CALC020`). It is a different object. The same report finds project emissions two to three times the biochar removals.
+
+Coastal Sargassum has no opened wet-to-net factor, so that column is left empty rather than filled with the kelp factor.
+
+Bear, base and bull are three published cost statements for open-ocean sinking: Coleman’s baseline $17,048/t, the State of CDR judgement that likely costs exceed $1,000/t, and DeAngelo’s optimistic $480/t. No seaweed credit price was opened against a project cost, so payback and return are not calculated. Triangulation is the disagreement itself: a project TEA, an optimistic global model, and the institutional synthesis do not collapse to one price.
+
+Desk due diligence on seaweed CDR is feasible. Public papers, registry protocols, the London Protocol text, buyer offtakes and four commercial files are enough to underwrite the two models the course brief sets against each other. Open-ocean sinking, sold as a pure carbon credit, does not clear that screen. Coastal Sargassum interception with product revenue does, on the condition that the carbon claim is labelled as avoidance, displacement or biochar, and not as verified deep-ocean drawdown.
+
+The comparison is three objects that get collapsed into one slogan: open-ocean cultivated sinking, coastal Sargassum interception with product sales, and cultivated seaweed pyrolysed to biochar.
+
+## What counts as removal
+
+The first cut is physical. Fresh kelp is mostly water. On the SINTEF / DNV design factors, wet biomass converts at about 10% dry matter and the project’s biochar pathway needs roughly 30 wet tonnes per tonne of CO2 stored in biochar. That figure is still only carbon in a solid product. It is not proof that the atmosphere has lost a tonne.
+
+For open-ocean cultivation, Anugerahanti et al. (2026) put the harder constraint on the table. In their global NEMO-MEDUSA simulations, only about 27% of macroalgal net primary production becomes additional air–sea CO2 uptake under default assumptions with iron available. Without iron, production falls by about 74%. Phytoplankton and zooplankton biomass are suppressed by nearly half, and sinking harvested biomass creates seafloor oxygen stress in deposition zones. Bach et al. (2021), using the Great Atlantic Sargassum Belt as a natural analogue, find that nutrient reallocation and calcification feedbacks can cut CDR efficacy by 20–100%, whilst air–sea equilibration is several times slower than mixed-layer residence. Siegel et al. (2021) then show why depth matters for anyone still proposing sinking: on a 50-year horizon, retention is strong mainly below about 1,000 m, whereas a Martin-curve biological pump returns roughly 70% of carbon to the surface within fifty years.
+
+In short, counting sunk biomass carbon as verified atmospheric removal is the wrong object. Flux-based accounting is the underwriting object, and the scientific literature does not presently give buyers a cheap way to observe it at project scale.
+
+## MRV and law
+
+European Marine Board Future Science Brief 13 (2025) states the operational consequence: mCDR methods remain early research or small pilots without end-to-end MRV fit for large-scale crediting. Fate tracking of biomass is not air–sea flux verification. Martocello et al. (2026) report that an attempt to write a macroalgae methodology failed because reviewers would not prescribe measurement rules without CDR-grade field studies, and that no accepted carbon-crediting framework for macroalgae CDR yet exists.
+
+Registry pathways that do exist are narrower than the slogan. Isometric’s biochar protocol requires durable storage beyond 200 years and net-negative lifecycle emissions, and it flags seaweed for nitrous-oxide risk in flue gas. Puro.earth allows purpose-grown aquatic biomass into biochar. Puro’s microalgae carbon fixation and sinking methodology is for engineered substrate systems, not cultivated kelp sinking. Gold Standard methodology 436 credits nearshore or onshore collection of Sargassum that would otherwise be landfilled and turned into useful products; open-ocean collection outside territorial waters is out of scope. That is methane avoidance and product displacement. It is not deep-ocean permanence.
+
+On governance, London Protocol Resolution LP.4(8) lists ocean fertilization in Annex 4 and confines permitted ocean fertilization to legitimate scientific research. Biomass sinking is a priority technique under evaluation at the IMO and has a draft assessment framework, yet it is not an authorised Annex 4 activity in the opened instrument. Nearshore collection inside territorial waters faces a different legal stack—national coastal, waste and environmental rules—rather than the high-seas marine-geoengineering fight, which is one reason coastal valorisation looks more financeable than open-ocean sinking.
+
+## The cases
+
+Running Tide is the open-ocean commercial post-mortem. Latitude Media records a $54 million Series B led by Lowercarbon in early 2022; Maine Public puts total startup investment at $50 million. The company told Latitude the Iceland project removed nearly 22,000 tCO2 for Microsoft and Shopify; Maine Public reports an announcement of 21,000 t. Canary Media records 15 cargo loads of wood chips coated with lime-kiln dust, not kelp, and ship rental of $20,000–$50,000 a day. Heimildin, as summarised by Maine Public, questioned those wood-chip deployments. The LinkedIn shutdown statement says the firm could not secure the financing to continue. A former executive told Latitude the internal roadmap assumed about a billion dollars to leave R&D, and that the firm had been poised to offer removal under $200 a tonne. That last figure is his statement, not a techno-economic analysis, and no credit sale price was opened against it, so payback is not calculated. That is not a bankable credit factory. It is a capital-intensive science project that the voluntary market would not underwrite.
+
+Seafields is often filed under open-ocean sinking in secondary summaries. The company’s own materials reject that filing. After testing, Seafields abandoned deep-ocean sinking as a commercial model and now sells nearshore interception, in-water storage and biomass supply for biostimulants, biochar and biomaterials. SCF-backed work in Quintana Roo is testing engineering and environmental performance; carbon certification is outside that scope. The revenue stack is coastal protection fees, feedstock sales and, possibly, avoidance credits. That is a different underwriting file from Running Tide.
+
+Carbonwave is further along the product path. IFC’s 2026 convertible loan of $3 million supports sargassum-derived biostimulants and emulsifiers in Mexico and Puerto Rico. The carbon story attached to the project is Gold Standard 436 validation work: diversion from anaerobic disposal and displacement of dirtier materials. Buyers underwriting Carbonwave are underwriting a processing business with an avoidance overlay, not a flux-verified marine CDR tonne.
+
+SINTEF / DNV Seaweed Carbon Solutions is the cleanest public seaweed-to-biochar package located here. The consortium cancelled its sinking trial for lack of scientific basis, kept the biochar pathway, and then showed that under present design assumptions project emissions are two to three times biochar removals. A Puro aquatic-biomass route exists on paper. The project is not net-negative and is not issuing credits. That is exactly what a research/pilot classification is for.
+
+## Unit economics
+
+Peer-reviewed open-ocean kelp sinking costs do not look like a cheap durable tonne. Coleman et al. (2022) put a Gulf of Maine baseline project at $17,048 per net tCO2eq and an optimised case at $1,257. DeAngelo et al. (2022) get down to about $480 per tonne only under optimistic global assumptions that lean on high yields and near-complete atmospheric attribution. The feasibility brief’s $710–$1,300 “current cost” band was not matched to a single opened primary TEA; it overlaps Coleman’s optimised figure and should not be quoted as confirmed. The brief’s $120–$280 coastal Sargassum/biochar net-removal band was not located in opened peer-reviewed sources at all.
+
+Ocean & Climate Platform (2026), citing cdr.fyi, reports that of roughly 736,000 marine CDR credits sold, less than 4% had been delivered and verified. Delivery risk sits with buyers when insurers will not underwrite invalidation. That market fact matters more for open-ocean sinking than for a biostimulant plant that can sell product without a credit.
+
+## Classification
+
+| Pathway | Financeability | Why |
+|---|---|---|
+| Open-ocean cultivated sinking | Unbankable today | Flux MRV unresolved; ecological feedbacks large; costs high; Running Tide financing failure |
+| Coastal Sargassum valorisation | Potentially financeable with conditions | Product and service revenue; avoidance credits possible; not durable deep-ocean CDR |
+| Seaweed-to-biochar | Research / pilot | Protocol path exists; current public design case still net-emitting |
+
+## What a second pass on the primary texts changed
+
+DeAngelo and colleagues, in *Nature Plants* (2022), do not report a current market price. Under their most optimistic assumptions, sinking enough farmed seaweed to sequester one gigatonne of CO₂ a year averages US$480 per tonne, and the cost stays above US$400 unless more than 60% of the seaweed carbon is treated as atmospheric removal. The same paper’s product-displacement case can show a profit of about US$50 per tonne of CO₂-equivalent avoided. That profit is avoided emissions from replacing other products. It is not a sinking credit.
+
+*The State of Carbon Dioxide Removal*, 3rd edition (June 2026), Chapter 10, then puts the institutional judgement on top of those models. Farmed-macroalgae sinking is low technology readiness. The potential they are willing to print is 0.1–1 GtCO₂ a year. Production costs in the studies they cite run from under US$100 to over US$10,000 per tonne, and they judge that likely CDR costs exceed US$1,000 per tonne. Coleman’s Gulf of Maine baseline, re-read in full, is US$17,048 per net tonne, falling to US$1,257 only after eighteen modelled improvements. The brief’s US$710–1,300 band still has no single opened primary source. It sits near Coleman’s optimised point and below the State of CDR’s “likely” line.
+
+Berger and Bopp (*Nature Communications*, 28 May 2026) tighten the nutrient result. After nitrogen and phosphorus limitation, iron cuts afforestation potential about threefold. Across their stoichiometry cases, CDR efficiency runs from −43% to +78%. If the seaweed is the worse competitor for nutrients, cultivation can reduce the ocean carbon sink.
+
+Bauer and colleagues (*Communications Earth & Environment*, 11 March 2026) supply the field observation the models lacked, and it has to be kept in its place. On a lander in the Cascadia Basin oxygen-minimum zone, more than 90% of the kelp biomass was gone in about 100 days. The acknowledgements record additional funding from Running Tide. The authors do not treat that disappearance as proof that the carbon immediately returns to the air. They say the remaining question is how long the CO₂ produced by that decay stays isolated, and they cite circulation results on the order of centuries at about 1,000 m in the open Northeast Pacific. Solid biomass and isolated CO₂ are different objects. A credit that counts the wet kelp on the day it is dumped is counting the object that this experiment watched disappear.
+
+## Emissions targets, overshoot and land-based CDR
+
+The class question is whether seaweed can carry atmospheric drawdown and overshoot reversal when most CDR discourse and NDC planning still sits on land. *The State of Carbon Dioxide Removal*, 3rd edition, Executive summary (June 2026) puts the scale of that world in hard numbers. Current removal is about 2.2 GtCO₂ a year and is almost entirely conventional land-based CDR; novel CDR is about 0.002 GtCO₂ a year (`CLM053`, `SRC034`). The gap between country pledges and highest-ambition Paris-compatible scenarios is 0.3 GtCO₂/yr in 2030, 1.2 in 2035 and 5.2 in 2050 (`CLM054`). Chapter 8 then shows that Targets & Pledges pathways still lean on conventional land-based methods for a median 75% of total CDR in 2050, whilst every Paris-consistent pathway assessed grows both conventional and novel CDR by a gigatonne or more by mid-century to limit the amount and duration of 1.5°C overshoot (`CLM055`, `CLM060`, `SRC037`).
+
+Against that stocktake, State of CDR Chapter 10’s farmed-macroalgae band of 0.1–1 GtCO₂/yr at low technology readiness (`CLM049`) is an upper literature potential, not a tonne that can be booked. Coastal Sargassum credits under Gold Standard 436 are methane avoidance and product displacement (`CLM028`). Open-ocean sinking has no accepted macroalgae CDR method (`CLM016`). Cultivated kelp-to-biochar has a registry path, yet the opened SINTEF/DNV design remains lifecycle net-emitting (`CLM024`). High-seas operations would also face BBNJ environmental-impact screening stacked on London Protocol assessment frameworks (`CLM056`, `CLM057`, `SRC035`). I therefore treat seaweed as a niche marine wedge for coastal finance and research pilots, not as a substitute for land-based and engineered removal in overshoot portfolios on present evidence.
+
+## Bottom line
+
+Seaweed can be many businesses. As a pure durable carbon-removal credit, open-ocean sinking is not presently bankable. Coastal interception and product valorisation can clear a finance screen when the cash flows are products and services, with carbon as a secondary claim and with the claim correctly labelled as avoidance or displacement where that is what the methodology measures. Biochar is the durable-storage route that registries actually know how to talk about, yet the best public cultivated-seaweed design case is still lifecycle positive on emissions. An AI due-diligence agent that collapses these objects into one “seaweed CDR” score will mis-price the risk. The workable screen is the one used here: net atmospheric evidence, permanence, MRV, ecology and law, unit economics, revenue mix and delivery, each tied to a source.
